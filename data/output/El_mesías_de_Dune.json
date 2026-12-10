@@ -1,0 +1,53 @@
+{
+  "book_id": 11,
+  "knowledge_status": "recognized",
+  "summary": "el mesias de dune explora las consecuencias imprevistas del ascenso al poder absoluto de paul atreides. convertido en emperador y deidad viviente de una yihad galactica, paul enfrenta conspiraciones politicas, la carga de la presciencia y el dilema de un futuro inevitable. la novela analiza la corrupcion del poder, los peligros del mesianismo y la mecanica del liderazgo carismatico.",
+  "central_questions": [
+    "como se corrompe el poder absoluto cuando surge de un movimiento mesiagico?",
+    "es posible escapar de un futuro predeterminado por la presciencia?",
+    "cual es el costo humano de la institucionalizacion de una religion?",
+    "de que manera el mito devora al individuo que lo encarna?"
+  ],
+  "central_theses": [
+    "el liderazgo carismatico y los movimientos mesiagicos conducen inevitablemente al autoritarismo y la violencia masiva.",
+    "la presciencia absoluta actua como una trampa que paraliza el libre albedrio del individuo y la sociedad.",
+    "las instituciones religiosas y politicas tergiversan el mensaje original para consolidar su propio dominio."
+  ],
+  "concepts": [
+    {
+      "name": "presciencia",
+      "definition": "facultad de conocer eventos futuros antes de que ocurran.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "en la obra, la presciencia determina las decisiones de paul atreides y cuestiona la existencia del libre albedrio."
+    },
+    {
+      "name": "mesianismo",
+      "definition": "expectativa de la llegada de un salvador que redimira a un grupo o a la humanidad.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "la novela analiza como el culto al lider se transforma en una estructura de opresion politica."
+    },
+    {
+      "name": "poder politico",
+      "definition": "capacidad de imponer la propia voluntad sobre la conducta de los otros.",
+      "domains": ["ciencia politica"],
+      "relevance": "central",
+      "explanation": "se examinan las conspiraciones y las maquinaciones necesarias para mantener un imperio interestelar."
+    },
+    {
+      "name": "mito",
+      "definition": "relato fabuloso o creencia colectiva que sustenta la identidad de una comunidad.",
+      "domains": ["antropologia"],
+      "relevance": "secondary",
+      "explanation": "paul queda atrapado en el mito que el mismo genero, convirtiendose en prisionero de su propia leyenda."
+    },
+    {
+      "name": "determinismo",
+      "definition": "doctrina filosofica que sostiene que todos los eventos estan causados por eventos anteriores.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "el camino dorado y las visiones de paul reflejan una tension constante entre la determinacion y la accion."
+    }
+  ]
+}

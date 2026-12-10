@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+/import_report.csv
+/data/semantic_normalization/[0-9]*/
+/graphs/html/
+*.gexf
+/lib/

@@ -1,0 +1,61 @@
+{
+  "book_id": 19,
+  "knowledge_status": "recognized",
+  "summary": "mas alla del bien y del mal es una critica profunda a la tradicion filosofica occidental y a los fundamentos de la moralidad tradicional. friedrich nietzsche argumenta que los conceptos morales son construcciones historicas ligadas a dinamicas de poder y cuestiona la oposicion tajante entre verdad y mentira, asi como el libre albedrio. propone la necesidad de nuevos valores que afirmen la vida y superen el nihilismo mediante el ejercicio de la voluntad de poder y la perspectiva critica.",
+  "central_questions": [
+    "por que la filosofia occidental ha aceptado dogmaticamente la oposicion entre el bien y el mal?",
+    "cual es el origen psicologico y genealogico de los juicios morales?",
+    "como puede el ser humano superar el nihilismo europeo?",
+    "de que manera influye la voluntad de poder en la creacion de valores?",
+    "cues es la relacion entre la filosofia y los impulsos vitales del filosofo?"
+  ],
+  "central_theses": [
+    "los juicios morales son sintomas de los impulsos vitales de quienes los formula, no verdades objetivas.",
+    "la moral tradicional es una moral de esclavos que debilita la vitalidad humana.",
+    "la filosofia dogmatica se basa en la fe en la oposicion de los valores y en la creencia acritica en la verdad."
+  ],
+  "concepts": [
+    {
+      "name": "voluntad de poder",
+      "definition": "principio ontologico y psicologico segun el cual todo impulso vital busca la autoexpasion, el dominio y la creacion de sentido.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "se utiliza para explicar la dinamica fundamental detras de la creacion de valores y la accion humana."
+    },
+    {
+      "name": "nihilismo",
+      "definition": "proceso historico y filosofico en el cual los valores supremos pierden su validez y se desvalorizan.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "es el diagnostico central que nietzsche hace sobre la cultura europea y la crisis de la modernidad."
+    },
+    {
+      "name": "perspectivismo",
+      "definition": "tesis epistemologica que sostiene que todo conocimiento e interpretacion depende de una perspectiva particular.",
+      "domains": ["epistemologia"],
+      "relevance": "central",
+      "explanation": "funda la critica a la pretension de objetividad y verdad absoluta en la filosofia dogmatica."
+    },
+    {
+      "name": "moral de amos y moral de esclavos",
+      "definition": "tipologia historica de la moral que distingue entre aquella basada en la nobleza y la autoafirmacion y aquella basada en el resentimiento.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "permite analizar la genealogia de los conceptos morales predominantes en occidente."
+    },
+    {
+      "name": "eterno retorno",
+      "definition": "hipotesis cosmologica y prueba etica que postula la repeticion infinita de todos los eventos del universo.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "aparece como el criterio maximo para medir la afirmacion de la vida frente al nihilismo."
+    },
+    {
+      "name": "dogmatismo",
+      "definition": "actitud filosofica que acepta premisas sin examen critico y afirma verdades absolutas.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "es el principal blanco de critica en la historia de la metafisica que realiza la obra."
+    }
+  ]
+}

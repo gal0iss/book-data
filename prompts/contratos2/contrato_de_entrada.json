@@ -1,0 +1,25 @@
+{
+  "concepts": [
+    {
+      "id": "b1_c1",
+      "book_id": 1,
+      "name": "Alienación",
+      "definition": "Extrañamiento del individuo respecto a su trabajo y a sí mismo.",
+      "domains": ["Sociología"]
+    },
+    {
+      "id": "b2_c1",
+      "book_id": 2,
+      "name": "Alienacion social",
+      "definition": "Desconexión del individuo respecto a su entorno social.",
+      "domains": ["Sociologia"]
+    },
+    {
+      "id": "b9_c1",
+      "book_id": 9,
+      "name": "Alienacion",
+      "definition": "Extrañamiento del individuo respecto a su entorno.",
+      "domains": ["Sociología"]
+    }
+  ]
+}

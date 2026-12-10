@@ -1,0 +1,62 @@
+{
+  "book_id": 10,
+  "knowledge_status": "recognized",
+  "summary": "1984 es una novela distopica que explora los mecanismos del totalitarismo a traves de la vida de winston smith en oceania. la obra examina como el control absoluto de la informacion, la vigilancia masiva, la alteracion del pasado y la manipulacion del lenguaje (neolengua) se utilizan para erradicar el pensamiento critico, la individualidad y la libertad humana, subordinando por completo la realidad a la voluntad del partido y del gran hermano.",
+  "central_questions": [
+    "¿como influye el control del lenguaje en los limites del pensamiento humano?",
+    "de que manera el poder absoluto puede reescribir la historia y la realidad objetiva?",
+    "es posible mantener la individualidad y la conciencia subjetiva bajo un sistema de vigilancia total?",
+    "cual es el papel del dolor y el miedo en la destruccion de la resistencia psicologica?",
+    "puede una ideologia totalitaria eliminar por completo el concepto de verdad objetiva?"
+  ],
+  "central_theses": [
+    "el lenguaje influye directamente en la capacidad de conceptualizar la libertad, de modo que su reduccion limita el pensamiento critico.",
+    "el poder totalitario busca el dominio absoluto no solo sobre las acciones, sino sobre la mente y la realidad subjetiva de los individuos.",
+    "la verdad historica y objetiva es maleable y puede ser reemplazada por el relato oficial dictado por el poder.",
+    "el aislamiento social y la destruccion de la confianza interpersonal son herramientas esenciales para mantener la estabilidad de un regimen autoritario."
+  ],
+  "concepts": [
+    {
+      "name": "totalitarismo",
+      "definition": "sistema politico en el que el estado ejerce la autoridad total y sin restricciones sobre la vida publica y privada.",
+      "domains": ["ciencia politica"],
+      "relevance": "central",
+      "explanation": "la novela describe un regimen totalitario extremo donde el partido controla cada aspecto de la existencia humana."
+    },
+    {
+      "name": "vigilancia masiva",
+      "definition": "monitoreo sistematico de la conducta, las actividades o la informacion de una poblacion para control social.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "se manifiesta a traves de las telepantallas y la policia del pensamiento, eliminando la privacidad."
+    },
+    {
+      "name": "neolengua",
+      "definition": "lenguaje artificial simplificado diseñado para reducir el espectro del pensamiento humano y hacer imposibles los crimenes del pensamiento.",
+      "domains": ["linguistica"],
+      "relevance": "central",
+      "explanation": "es el mecanismo tecnico mediante el cual el partido limita logicamente la disidencia intelectual."
+    },
+    {
+      "name": "doble pensamiento",
+      "definition": "capacidad de sostener dos creencias contradictorias simultaneamente en la mente y aceptar ambas como verdaderas.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "representa la maxima culminacion de la manipulacion psicologica y la aceptacion de la doctrina oficial."
+    },
+    {
+      "name": "memoria colectiva",
+      "definition": "conjunto de recuerdos y representaciones del pasado compartidas por un grupo social.",
+      "domains": ["historia"],
+      "relevance": "secondary",
+      "explanation": "el partido manipula y borra constantemente los registros historicos para controlar la percepcion del presente."
+    },
+    {
+      "name": "verdad objetiva",
+      "definition": "realidad que existe independientemente de las creencias, opiniones o deseos individuales.",
+      "domains": ["epistemologia"],
+      "relevance": "central",
+      "explanation": "el regimen busca suprimir la verdad objetiva para reemplazarla por la 'verdad mutable' dictada por el poder."
+    }
+  ]
+}

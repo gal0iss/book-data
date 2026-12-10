@@ -1,0 +1,50 @@
+{
+  "filosofia": [
+    "epistemologia",
+    "ontologia",
+    "filosofia moral",
+    "filosofia del lenguaje",
+    "filosofia de la ciencia",
+    "filosofia de la historia",
+    "filosofia de la mente",
+    "filosofia social",
+    "filosofia de la accion",
+    "metafilosofia",
+    "estetica"
+  ],
+  "psicologia": [
+    "psicologia analitica",
+    "psicologia cognitiva",
+    "psicologia social",
+    "psicologia filosofica",
+    "psicoanalisis"
+  ],
+  "sociologia": [
+    "sociologia de la ciencia",
+    "sociologia de la religion",
+    "teoria social"
+  ],
+  "ciencia politica": [
+    "teoria politica"
+  ],
+  "economia": [
+    "economia politica"
+  ],
+  "biologia": [
+    "genetica",
+    "ecologia"
+  ],
+  "logica": [
+    "logica de la ciencia"
+  ],
+  "historia": [],
+  "antropologia": [],
+  "derecho": [],
+  "arte": [],
+  "linguistica": [],
+  "comunicacion": [],
+  "educacion": [],
+  "teologia": [],
+  "psiquiatria": [],
+  "metodologia cientifica": []
+}

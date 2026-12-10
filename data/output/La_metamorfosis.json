@@ -1,0 +1,52 @@
+{
+  "book_id": 1,
+  "knowledge_status": "recognized",
+  "summary": "la metamorfosis narra la transformacion inexplicable de gregor samsa en un insecto. a partir de este suceso absurdo, la obra explora la deshumanizacion, el aislamiento, la culpa y la fragilidad de los vinculos familiares en el contexto de las obligaciones laborales modernas y la alienacion del individuo frente a su entorno social y economico.",
+  "central_questions": [
+    "¿como reacciona el nucleo familiar ante la perdida de utilidad economica de uno de sus miembros?",
+    "de que manera la alienacion laboral despoja al individuo de su condicion humana.",
+    "cual es el impacto de la culpa y el absurdo en la identidad personal."
+  ],
+  "central_theses": [
+    "la identidad humana y el valor social estan subordinados a la productividad economica y a la utilidad familiar.",
+    "el aislamiento existencial es una condicion insuperable cuando la comunicacion con el otro se vuelve imposible.",
+    "la transformacion fisica absurda exterioriza la descomposicion interna de las relaciones de dependencia."
+  ],
+  "concepts": [
+    {
+      "name": "alienacion",
+      "definition": "proceso por el cual el individuo se siente extraño respecto a su trabajo, a su producto y a si mismo.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "gregor experimenta una alienacion radical previa y posterior a su metamorfosis, simbolizada por su rutinaria vida como viajante de comercio."
+    },
+    {
+      "name": "absurdo",
+      "definition": "condicion en la que la existencia humana carece de significado o proposito racional inherente.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "la transformacion de gregor ocurre sin explicacion ni logica, confrontando a los personajes con una realidad irracional."
+    },
+    {
+      "name": "deshumanizacion",
+      "definition": "proceso mediante el cual se priva a una persona de sus cualidades humanas, dignidad o derechos.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "la familia de gregor progresivamente deja de reconocerlo como humano, tratandolo como una carga molesta e insoportable."
+    },
+    {
+      "name": "culpa",
+      "definition": "sentimiento de responsabilidad o remordimiento por una accion u omision propia.",
+      "domains": ["psicologia"],
+      "relevance": "secondary",
+      "explanation": "gregor experimenta un persistente sentimiento de culpa por el peso economico y emocional que su estado impone a su familia."
+    },
+    {
+      "name": "identidad",
+      "definition": "conjunto de rasgos propios de un individuo que lo caracterizan frente a los demas.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "la perdida de la forma humana de gregor cuestiona los limites de su subjetividad y su lugar en el mundo."
+    }
+  ]
+}

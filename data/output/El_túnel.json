@@ -1,0 +1,46 @@
+{
+  "book_id": 21,
+  "knowledge_status": "recognized",
+  "summary": "el tunel es una novela psicologica narrada en primera persona por juan pablo castel, un pintor que asesina a su amante, maria iribarne. desde una celda, castel reconstruye los motivos de su crimen, explorando la imposibilidad de la comunicacion humana, la soledad existencial y los celos obsesivos que lo atan a maria, la unica persona que parecia comprender un aspecto clave de su pintura.",
+  "central_questions": [
+    "es posible la comprension genuina entre dos seres humanos?",
+    "representa la existencia humana un estado de aislamiento fundamental?",
+    "conduce la obsesion racionalizada inevitablemente a la destruccion?",
+    "existe un orden significativo en el universo o este es completamente absurdo?"
+  ],
+  "central_theses": [
+    "la comunicacion total entre las conciencias es una ilusion, existiendo tuneles incomunicados entre los seres humanos.",
+    "el aislamiento existencial genera una paranoia destructiva que deforma la percepcion de la realidad.",
+    "el analisis intelectual constante puede volverse una trampa mortal que anula la espontaneidad vital."
+  ],
+  "concepts": [
+    {
+      "name": "aislamiento existencial",
+      "definition": "condicion por la cual el individuo se experimenta a si mismo como radicalmente separado de los demas y del mundo.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "castel experimenta su vida como un transito por un tunel oscuro y solitario, incapaz de alcanzar verdaderamente a los otros."
+    },
+    {
+      "name": "obsesion",
+      "definition": "preocupacion persistente y recurrente de la mente por una idea o persona que domina el pensamiento.",
+      "domains": ["psicologia"],
+      "relevance": "central",
+      "explanation": "la relacion de castel con maria se convierte en una dinamica obsesiva donde cada gesto es analizado minuciosamente buscando una explicacion racional."
+    },
+    {
+      "name": "comunicacion",
+      "definition": "proceso de transmision de informacion y significado entre mentes o sistemas.",
+      "domains": ["comunicacion"],
+      "relevance": "central",
+      "explanation": "el tema central de la novela es el fracaso de la comunicacion, simbolizado por la metafora de los tuneles paralelos."
+    },
+    {
+      "name": "absurdo",
+      "definition": "caracteristica de la condicion humana derivada de la confrontacion entre el deseo de significado y un universo indiferente.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "la cosmovision de castel refleja tintes del pensamiento absurdisto, donde la existencia carece de una justificacion ultima."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "book_id": 16,
+  "knowledge_status": "recognized",
+  "summary": "maus es una novela grafica que narra la experiencia del padre del autor, vladek spiegelman, como superviviente del holocausto en polonia, utilizando el recurso de representar a los judios como ratones y a los nazis como gatos. la obra entrelaza esta memoria historica con las complejas y tensas relaciones familiares en el presente entre el padre y el hijo, explorando el peso de la culpa, el trauma intergeneracional y los mecanismos de la memoria.",
+  "central_questions": [
+    "como se transmite el trauma historico a las siguientes generaciones?",
+    "de que manera la memoria personal sobrevive a la destruccion sistematica?",
+    "es posible representar artisticamente un evento limite como el holocausto sin trivializarlo?",
+    "como influyen las dinamicas familiares cotidianas en la carga del sufrimiento historico?"
+  ],
+  "central_theses": [
+    "el trauma del holocausto no se limita a las victimas directas, sino que se extiende y deforma en las relaciones familiares de las generaciones posteriores.",
+    "la supervivencia en campos de concentracion dependio tanto de la astucia y la pragmatica personal como del azar.",
+    "el uso de la alegoria animal en la narrativa grafica permite procesar y distanciar la crudeza de la violencia extrema."
+  ],
+  "concepts": [
+    {
+      "name": "memoria colectiva",
+      "definition": "conjunto de recuerdos y representaciones del pasado que un grupo social comparte, transmite y construye conjuntamente.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "la obra funciona como un acto de preservacion de la memoria historica y familiar sobre el holocausto."
+    },
+    {
+      "name": "trauma intergeneracional",
+      "definition": "transmision del impacto emocional y psicologico de un evento traumatico desde la primera generacion afectada hacia sus descendientes.",
+      "domains": ["psicologia"],
+      "relevance": "central",
+      "explanation": "se refleja en la tensa relacion entre el autor y su padre, marcados por la experiencia concentracionaria."
+    },
+    {
+      "name": "deshumanizacion",
+      "definition": "proceso mediante el cual se priva a un grupo o individuo de sus atributos humanos basicos.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "es el mecanismo ideologico central representado a traves del sistema nazi y la metafora animal de la obra."
+    },
+    {
+      "name": "supervivencia",
+      "definition": "accion y efecto de conservar la vida ante situaciones extremas de peligro mortal.",
+      "domains": ["antropologia"],
+      "relevance": "central",
+      "explanation": "el relato detalla las estrategias practicas, morales y psicologicas empleadas por vladek para mantenerse con vida."
+    }
+  ]
+}

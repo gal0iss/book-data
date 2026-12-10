@@ -1,0 +1,53 @@
+{
+  "book_id": 9,
+  "knowledge_status": "recognized",
+  "summary": "josef k., un empleado bancario, es arrestado una mañana por una autoridad desconocida y por un crimen que nunca se le revela. a lo largo de la novela, k. intenta defenderse en un sistema judicial opaco, omnipresente e inescrutable, que opera fuera de las normas racionales. la obra explora la culpa existencial, la burocracia kafkiana y la alienacion del individuo frente a estructuras de poder impersonales y absurdas.",
+  "central_questions": [
+    "¿como puede un individuo defenderse ante un sistema de poder invisible e inescrutable?",
+    "¿existe una culpa ontologica previa a cualquier transgresion legal?",
+    "¿de que manera la burocracia despoja al ser humano de su agencia y significado?",
+    "¿es el orden legal un reflejo de la justicia o una maquinaria autonoma de dominacion?"
+  ],
+  "central_theses": [
+    "el sistema judicial representado opera bajo una logica inaccesible que anula la presuncion de inocencia de facto.",
+    "la busqueda de justificacion o exculpacion atrapa al individuo en una complicidad pasiva con el propio proceso que lo condena.",
+    "la alienacion burocratica transforma la existencia humana en un objeto gestionado por instancias opacas."
+  ],
+  "concepts": [
+    {
+      "name": "burocracia",
+      "definition": "sistema de organizacion administrativa caracterizado por jerarquias rigurosas, normas impersonales y procesos complejos.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "el tribunal y sus oficinas operan como una caricatura hiperbolica de la burocracia totalitaria e inaccesible."
+    },
+    {
+      "name": "absurdo",
+      "definition": "condicion en la que la busqueda humana de significado choca con la indiferencia o irracionalidad del universo.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "la situacion de josef k. ejemplifica la confrontacion con una realidad carente de sentido logico o explicativo."
+    },
+    {
+      "name": "culpa",
+      "definition": "responsabilidad imputada a un sujeto por la comision de un acto reprobable, ya sea moral o legal.",
+      "domains": ["derecho"],
+      "relevance": "central",
+      "explanation": "la culpa en la obra no requiere de una accion previa, sino que se asume como una condicion ontologica del acusado."
+    },
+    {
+      "name": "alienacion",
+      "definition": "proceso mediante el cual el individuo se siente extrañado de su entorno, de su trabajo o de si mismo.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "josef k. se experimenta a si mismo como un extraño dentro de su propia vida y de las instituciones que deberian protegerlo."
+    },
+    {
+      "name": "autoridad",
+      "definition": "poder legitimado que se ejerce sobre otros, reconocido o impuesto dentro de una estructura social.",
+      "domains": ["ciencia politica"],
+      "relevance": "secondary",
+      "explanation": "la novela examina como la autoridad se legitima a si misma sin necesidad de justificar sus fundamentos ante el ciudadano."
+    }
+  ]
+}

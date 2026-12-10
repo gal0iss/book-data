@@ -1,0 +1,60 @@
+{
+  "book_id": 15,
+  "knowledge_status": "recognized",
+  "summary": "ambientada en el tokio de finales de los anos sesenta, la novela narra la historia de toru watanabe y su compleja relacion con dos mujeres: naoko, marcada por el suicidio de su amigo de juventud, y midori, una joven vibrante y vital. a traves del duelo, la juventud, el aislamiento y la sexualidad, la obra explora el dolor de la perdida y la transicion hacia la madurez en una sociedad en profunda transformacion.",
+  "central_questions": [
+    "como influye el duelo y la perdida en la formacion de la identidad juvenil?",
+    "de que manera se relaciona el aislamiento emocional con el entorno urbano moderno?",
+    "cual es el papel de la memoria en la aceptacion del pasado?",
+    "como se manifiesta la busqueda de conexion humana en medio de la alienacion?"
+  ],
+  "central_theses": [
+    "el duelo por los seres queridos puede convertirse en un estado emocional permanente que condiciona toda la vida adulta.",
+    "la juventud es un periodo atravesado tanto por la vitalidad como por una profunda vulnerabilidad psicologica.",
+    "las relaciones afectivas complejas actuan como un puente fragil entre el aislamiento individual y la realidad exterior."
+  ],
+  "concepts": [
+    {
+      "name": "duelo",
+      "definition": "proceso psicologico y emocional que se manifiesta tras una perdida significativa.",
+      "domains": ["psicologia"],
+      "relevance": "central",
+      "explanation": "el duelo por el suicidio del mejor amigo de naoko y de toru estructura las relaciones y el estado animico de los protagonistas."
+    },
+    {
+      "name": "alienacion",
+      "definition": "estado de aislamiento o estranamiento de un individuo respecto a su sociedad o a si mismo.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "refleja la desconexion de los personajes frente a las expectativas sociales de la japon de los anos sesenta."
+    },
+    {
+      "name": "nostalgia",
+      "definition": "sentimiento de pena o melancolia por el pasado o por tiempos lejanos.",
+      "domains": ["psicologia"],
+      "relevance": "secondary",
+      "explanation": "es el tono dominante a traves del cual el narrador adulto recuerda su juventud universitaria."
+    },
+    {
+      "name": "suicidio",
+      "definition": "acto de quitarse la propia vida de forma voluntaria.",
+      "domains": ["psicologia"],
+      "relevance": "central",
+      "explanation": "funciona como el evento traumatico central que condiciona la psicologia de los personajes y sus lazos afectivos."
+    },
+    {
+      "name": "memoria",
+      "definition": "capacidad mental para registrar, almacenar y recuperar informacion y experiencias pasadas.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "la novela misma es un ejercicio de evocacion y reconstruccion del pasado a traves del recuerdo."
+    },
+    {
+      "name": "sexualidad",
+      "definition": "conjunto de condiciones anatomicas, fisiologicas y psicologicas que caracterizan el sexo de cada individuo.",
+      "domains": ["psicologia"],
+      "relevance": "secondary",
+      "explanation": "es utilizada por los personajes como un intento fallido o parcial de superar el vacio emocional y conectar con otros."
+    }
+  ]
+}

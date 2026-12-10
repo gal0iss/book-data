@@ -1,0 +1,52 @@
+{
+  "book_id": 3,
+  "knowledge_status": "recognized",
+  "summary": "la novela sigue a antoine roquentin, un historiador que vive en bouville y experimenta una crisis existencial profunda. roquentin comienza a sentir una repulsion fisica y metafisica hacia los objetos cotidianos y su propia existencia. a traves de su diario, documenta el descubrimiento de que la existencia precede a la esencia, notando la contingencia radical de la materia y la absoluta falta de necesidad o proposito intrinseco en el mundo y en la vida humana.",
+  "central_questions": [
+    "¿que significa existir sin una justificacion o esencia previa?",
+    "¿como experimenta la conciencia humana la contingencia radical del mundo material?",
+    "¿es posible escapar del absurdo de la existencia a traves de la creacion artistica o la memoria historica?"
+  ],
+  "central_theses": [
+    "la existencia precede a la esencia, lo que implica que el ser humano es arrojado al mundo sin un proposito predeterminado.",
+    "los objetos y los cuerpos poseen una consistencia opaca y superflua que genera nausea cuando se toma conciencia de su pura contingencia.",
+    "las construcciones sociales, como el humanismo burgues o la necesidad de aventura, son intentos fallidos de enmascarar la falta de sentido fundamental de la realidad."
+  ],
+  "concepts": [
+    {
+      "name": "nausea",
+      "definition": "sensacion de malestar fisico y visceral provocada por la revelacion de la contingencia radical del ser.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "es el fenomeno central que experimenta roquentin al percibir la viscosidad y redundancia de la existencia material sin sentido."
+    },
+    {
+      "name": "contingencia",
+      "definition": "cualidad de aquello que no es necesario ni imposible, sino que simplemente es, sin razon de ser.",
+      "domains": ["ontologia"],
+      "relevance": "central",
+      "explanation": "la novela plantea que todo lo existente es superfluo y carece de una justificacion ultima para su presencia."
+    },
+    {
+      "name": "existencia precede a la esencia",
+      "definition": "principio ontologico segun el cual el ser humano aparece primero en el mundo y solo despues se define a si mismo mediante sus actos.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "es la premisa existencialista fundamental que el protagonista descubre empiricamente a traves de su crisis."
+    },
+    {
+      "name": "mala fe",
+      "definition": "actitud de autoengaño en la cual una persona adopta valores ajenos o roles fijos para huir de su libertad y responsabilidad.",
+      "domains": ["psicologia filosofica"],
+      "relevance": "secondary",
+      "explanation": "roquentin observa y rechaza la mala fe en los burgueses de bouville que buscan justificar sus vidas mediante convenciones sociales."
+    },
+    {
+      "name": "aventura",
+      "definition": "categoria narrativa y vivencial caracterizada por un principio y un fin claros que dotan de sentido a los acontecimientos.",
+      "domains": ["estetica"],
+      "relevance": "secondary",
+      "explanation": "el protagonista analiza la imposibilidad de vivir una autentica aventura en el presente debido a la fragmentacion del tiempo y la falta de necesidad."
+    }
+  ]
+}

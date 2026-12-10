@@ -1,0 +1,4 @@
+google-genai==3.6.1
+networkx==3.7
+pydantic==2.14.4
+pyvis==0.3.2

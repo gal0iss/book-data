@@ -1,0 +1,77 @@
+{
+  "book_id": 6,
+  "knowledge_status": "recognized",
+  "summary": "las 'investigaciones filosoficas' de ludwig wittgenstein cuestionan la naturaleza del lenguaje y su relacion con la realidad, abandonando la vision pictorica del tractatus. el autor introduce la nocion de 'juegos de lenguaje' y sostiene que el significado de las palabras reside en su uso dentro de practicas sociales especificas. la obra combate las confusiones filosoficas surgidas de malentendidos sobre la gramatica logica de nuestro lenguaje, proponiendo que la filosofia debe limitarse a describir los usos linguisticos existentes sin intentar explicarlos o fundamentarlos metafisicamente.",
+  "central_questions": [
+    "¿cual es la naturaleza del significado linguistico?",
+    "¿como se relacionan el lenguaje y las reglas que lo gobiernan?",
+    "¿cual es el origen de los problemas filosoficos tradicionales?",
+    "¿es posible un lenguaje privado accesible solo a un individuo?",
+    "¿como funcionan los conceptos y las semejanzas de familia?"
+  ],
+  "central_theses": [
+    "el significado de una palabra se identifica con su uso en el lenguaje.",
+    "los juegos de lenguaje muestran que hablar un lenguaje forma parte de una actividad o de una forma de vida.",
+    "los problemas filosoficos son confusiones conceptuales generadas por un malentendido de la logica de nuestro lenguaje.",
+    "no es logicamente posible un lenguaje privado, ya que seguir una regla es una practica social.",
+    "los conceptos generales no se definen por condiciones necesarias y suficientes, sino por un sistema de semejanzas de familia."
+  ],
+  "concepts": [
+    {
+      "name": "juego de lenguaje",
+      "definition": "conjunto formado por el lenguaje y las acciones con las que esta intrinsecamente entrelazado, constituyendo una practica social regulada.",
+      "domains": ["filosofia del lenguaje"],
+      "relevance": "central",
+      "explanation": "es el concepto central de la obra para explicar que el lenguaje funciona mediante reglas contextuales ligadas a actividades humanas."
+    },
+    {
+      "name": "significado como uso",
+      "definition": "tesis semantica segun la cual el significado de una expresion linguistica se determina por como es utilizada en la practica efectiva.",
+      "domains": ["filosofia del lenguaje"],
+      "relevance": "central",
+      "explanation": "reemplaza la teoria referencial del significado del tractatus por una perspectiva pragmatica y social."
+    },
+    {
+      "name": "semejanzas de familia",
+      "definition": "red de semejanzas superpuestas y entrecruzadas que comparten los miembros de una categoria, sin que exista un conjunto unico de rasgos comunes.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "permite a wittgenstein explicar la estructura de los conceptos generales sin recurrir a esencias abstractas."
+    },
+    {
+      "name": "forma de vida",
+      "definition": "conjunto de practicas culturales, biologicas y sociales compartidas que sirven de trasfondo ultimo para la inteligibilidad del lenguaje.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "establece el limite antropologico y pragmatico donde se anclan los juegos de lenguaje y la justificacion de las reglas."
+    },
+    {
+      "name": "argumento del lenguaje privado",
+      "definition": "demostracion filosofica que niega la posibilidad de un lenguaje cuyos terminos se refieran exclusivamente a experiencias privadas e incomunicables.",
+      "domains": ["filosofia de la mente"],
+      "relevance": "central",
+      "explanation": "destruye la base del cartesianismo y del solipsismo al probar que el uso de reglas requiere criterios publicos de correccion."
+    },
+    {
+      "name": "gramatica filosofica",
+      "definition": "estudio de las reglas que determinan lo que tiene sentido decir en un lenguaje, mas alla de la mera correccion sintactica superficial.",
+      "domains": ["filosofia del lenguaje"],
+      "relevance": "secondary",
+      "explanation": "utilizada para desenmascarar las ilusiones metafisicas mediante el analisis del funcionamiento real de las expresiones."
+    },
+    {
+      "name": "seguir una regla",
+      "definition": "practica normativa que no puede explicarse exhaustivamente mediante la interpretacion, sino que se manifiesta en la actuacion ciega pero regular.",
+      "domains": ["epistemologia"],
+      "relevance": "secondary",
+      "explanation": "plantea el dilema fundamental sobre como las normas determinan la accion y el significado sin una regresion infinita."
+    },
+    {
+      "name": "terapia filosofica",
+      "definition": "concepcion de la filosofia como una actividad curativa destinada a disolver los enredos conceptuales en los que se enreda el entendimiento.",
+      "domains": ["metafilosofia"],
+      "relevance": "secondary",
+      "explanation": "define la tarea del filosofo no como la construccion de teorias, sino como la clarificacion del lenguaje para eliminar malentendidos."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "normalized_concepts": [
+    {
+      "id": "c1",
+      "name": "Alienación",
+      "definition": "Extrañamiento del individuo respecto a sí mismo, su actividad o su entorno.",
+      "domains": ["Sociología"],
+      "source_ids": ["b1_c1", "b9_c1"]
+    },
+    {
+      "id": "c2",
+      "name": "Alienación social",
+      "definition": "Desconexión del individuo respecto a su entorno social.",
+      "domains": ["Sociología"],
+      "source_ids": ["b2_c1"]
+    }
+  ],
+  "concept_relations": [
+    {
+      "source_id": "c2",
+      "target_id": "c1",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "La alienación social constituye una manifestación específica de la alienación."
+    }
+  ]
+}

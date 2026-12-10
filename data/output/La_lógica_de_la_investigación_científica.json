@@ -1,0 +1,61 @@
+{
+  "book_id": 7,
+  "knowledge_status": "recognized",
+  "summary": "karl popper propone el falsacionismo como criterio de demarcacion entre ciencia y pseudociencia, rechazando el inductivismo y el verificacionismo tradicionales. sostiene que las teorias cientificas no pueden verificarse empiricamente de manera concluyente, sino que deben someterse a rigurosos intentos de refutacion. la ciencia avanza mediante conjeturas y refutaciones, un proceso deductivo donde la falsabilidad de los enunciados garantiza el progreso y la objetividad del conocimiento empirico.",
+  "central_questions": [
+    "¿como se puede demarcar la ciencia de la metafisica y la pseudociencia?",
+    "es el metodo inductivo la base valida para la inferencia cientifica?",
+    "pueden las teorias cientificas ser verificadas de manera concluyente por la experiencia?",
+    "cual es el papel de la falsabilidad en el progreso del conocimiento cientifico?"
+  ],
+  "central_theses": [
+    "la induccion no existe logicamente, por lo que el razonamiento cientifico es fundamentalmente deductivo.",
+    "el criterio adecuado de demarcacion cientifica es la falsabilidad y no la verificabilidad.",
+    "una teoria cientifica progresa mediante la formulacion de conjeturas audaces y su posterior intento de refutacion empirica.",
+    "la objetividad cientifica descansa en la intersubjetividad y en la critica racional de los enunciados basicos."
+  ],
+  "concepts": [
+    {
+      "name": "falsabilidad",
+      "definition": "propiedad de una hipotesis, teoria o enunciado de poder ser refutada o contrastada por la experiencia.",
+      "domains": ["filosofia de la ciencia"],
+      "relevance": "central",
+      "explanation": "es el nucleo central de la obra de popper, propuesto como el criterio definitivo para delimitar los enunciados cientificos de los no cientificos."
+    },
+    {
+      "name": "induccion",
+      "definition": "proceso logico mediante el cual se obtienen conclusiones generales a partir de premisas particulares.",
+      "domains": ["logica"],
+      "relevance": "central",
+      "explanation": "popper rechaza la validez del metodo inductivo en la ciencia, argumentando que logicamente no se pueden derivar leyes universales de observaciones finitas."
+    },
+    {
+      "name": "demarcacion",
+      "definition": "problema de encontrar un criterio que permita distinguir entre las ciencias empiricas por un lado, y los sistemas metafisicos y pseudocientificos por el otro.",
+      "domains": ["filosofia de la ciencia"],
+      "relevance": "central",
+      "explanation": "el autor aborda este problema historico ofreciendo la falsabilidad en lugar de la verificabilidad como solucion."
+    },
+    {
+      "name": "conjetura",
+      "definition": "hipotesis provisional propuesta para explicar un fenomeno que aun no ha sido refutada.",
+      "domains": ["epistemologia"],
+      "relevance": "secondary",
+      "explanation": "describe la naturaleza inicial de las teorias cientificas en el metodo propuesto de conjeturas y refutaciones."
+    },
+    {
+      "name": "refutacion",
+      "definition": "demostracion de la falsedad de una proposicion o teoria mediante la evidencia empirica.",
+      "domains": ["metodologia cientifica"],
+      "relevance": "central",
+      "explanation": "es el motor del avance cientifico, ya que una teoria sobrevive solo mientras resiste los intentos rigurosos de refutacion."
+    },
+    {
+      "name": "enunciado basico",
+      "definition": "enunciado singular que sirve como premisa en una contrastacion empirica y describe un acontecimiento observable.",
+      "domains": ["logica de la ciencia"],
+      "relevance": "secondary",
+      "explanation": "son la base empirica sobre la cual se decide si una teoria es falsada en un momento dado."
+    }
+  ]
+}

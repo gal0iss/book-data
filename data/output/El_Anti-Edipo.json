@@ -1,0 +1,69 @@
+{
+  "book_id": 5,
+  "knowledge_status": "recognized",
+  "summary": "el anti-edipo de gilles deleuze y felix guattari es una critica radical al psicoanalisis tradicional y al capitalismo. la obra propone una convergencia entre el psicoanalisis y el marxismo, argumentando que el inconsciente no es un teatro familiar dominado por el complejo de edipo, sino una fabrica productiva de flujos y deseos. los autores introducen conceptos como la maquina deseante y la esquizanalisis para explicar como el capitalismo reprime y canaliza el deseo, exigiendo una liberacion de los flujos sociales y psiquicos contra toda forma de paranoica territorializacion.",
+  "central_questions": [
+    "¿como opera el inconsciente entendido como una fabrica productiva de deseos en lugar de un teatro de representacion?",
+    "¿de que manera el psicoanalisis freudiano ha reducido la dimension politica y social del deseo al ambito familiar?",
+    "¿como se articula la represion del deseo con las estructuras de poder del sistema capitalista?",
+    "¿que es el proceso de desterritorializacion y como opera en la produccion social?",
+    "¿como puede el esquizanalisis liberar los flujos de deseo frente a la paranoia institucionalizada?"
+  ],
+  "central_theses": [
+    "el inconsciente es primariamente productivo y maquinico, no representacional ni familiar.",
+    "el capitalismo funciona mediante la descodificacion de flujos y la subsecuente reterritorializacion a traves del estado y la familia.",
+    "el complejo de edipo es una herramienta de domesticacion burguesa que limita el potencial revolucionario del deseo.",
+    "la esquizofrenia, entendida como proceso, es el limite immanente del capitalismo y una via de liberacion potencial."
+  ],
+  "concepts": [
+    {
+      "name": "deseo",
+      "definition": "fuerza productiva inmanente que constituye la realidad social y psiquica, mas alla de la mera falta o carencia.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "es el nucleo ontologico de la obra; se redefine no como busqueda de un objeto perdido, sino como produccion maquinica."
+    },
+    {
+      "name": "maquina deseante",
+      "definition": "dispositivos heterogeneos que conectan flujos, cortes y rupturas para producir realidad y subjetividad.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "sustituye al aparato psiquico tradicional para explicar la actividad del inconsciente en continuidad con el mundo social."
+    },
+    {
+      "name": "inconsciente",
+      "definition": "dimension de la psique concebida como fabrica o campo inmanente de produccion, opuesta a la concepcion teatral de edipo.",
+      "domains": ["psicoanalisis"],
+      "relevance": "central",
+      "explanation": "los autores redefinen radicalmente su topografia y funcionamiento para liberarlo del marco estrictamente familiar."
+    },
+    {
+      "name": "capitalismo",
+      "definition": "modo de produccion basado en la descodificacion generalizada de flujos y su control mediante axiomas economicos y estatales.",
+      "domains": ["economia politica"],
+      "relevance": "central",
+      "explanation": "es analizado en su doble vertiente: como liberador de flujos descodificados y como opresor que los reterritorializa."
+    },
+    {
+      "name": "esquizanalisis",
+      "definition": "practica analitica orientada a descifrar las inversiones del deseo en el campo social y politico, disolviendo las formaciones paranoicas.",
+      "domains": ["psiquiatria"],
+      "relevance": "central",
+      "explanation": "se propone como alternativa politica y clinica al psicoanalisis edipico para liberar los flujos reprimidos."
+    },
+    {
+      "name": "desterritorializacion",
+      "definition": "proceso mediante el cual un sistema pierde sus ataduras geograficas, culturales o institucionales originales.",
+      "domains": ["sociologia"],
+      "relevance": "secondary",
+      "explanation": "explica la dinamica expansiva del capital y la disolucion de los codigos tradicionales."
+    },
+    {
+      "name": "reterritorializacion",
+      "definition": "proceso compensatorio de reconstruccion de codigos, identidades o limites tras una desterritorializacion.",
+      "domains": ["sociologia"],
+      "relevance": "secondary",
+      "explanation": "utilizado para mostrar como el capitalismo y la familia reeditan nuevas formas de sujecion."
+    }
+  ]
+}

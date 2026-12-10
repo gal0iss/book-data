@@ -1,0 +1,1162 @@
+{
+  "b10_c_v1_299d3ef46120d97f4de4a5cec951ad0a55a40b647bc37c7b7bdb58214db7c169": {
+    "book_id": 10,
+    "file": "1984.json",
+    "knowledge_status": "recognized",
+    "name": "totalitarismo",
+    "definition": "sistema politico en el que el estado ejerce la autoridad total y sin restricciones sobre la vida publica y privada.",
+    "domains": ["ciencia politica"],
+    "relevance": "central",
+    "explanation": "la novela describe un regimen totalitario extremo donde el partido controla cada aspecto de la existencia humana."
+  },
+  "b10_c_v1_a2f40a14fa9da027f7d0c53dfc71c46e9e1137715e1583a3dda84672a7a48a3f": {
+    "book_id": 10,
+    "file": "1984.json",
+    "knowledge_status": "recognized",
+    "name": "vigilancia masiva",
+    "definition": "monitoreo sistematico de la conducta, las actividades o la informacion de una poblacion para control social.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "se manifiesta a traves de las telepantallas y la policia del pensamiento, eliminando la privacidad."
+  },
+  "b10_c_v1_d625efffb1817b05a77502c657c7642450b9ec3e775162dcde36680c64697d1e": {
+    "book_id": 10,
+    "file": "1984.json",
+    "knowledge_status": "recognized",
+    "name": "neolengua",
+    "definition": "lenguaje artificial simplificado diseñado para reducir el espectro del pensamiento humano y hacer imposibles los crimenes del pensamiento.",
+    "domains": ["linguistica"],
+    "relevance": "central",
+    "explanation": "es el mecanismo tecnico mediante el cual el partido limita logicamente la disidencia intelectual."
+  },
+  "b10_c_v1_16710773e5a72d7e79b79a523de4070e001c6b7a567cca16a8d0db865d3cd34e": {
+    "book_id": 10,
+    "file": "1984.json",
+    "knowledge_status": "recognized",
+    "name": "doble pensamiento",
+    "definition": "capacidad de sostener dos creencias contradictorias simultaneamente en la mente y aceptar ambas como verdaderas.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "representa la maxima culminacion de la manipulacion psicologica y la aceptacion de la doctrina oficial."
+  },
+  "b10_c_v1_c779878dcc16d20a8e27750987c0a55104611b3e716aaf62be30d6ea28e5731a": {
+    "book_id": 10,
+    "file": "1984.json",
+    "knowledge_status": "recognized",
+    "name": "memoria colectiva",
+    "definition": "conjunto de recuerdos y representaciones del pasado compartidas por un grupo social.",
+    "domains": ["historia"],
+    "relevance": "secondary",
+    "explanation": "el partido manipula y borra constantemente los registros historicos para controlar la percepcion del presente."
+  },
+  "b10_c_v1_a637f2fd1bc21bffc1a611370f607e49ceead74fabbb2f93b43682ed639682ef": {
+    "book_id": 10,
+    "file": "1984.json",
+    "knowledge_status": "recognized",
+    "name": "verdad objetiva",
+    "definition": "realidad que existe independientemente de las creencias, opiniones o deseos individuales.",
+    "domains": ["epistemologia"],
+    "relevance": "central",
+    "explanation": "el regimen busca suprimir la verdad objetiva para reemplazarla por la 'verdad mutable' dictada por el poder."
+  },
+  "b20_c_v1_738d7982b94853f63a4747cdff78d0d47d11b8cf15d72ea7ea5b4e68bab78a17": {
+    "book_id": 20,
+    "file": "demian.json",
+    "knowledge_status": "recognized",
+    "name": "individuacion",
+    "definition": "proceso psicologico de integracion de la consciencia y el inconsciente que conduce al desarrollo de la personalidad individual.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "es el eje central del viaje de sinclair, quien debe separarse de la moral convencional para encontrar su propia identidad."
+  },
+  "b20_c_v1_11e0cd88875b8d1c5ee47e351cfc507c49f570164848e7dc22d64f303aa19490": {
+    "book_id": 20,
+    "file": "demian.json",
+    "knowledge_status": "recognized",
+    "name": "inconsciente colectivo",
+    "definition": "capacidad de la psique compartida por todos los seres humanos que contiene arquetipos y patrones universales.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "la novela utiliza simbolos arquetipicos que resuenan con estructuras psiquicas universales mas alla de la experiencia personal."
+  },
+  "b20_c_v1_f1bdb4893e503d7440c5371505b96844046469df7f183b28b1dceee381b50f8e": {
+    "book_id": 20,
+    "file": "demian.json",
+    "knowledge_status": "recognized",
+    "name": "dualidad",
+    "definition": "condicion de tener dos partes complementarias, opuestas o contradictorias.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "se manifiesta en la division inicial del mundo de sinclair entre el reino claro de los padres y el reino oscuro del mal."
+  },
+  "b20_c_v1_188bad3480bd3ac94cc86bcddf500bab6733baebe6fbaceb7348377a85bc10b5": {
+    "book_id": 20,
+    "file": "demian.json",
+    "knowledge_status": "recognized",
+    "name": "arquetipo",
+    "definition": "modelo o patron original que sirve como pauta para entender imagenes y conductas humanas universales.",
+    "domains": ["psicologia"],
+    "relevance": "secondary",
+    "explanation": "personajes como demian y pistorius actuan como figuras arquetipicas que guian al protagonista en su transformacion."
+  },
+  "b20_c_v1_f8648fa77d550dfd1cc1c5a01fa1979b3ab24c09470cf6ad5f9d348e19ba4565": {
+    "book_id": 20,
+    "file": "demian.json",
+    "knowledge_status": "recognized",
+    "name": "simbolo",
+    "definition": "objeto o figura que representa una idea compleja o una realidad espiritual abstracta.",
+    "domains": ["arte"],
+    "relevance": "secondary",
+    "explanation": "el gavilan saliendo del huevo es el simbolo clave que representa la ruptura del individuo con su condicion previa."
+  },
+  "b14_c_v1_59dc333ffe033894eb3f766cb068883979b53a43f2db3cbfcb3cf3b3b2c1ff70": {
+    "book_id": 14,
+    "file": "dios_emperador_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "camino de oro",
+    "definition": "estrategia a muy largo plazo disenada para asegurar la supervivencia y adaptabilidad de la especie humana frente a amenazas existenciales.",
+    "domains": ["filosofia de la historia"],
+    "relevance": "central",
+    "explanation": "es el eje central de la accion y el proposito existencial de leto ii a lo largo de su milenario reinado."
+  },
+  "b14_c_v1_d64d44f8b3e3be0e5d9ff39bcedd20fac0d11060816956a7f85c850c86fce2be": {
+    "book_id": 14,
+    "file": "dios_emperador_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "memoria ancestral",
+    "definition": "capacidad de acceder a las experiencias y recuerdos de los antepasados geneticos.",
+    "domains": ["psicologia"],
+    "relevance": "secondary",
+    "explanation": "permite a leto ii y a los ghutas poseer una perspectiva transgeneracional de la historia humana."
+  },
+  "b14_c_v1_db4394fe88aa529ddb6b7c2bfa69903babfd564a37970daeb98772cb070e838e": {
+    "book_id": 14,
+    "file": "dios_emperador_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "determinismo ecologico",
+    "definition": "teoria que sostiene que el entorno fisico determina las caracteristicas culturales y sociales de una poblacion.",
+    "domains": ["ecologia"],
+    "relevance": "central",
+    "explanation": "se manifiesta en la transformacion radical de arrakis de desierto a mundo verde y su impacto en la conducta humana."
+  },
+  "b14_c_v1_f7027f791ad2c155b38467e67ccbf75a2e8236393c05c19709dad4604c9ec3e5": {
+    "book_id": 14,
+    "file": "dios_emperador_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "tirania",
+    "definition": "forma de gobierno en la que el gobernante posee poder ilimitado sin sujecion a leyes.",
+    "domains": ["ciencia politica"],
+    "relevance": "central",
+    "explanation": "leto ii se autodenomina un tirano necesario para aplicar el freno historico a la humanidad."
+  },
+  "b14_c_v1_ffe183c92257a9958a659e6833645d17b8f4e6bf2e5d18a754dead5c3f378b3c": {
+    "book_id": 14,
+    "file": "dios_emperador_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "estancamiento social",
+    "definition": "falta de progreso o dinamismo en una civilizacion debido a la ausencia de desafios externos.",
+    "domains": ["sociologia"],
+    "relevance": "secondary",
+    "explanation": "es la condicion que leto ii combate mediante el control opresivo de su regimen."
+  },
+  "b12_c_v1_59f984e66d94b33d7b2d0bf8f8584c06470bb03401e677095bf3095f14780689": {
+    "book_id": 12,
+    "file": "dune.json",
+    "knowledge_status": "recognized",
+    "name": "ecologia",
+    "definition": "ciencia que estudia las relaciones entre los seres vivos y su entorno, analizando los flujos de energia y la adaptacion a los recursos limitados.",
+    "domains": ["biologia"],
+    "relevance": "central",
+    "explanation": "la obra utiliza los principios ecologicos del planeta arrakis para explicar como el clima desertico determina la cultura, la tecnologia y la supervivencia de los fremen."
+  },
+  "b12_c_v1_80c18d5818a8ed69639d71fc261737c4d96dca7605e404c179e808d30944f793": {
+    "book_id": 12,
+    "file": "dune.json",
+    "knowledge_status": "recognized",
+    "name": "determinismo genetico",
+    "definition": "postura que considera que el comportamiento y las capacidades de los organismos estan determinados en gran medida por su codigo genetico.",
+    "domains": ["genetica"],
+    "relevance": "central",
+    "explanation": "el programa de cria humana de la hermandad bene gesserit busca controlar la herencia genetica para producir un superhombre."
+  },
+  "b12_c_v1_012732a2835e6fd1adeb04b64ed6deb8b0d2bfc5a2401bfba40cdec6e8a4b1b7": {
+    "book_id": 12,
+    "file": "dune.json",
+    "knowledge_status": "recognized",
+    "name": "ingenieria social",
+    "definition": "uso de tecnologias sociales y culturales para influir de forma deliberada en el comportamiento y las creencias de poblaciones a gran escala.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "la misionaria protectiva de la bene gesserit implanta mitos y leyendas religiosas en los planetas para facilitar el control futuro de sus habitantes."
+  },
+  "b12_c_v1_0671386216bb57850642d4b8055ac8399d129ff7dd4124a36f278595bdd15a72": {
+    "book_id": 12,
+    "file": "dune.json",
+    "knowledge_status": "recognized",
+    "name": "mesianismo",
+    "definition": "creencia en la llegada de un salvador o lider supremo que liberara a un grupo de la opresion y establecera un orden ideal.",
+    "domains": ["teologia"],
+    "relevance": "central",
+    "explanation": "paul atreides asume un rol mesianico fabricado culturalmente, lo que desata una guerra santa galactica."
+  },
+  "b12_c_v1_e7be4968dd8d5a28690cfcbb6984c101be7b06aac2c8f1b745d6d52c4873d5e6": {
+    "book_id": 12,
+    "file": "dune.json",
+    "knowledge_status": "recognized",
+    "name": "recurso estrategico",
+    "definition": "bien material indispensable para la economia, la tecnologia o la supervivencia militar de un estado, cuyo monopolio otorga poder hegemonico.",
+    "domains": ["economia"],
+    "relevance": "secondary",
+    "explanation": "la especia melange es el recurso central que sostiene la navegacion espacial y la economia del imperio."
+  },
+  "b5_c_v1_f42a4136dfc1f978378123cd532ac16df7b651dccde7106b80f742581db5be75": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "deseo",
+    "definition": "fuerza productiva inmanente que constituye la realidad social y psiquica, mas alla de la mera falta o carencia.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "es el nucleo ontologico de la obra; se redefine no como busqueda de un objeto perdido, sino como produccion maquinica."
+  },
+  "b5_c_v1_1ed137f00f15c633eaeb6a7906c3ed6baab2d40dc09ef45c4f82f79534ecd4a1": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "maquina deseante",
+    "definition": "dispositivos heterogeneos que conectan flujos, cortes y rupturas para producir realidad y subjetividad.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "sustituye al aparato psiquico tradicional para explicar la actividad del inconsciente en continuidad con el mundo social."
+  },
+  "b5_c_v1_3ddab202ee7e545b948c393ddee184f9984c653b6f4362137fbe22f4af7156e3": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "inconsciente",
+    "definition": "dimension de la psique concebida como fabrica o campo inmanente de produccion, opuesta a la concepcion teatral de edipo.",
+    "domains": ["psicoanalisis"],
+    "relevance": "central",
+    "explanation": "los autores redefinen radicalmente su topografia y funcionamiento para liberarlo del marco estrictamente familiar."
+  },
+  "b5_c_v1_cfcc491aff455a39cabbc069836c66fc11f5265946552497fb799e6496a72533": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "capitalismo",
+    "definition": "modo de produccion basado en la descodificacion generalizada de flujos y su control mediante axiomas economicos y estatales.",
+    "domains": ["economia politica"],
+    "relevance": "central",
+    "explanation": "es analizado en su doble vertiente: como liberador de flujos descodificados y como opresor que los reterritorializa."
+  },
+  "b5_c_v1_d982a15d17aed2038c0bd5a0d90b855425b766a8d8333eef8133de7c865ab6a0": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "esquizanalisis",
+    "definition": "practica analitica orientada a descifrar las inversiones del deseo en el campo social y politico, disolviendo las formaciones paranoicas.",
+    "domains": ["psiquiatria"],
+    "relevance": "central",
+    "explanation": "se propone como alternativa politica y clinica al psicoanalisis edipico para liberar los flujos reprimidos."
+  },
+  "b5_c_v1_1fb0ac4f2911c831d66b2df0f113af847972295e975be8cf5b3d3e9ca0d4a1de": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "desterritorializacion",
+    "definition": "proceso mediante el cual un sistema pierde sus ataduras geograficas, culturales o institucionales originales.",
+    "domains": ["sociologia"],
+    "relevance": "secondary",
+    "explanation": "explica la dinamica expansiva del capital y la disolucion de los codigos tradicionales."
+  },
+  "b5_c_v1_e72f552253c4b101011d87f2678e55d6c258c9d7b8b1284479086eeb37f1bf90": {
+    "book_id": 5,
+    "file": "el_anti-edipo.json",
+    "knowledge_status": "recognized",
+    "name": "reterritorializacion",
+    "definition": "proceso compensatorio de reconstruccion de codigos, identidades o limites tras una desterritorializacion.",
+    "domains": ["sociologia"],
+    "relevance": "secondary",
+    "explanation": "utilizado para mostrar como el capitalismo y la familia reeditan nuevas formas de sujecion."
+  },
+  "b4_c_v1_e4575d31b7689b0e82ab69e40c4764ed341ccb0f1cb547beda647603001889fb": {
+    "book_id": 4,
+    "file": "el_extranjero.json",
+    "knowledge_status": "recognized",
+    "name": "lo absurdo",
+    "definition": "condicion resultante de la confrontacion entre la busqueda humana de significado y el silencio indiferente del universo.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "es el eje conceptual que atraviesa toda la novela, manifestado en la conducta y las reflexiones finales de meursault."
+  },
+  "b4_c_v1_533894249d7d18a086ced9bfa1e3b46cedf0c1694f3e1e51da92ca4d44de9a25": {
+    "book_id": 4,
+    "file": "el_extranjero.json",
+    "knowledge_status": "recognized",
+    "name": "indiferencia",
+    "definition": "ausencia de afecto, interes o empatia hacia situaciones o normas que otros consideran fundamentales.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "representa el rasgo psicologico y existencial principal del protagonista ante la muerte de su madre y su propio juicio."
+  },
+  "b4_c_v1_77b30c94e57e52839da5348f17529c2da1fba8df29a9a80697ef35afd3092cc2": {
+    "book_id": 4,
+    "file": "el_extranjero.json",
+    "knowledge_status": "recognized",
+    "name": "condena social",
+    "definition": "proceso mediante el cual un grupo juzga y excluye a un individuo por violar normas implicitas de conducta mas que por leyes objetivas.",
+    "domains": ["sociologia"],
+    "relevance": "secondary",
+    "explanation": "se observa en el juicio contra meursault, donde se le juzga mas por no llorar en el funeral de su madre que por el homicidio."
+  },
+  "b4_c_v1_66b5f8b305259fe061d62d8f4cfc01f79ac51a42eb37e101be25b813c8281ca7": {
+    "book_id": 4,
+    "file": "el_extranjero.json",
+    "knowledge_status": "recognized",
+    "name": "determinismo fisico",
+    "definition": "condicionamiento del comportamiento y la conciencia humana por factores ambientales y corporales.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "se manifiesta en la influencia directa del calor y la luz solar sobre los actos de meursault en la playa."
+  },
+  "b11_c_v1_9ec2443b2a257d6d0297c92f3356b2eaa1b0672a4c0be6a55ec3e2130b1f5579": {
+    "book_id": 11,
+    "file": "el_mesias_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "presciencia",
+    "definition": "facultad de conocer eventos futuros antes de que ocurran.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "en la obra, la presciencia determina las decisiones de paul atreides y cuestiona la existencia del libre albedrio."
+  },
+  "b11_c_v1_e3e2972894539f27d815fa74d6d14739eed12ec7cbf489de966fd7494a3c0ec5": {
+    "book_id": 11,
+    "file": "el_mesias_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "mesianismo",
+    "definition": "expectativa de la llegada de un salvador que redimira a un grupo o a la humanidad.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "la novela analiza como el culto al lider se transforma en una estructura de opresion politica."
+  },
+  "b11_c_v1_5dc16bd5c4c6d212aed0d10fde3d25453ca99d04a4f61b9643f7ba5f4129844e": {
+    "book_id": 11,
+    "file": "el_mesias_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "poder politico",
+    "definition": "capacidad de imponer la propia voluntad sobre la conducta de los otros.",
+    "domains": ["ciencia politica"],
+    "relevance": "central",
+    "explanation": "se examinan las conspiraciones y las maquinaciones necesarias para mantener un imperio interestelar."
+  },
+  "b11_c_v1_e3b189e42ad2ad1b7e362711b5c9b33cfc219120d692c08733e6e059c9d1d6c6": {
+    "book_id": 11,
+    "file": "el_mesias_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "mito",
+    "definition": "relato fabuloso o creencia colectiva que sustenta la identidad de una comunidad.",
+    "domains": ["antropologia"],
+    "relevance": "secondary",
+    "explanation": "paul queda atrapado en el mito que el mismo genero, convirtiendose en prisionero de su propia leyenda."
+  },
+  "b11_c_v1_0db11552c86fbd110646ae7c14b782d9443bd8ca7564b718d4ab3f918f846c6a": {
+    "book_id": 11,
+    "file": "el_mesias_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "determinismo",
+    "definition": "doctrina filosofica que sostiene que todos los eventos estan causados por eventos anteriores.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "el camino dorado y las visiones de paul reflejan una tension constante entre la determinacion y la accion."
+  },
+  "b8_c_v1_b37869f1e499906ab488942ed053a464c6cd1361894c93b882cd05824a92a8ab": {
+    "book_id": 8,
+    "file": "el_mundo_y_sus_demonios.json",
+    "knowledge_status": "recognized",
+    "name": "metodo cientifico",
+    "definition": "proceso sistematico de indagacion que implica la formulacion de hipotesis, la experimentacion rigurosa y la contrastacion empirica para adquirir conocimientos sobre el mundo natural.",
+    "domains": ["filosofia de la ciencia"],
+    "relevance": "central",
+    "explanation": "sagan lo presenta como el estandar definitivo para validar cualquier afirmacion sobre la realidad fisica."
+  },
+  "b8_c_v1_396b1f9458e20d123441e0129608e16fa399c97cd5412f61d03d814fa7eaca7c": {
+    "book_id": 8,
+    "file": "el_mundo_y_sus_demonios.json",
+    "knowledge_status": "recognized",
+    "name": "escepticismo",
+    "definition": "actitud critica que cuestiona la veracidad de las afirmaciones que carecen de evidencia empirica suficiente.",
+    "domains": ["epistemologia"],
+    "relevance": "central",
+    "explanation": "es defendido como la defensa principal contra el engaño, la credulidad y las falacias cognitivas."
+  },
+  "b8_c_v1_49be63409b46291286ecf489f99b0e18fe6a3b873aec94d8c7b3e0fddc004fe8": {
+    "book_id": 8,
+    "file": "el_mundo_y_sus_demonios.json",
+    "knowledge_status": "recognized",
+    "name": "pseudociencia",
+    "definition": "conjunto de creencias, practicas o afirmaciones que se presentan como cientificas pero que no siguen el metodo cientifico ni admiten refutacion empirica.",
+    "domains": ["sociologia de la ciencia"],
+    "relevance": "central",
+    "explanation": "es el objeto principal de critica de la obra, analizando sus mecanismos de persistencia social."
+  },
+  "b8_c_v1_cc75150c9f158d28cf98e37fccc5eacb9f3c245b47859594aef4484f553eb090": {
+    "book_id": 8,
+    "file": "el_mundo_y_sus_demonios.json",
+    "knowledge_status": "recognized",
+    "name": "analfabetismo cientifico",
+    "definition": "desconocimiento generalizado de los principios basicos de la ciencia y del funcionamiento del pensamiento empirico en la poblacion.",
+    "domains": ["educacion"],
+    "relevance": "secondary",
+    "explanation": "sagan argumenta que esta condicion hace a los ciudadanos vulnerables a la manipulacion y al pensamiento magico."
+  },
+  "b8_c_v1_1efcc5f2442c94f0719db88ed3ce1c6f375219bafd046734edd7b6d06fe9c8a5": {
+    "book_id": 8,
+    "file": "el_mundo_y_sus_demonios.json",
+    "knowledge_status": "recognized",
+    "name": "sesgo de confirmacion",
+    "definition": "tendencia cognitiva a favorecer, buscar y recordar la informacion que confirma las propias creencias previas, ignorando la evidencia contradictoria.",
+    "domains": ["psicologia cognitiva"],
+    "relevance": "secondary",
+    "explanation": "se utiliza para explicar por que las personas aceptan creencias infundadas a pesar de la falta de pruebas."
+  },
+  "b9_c_v1_8f2756079d5689e9fabf2d20b106766859ce297d19a5fab9b2d53b222e23726c": {
+    "book_id": 9,
+    "file": "el_proceso.json",
+    "knowledge_status": "recognized",
+    "name": "burocracia",
+    "definition": "sistema de organizacion administrativa caracterizado por jerarquias rigurosas, normas impersonales y procesos complejos.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "el tribunal y sus oficinas operan como una caricatura hiperbolica de la burocracia totalitaria e inaccesible."
+  },
+  "b9_c_v1_b4df7c09dad1fba2a79be38978e10bf87166508f5514028dafb1604f69f667b4": {
+    "book_id": 9,
+    "file": "el_proceso.json",
+    "knowledge_status": "recognized",
+    "name": "absurdo",
+    "definition": "condicion en la que la busqueda humana de significado choca con la indiferencia o irracionalidad del universo.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "la situacion de josef k. ejemplifica la confrontacion con una realidad carente de sentido logico o explicativo."
+  },
+  "b9_c_v1_3a3af0883da95f1842cafa960f3039d9e716b771f984f1ec93d67d67746b9cdb": {
+    "book_id": 9,
+    "file": "el_proceso.json",
+    "knowledge_status": "recognized",
+    "name": "culpa",
+    "definition": "responsabilidad imputada a un sujeto por la comision de un acto reprobable, ya sea moral o legal.",
+    "domains": ["derecho"],
+    "relevance": "central",
+    "explanation": "la culpa en la obra no requiere de una accion previa, sino que se asume como una condicion ontologica del acusado."
+  },
+  "b9_c_v1_fc95c1b3bef8000de15ff8b47b1c1c9ed809d83136d2e9ce2929a806e9343811": {
+    "book_id": 9,
+    "file": "el_proceso.json",
+    "knowledge_status": "recognized",
+    "name": "alienacion",
+    "definition": "proceso mediante el cual el individuo se siente extrañado de su entorno, de su trabajo o de si mismo.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "josef k. se experimenta a si mismo como un extraño dentro de su propia vida y de las instituciones que deberian protegerlo."
+  },
+  "b9_c_v1_8d9e39e59e8ca96f7b4f4220f1e4507a77535a02dc5ae72bc91107c4c6744bbb": {
+    "book_id": 9,
+    "file": "el_proceso.json",
+    "knowledge_status": "recognized",
+    "name": "autoridad",
+    "definition": "poder legitimado que se ejerce sobre otros, reconocido o impuesto dentro de una estructura social.",
+    "domains": ["ciencia politica"],
+    "relevance": "secondary",
+    "explanation": "la novela examina como la autoridad se legitima a si misma sin necesidad de justificar sus fundamentos ante el ciudadano."
+  },
+  "b21_c_v1_83d344e5b40dc2bebcaa0b76a49899e81611e281acf4f2525654ffda0edc21f2": {
+    "book_id": 21,
+    "file": "el_tunel.json",
+    "knowledge_status": "recognized",
+    "name": "aislamiento existencial",
+    "definition": "condicion por la cual el individuo se experimenta a si mismo como radicalmente separado de los demas y del mundo.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "castel experimenta su vida como un transito por un tunel oscuro y solitario, incapaz de alcanzar verdaderamente a los otros."
+  },
+  "b21_c_v1_26366abbcb1bb68f50683b6f2309c1d6dbf05a5efdbba712c0934f8ff56e5689": {
+    "book_id": 21,
+    "file": "el_tunel.json",
+    "knowledge_status": "recognized",
+    "name": "obsesion",
+    "definition": "preocupacion persistente y recurrente de la mente por una idea o persona que domina el pensamiento.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "la relacion de castel con maria se convierte en una dinamica obsesiva donde cada gesto es analizado minuciosamente buscando una explicacion racional."
+  },
+  "b21_c_v1_3f422597503cda8be49b5a23312fe8ec2c83dcbc5c209e066194f9e06344c0c5": {
+    "book_id": 21,
+    "file": "el_tunel.json",
+    "knowledge_status": "recognized",
+    "name": "comunicacion",
+    "definition": "proceso de transmision de informacion y significado entre mentes o sistemas.",
+    "domains": ["comunicacion"],
+    "relevance": "central",
+    "explanation": "el tema central de la novela es el fracaso de la comunicacion, simbolizado por la metafora de los tuneles paralelos."
+  },
+  "b21_c_v1_be9e13e6ddf13070889865f19e9bd6c99ed95321245930120e5f9510470bbfb6": {
+    "book_id": 21,
+    "file": "el_tunel.json",
+    "knowledge_status": "recognized",
+    "name": "absurdo",
+    "definition": "caracteristica de la condicion humana derivada de la confrontacion entre el deseo de significado y un universo indiferente.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "la cosmovision de castel refleja tintes del pensamiento absurdisto, donde la existencia carece de una justificacion ultima."
+  },
+  "b13_c_v1_d9979d5235ebdec46435c5cd290932514a478aac4fd930d2375e626e13dced74": {
+    "book_id": 13,
+    "file": "hijos_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "presciencia",
+    "definition": "capacidad de percibir eventos futuros antes de que ocurran.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "la obra examina como la presciencia limita el libre albedrio y atrapa tanto a paul como a leto ii en futuros inevitables."
+  },
+  "b13_c_v1_534a4ed7c14c2cc2872708b1911954a7c09b0a0dab1d83a44d9c48b932c8012d": {
+    "book_id": 13,
+    "file": "hijos_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "ecologia",
+    "definition": "estudio de las relaciones entre los organismos y su entorno.",
+    "domains": ["biologia"],
+    "relevance": "central",
+    "explanation": "la transformacion climatica de arrakis es el eje central que impulsa el cambio politico y biologico en la novela."
+  },
+  "b13_c_v1_9859212af068572d3546ba24a74355d2d00dd67d81b41ecc6e6003d603b51192": {
+    "book_id": 13,
+    "file": "hijos_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "mesianismo",
+    "definition": "creencia en la llegada de un lider salvador que transformara la sociedad.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "la novela analiza los peligros de la institucionalizacion de la figura mesianica y su explotacion politica."
+  },
+  "b13_c_v1_bc56e0773b7783ac6b4b1b3b46f203f00f09c5c46a8fbde5f97c132b970dc3b7": {
+    "book_id": 13,
+    "file": "hijos_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "tirania",
+    "definition": "forma de gobierno en la que el gobernante tiene poder total sin restricciones legales.",
+    "domains": ["ciencia politica"],
+    "relevance": "central",
+    "explanation": "leto ii asume conscientemente el rol de tirano para obligar a la humanidad a valorar la libertad."
+  },
+  "b13_c_v1_727e5239291cc6fd212075f82a76e09745552bf75ace1dac611268d0f7ff5e38": {
+    "book_id": 13,
+    "file": "hijos_de_dune.json",
+    "knowledge_status": "recognized",
+    "name": "simbiosis",
+    "definition": "asociacion intima de organismos de especies diferentes para beneficio mutuo.",
+    "domains": ["biologia"],
+    "relevance": "secondary",
+    "explanation": "leto ii se fusiona con las truchas de arena para adquirir fuerza sobrehumana y longevidad."
+  },
+  "b6_c_v1_2570e77da77519ebd8aae9bb03224a4ac70ed4cde5bdb5bfde87fc35fc58a2f8": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "juego de lenguaje",
+    "definition": "conjunto formado por el lenguaje y las acciones con las que esta intrinsecamente entrelazado, constituyendo una practica social regulada.",
+    "domains": ["filosofia del lenguaje"],
+    "relevance": "central",
+    "explanation": "es el concepto central de la obra para explicar que el lenguaje funciona mediante reglas contextuales ligadas a actividades humanas."
+  },
+  "b6_c_v1_53856d96248f395397f2a7822c3948c516bfb00146f815b4940dcfd62a0f1739": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "significado como uso",
+    "definition": "tesis semantica segun la cual el significado de una expresion linguistica se determina por como es utilizada en la practica efectiva.",
+    "domains": ["filosofia del lenguaje"],
+    "relevance": "central",
+    "explanation": "reemplaza la teoria referencial del significado del tractatus por una perspectiva pragmatica y social."
+  },
+  "b6_c_v1_2a93ac7f9ec47a450d1c3ad8051f899c4dc5169981692536657bf88da8d94823": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "semejanzas de familia",
+    "definition": "red de semejanzas superpuestas y entrecruzadas que comparten los miembros de una categoria, sin que exista un conjunto unico de rasgos comunes.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "permite a wittgenstein explicar la estructura de los conceptos generales sin recurrir a esencias abstractas."
+  },
+  "b6_c_v1_0a87d79b805790bf86d66b75c9880573332b015a9fd4ab6bcb0ff804741a1e46": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "forma de vida",
+    "definition": "conjunto de practicas culturales, biologicas y sociales compartidas que sirven de trasfondo ultimo para la inteligibilidad del lenguaje.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "establece el limite antropologico y pragmatico donde se anclan los juegos de lenguaje y la justificacion de las reglas."
+  },
+  "b6_c_v1_30e4c70dd3dfcc28e94bb652c5ac90996ab642e891786710da5224f69b34b6ea": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "argumento del lenguaje privado",
+    "definition": "demostracion filosofica que niega la posibilidad de un lenguaje cuyos terminos se refieran exclusivamente a experiencias privadas e incomunicables.",
+    "domains": ["filosofia de la mente"],
+    "relevance": "central",
+    "explanation": "destruye la base del cartesianismo y del solipsismo al probar que el uso de reglas requiere criterios publicos de correccion."
+  },
+  "b6_c_v1_5444c036a609d83903c1ccbf5d1392cbad276b4eb5200011d898cf48bdd89806": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "gramatica filosofica",
+    "definition": "estudio de las reglas que determinan lo que tiene sentido decir en un lenguaje, mas alla de la mera correccion sintactica superficial.",
+    "domains": ["filosofia del lenguaje"],
+    "relevance": "secondary",
+    "explanation": "utilizada para desenmascarar las ilusiones metafisicas mediante el analisis del funcionamiento real de las expresiones."
+  },
+  "b6_c_v1_df545e5576a7fde4fcd4607a24b7819f2ab4841b55c8d6adcc0ea4e638743a74": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "seguir una regla",
+    "definition": "practica normativa que no puede explicarse exhaustivamente mediante la interpretacion, sino que se manifiesta en la actuacion ciega pero regular.",
+    "domains": ["epistemologia"],
+    "relevance": "secondary",
+    "explanation": "plantea el dilema fundamental sobre como las normas determinan la accion y el significado sin una regresion infinita."
+  },
+  "b6_c_v1_baa245d9b0fc7c4656f611510f8f47e42d20636d3d27819fdf2d62e906a9e179": {
+    "book_id": 6,
+    "file": "investigaciones_filosoficas.json",
+    "knowledge_status": "recognized",
+    "name": "terapia filosofica",
+    "definition": "concepcion de la filosofia como una actividad curativa destinada a disolver los enredos conceptuales en los que se enreda el entendimiento.",
+    "domains": ["metafilosofia"],
+    "relevance": "secondary",
+    "explanation": "define la tarea del filosofo no como la construccion de teorias, sino como la clarificacion del lenguaje para eliminar malentendidos."
+  },
+  "b7_c_v1_f1f33f26093fdc136cc31c0062ec46d08cad25dd6bfb17b82660665c4041f76e": {
+    "book_id": 7,
+    "file": "la_logica_de_la_investigacion_cientifica.json",
+    "knowledge_status": "recognized",
+    "name": "falsabilidad",
+    "definition": "propiedad de una hipotesis, teoria o enunciado de poder ser refutada o contrastada por la experiencia.",
+    "domains": ["filosofia de la ciencia"],
+    "relevance": "central",
+    "explanation": "es el nucleo central de la obra de popper, propuesto como el criterio definitivo para delimitar los enunciados cientificos de los no cientificos."
+  },
+  "b7_c_v1_1ba5ff5a115e91e76b6d7be523ddea290d63afcc8910b029290bbfe7a30bcc84": {
+    "book_id": 7,
+    "file": "la_logica_de_la_investigacion_cientifica.json",
+    "knowledge_status": "recognized",
+    "name": "induccion",
+    "definition": "proceso logico mediante el cual se obtienen conclusiones generales a partir de premisas particulares.",
+    "domains": ["logica"],
+    "relevance": "central",
+    "explanation": "popper rechaza la validez del metodo inductivo en la ciencia, argumentando que logicamente no se pueden derivar leyes universales de observaciones finitas."
+  },
+  "b7_c_v1_4a3a74bffb99c8bbd2170fa5f9be1317b92a02dfb2f204c0b4eaacac4821b433": {
+    "book_id": 7,
+    "file": "la_logica_de_la_investigacion_cientifica.json",
+    "knowledge_status": "recognized",
+    "name": "demarcacion",
+    "definition": "problema de encontrar un criterio que permita distinguir entre las ciencias empiricas por un lado, y los sistemas metafisicos y pseudocientificos por el otro.",
+    "domains": ["filosofia de la ciencia"],
+    "relevance": "central",
+    "explanation": "el autor aborda este problema historico ofreciendo la falsabilidad en lugar de la verificabilidad como solucion."
+  },
+  "b7_c_v1_10bfd1dff0a5f5a9fa0efec7d7fbb7c982214486c1927f6770a73a45c8d487ff": {
+    "book_id": 7,
+    "file": "la_logica_de_la_investigacion_cientifica.json",
+    "knowledge_status": "recognized",
+    "name": "conjetura",
+    "definition": "hipotesis provisional propuesta para explicar un fenomeno que aun no ha sido refutada.",
+    "domains": ["epistemologia"],
+    "relevance": "secondary",
+    "explanation": "describe la naturaleza inicial de las teorias cientificas en el metodo propuesto de conjeturas y refutaciones."
+  },
+  "b7_c_v1_6b3ab2581e77719c9e76a071b5814cde83adbaa53bb9181fc3f8cf4a5711dbc0": {
+    "book_id": 7,
+    "file": "la_logica_de_la_investigacion_cientifica.json",
+    "knowledge_status": "recognized",
+    "name": "refutacion",
+    "definition": "demostracion de la falsedad de una proposicion o teoria mediante la evidencia empirica.",
+    "domains": ["metodologia cientifica"],
+    "relevance": "central",
+    "explanation": "es el motor del avance cientifico, ya que una teoria sobrevive solo mientras resiste los intentos rigurosos de refutacion."
+  },
+  "b7_c_v1_dbca8ef820793ab56dc5fdbf972396782547f30ef6d74ebc4460fb8d1fea88bb": {
+    "book_id": 7,
+    "file": "la_logica_de_la_investigacion_cientifica.json",
+    "knowledge_status": "recognized",
+    "name": "enunciado basico",
+    "definition": "enunciado singular que sirve como premisa en una contrastacion empirica y describe un acontecimiento observable.",
+    "domains": ["logica de la ciencia"],
+    "relevance": "secondary",
+    "explanation": "son la base empirica sobre la cual se decide si una teoria es falsada en un momento dado."
+  },
+  "b1_c_v1_98d784aae5b62a36e91cecfa97644c8c5d77ba156cad6d1ecf368623af868037": {
+    "book_id": 1,
+    "file": "la_metamorfosis.json",
+    "knowledge_status": "recognized",
+    "name": "alienacion",
+    "definition": "proceso por el cual el individuo se siente extraño respecto a su trabajo, a su producto y a si mismo.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "gregor experimenta una alienacion radical previa y posterior a su metamorfosis, simbolizada por su rutinaria vida como viajante de comercio."
+  },
+  "b1_c_v1_2c864bc02df445436fb477a68e2b25717ebfcdc5d7d23dbc7ba7c581e4e17b33": {
+    "book_id": 1,
+    "file": "la_metamorfosis.json",
+    "knowledge_status": "recognized",
+    "name": "absurdo",
+    "definition": "condicion en la que la existencia humana carece de significado o proposito racional inherente.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "la transformacion de gregor ocurre sin explicacion ni logica, confrontando a los personajes con una realidad irracional."
+  },
+  "b1_c_v1_9bc5c745e3247c77ecd54b35790ffaf813908a4e7f0344b401c3f5f97ba2e465": {
+    "book_id": 1,
+    "file": "la_metamorfosis.json",
+    "knowledge_status": "recognized",
+    "name": "deshumanizacion",
+    "definition": "proceso mediante el cual se priva a una persona de sus cualidades humanas, dignidad o derechos.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "la familia de gregor progresivamente deja de reconocerlo como humano, tratandolo como una carga molesta e insoportable."
+  },
+  "b1_c_v1_814da66da18934e48e1412c3c1948901113ac1d644e65f7e0fcc07d09f6885ce": {
+    "book_id": 1,
+    "file": "la_metamorfosis.json",
+    "knowledge_status": "recognized",
+    "name": "culpa",
+    "definition": "sentimiento de responsabilidad o remordimiento por una accion u omision propia.",
+    "domains": ["psicologia"],
+    "relevance": "secondary",
+    "explanation": "gregor experimenta un persistente sentimiento de culpa por el peso economico y emocional que su estado impone a su familia."
+  },
+  "b1_c_v1_00af2f599c03df9dc16e725353485c890edfdcbadc6ad558bba1e2fa7403f587": {
+    "book_id": 1,
+    "file": "la_metamorfosis.json",
+    "knowledge_status": "recognized",
+    "name": "identidad",
+    "definition": "conjunto de rasgos propios de un individuo que lo caracterizan frente a los demas.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "la perdida de la forma humana de gregor cuestiona los limites de su subjetividad y su lugar en el mundo."
+  },
+  "b3_c_v1_8f1a9d68efeff22c7223fd8f591b65f2c2c8ef62cc384cb66e216d1c261e7e0c": {
+    "book_id": 3,
+    "file": "la_nausea.json",
+    "knowledge_status": "recognized",
+    "name": "nausea",
+    "definition": "sensacion de malestar fisico y visceral provocada por la revelacion de la contingencia radical del ser.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "es el fenomeno central que experimenta roquentin al percibir la viscosidad y redundancia de la existencia material sin sentido."
+  },
+  "b3_c_v1_589df468b6fa347cae37776b3492d9c60a655cd1a2ea00b49041ef5f9bf3655f": {
+    "book_id": 3,
+    "file": "la_nausea.json",
+    "knowledge_status": "recognized",
+    "name": "contingencia",
+    "definition": "cualidad de aquello que no es necesario ni imposible, sino que simplemente es, sin razon de ser.",
+    "domains": ["ontologia"],
+    "relevance": "central",
+    "explanation": "la novela plantea que todo lo existente es superfluo y carece de una justificacion ultima para su presencia."
+  },
+  "b3_c_v1_2e27272cd259f7677645632e366b39cd6f88a1976b04ae26284c972e75104c32": {
+    "book_id": 3,
+    "file": "la_nausea.json",
+    "knowledge_status": "recognized",
+    "name": "existencia precede a la esencia",
+    "definition": "principio ontologico segun el cual el ser humano aparece primero en el mundo y solo despues se define a si mismo mediante sus actos.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "es la premisa existencialista fundamental que el protagonista descubre empiricamente a traves de su crisis."
+  },
+  "b3_c_v1_87c2574ad2cd82a2c8dfabeec08a7a1bbb3dc0239c13d1e0b3f10403726efc62": {
+    "book_id": 3,
+    "file": "la_nausea.json",
+    "knowledge_status": "recognized",
+    "name": "mala fe",
+    "definition": "actitud de autoengaño en la cual una persona adopta valores ajenos o roles fijos para huir de su libertad y responsabilidad.",
+    "domains": ["psicologia filosofica"],
+    "relevance": "secondary",
+    "explanation": "roquentin observa y rechaza la mala fe en los burgueses de bouville que buscan justificar sus vidas mediante convenciones sociales."
+  },
+  "b3_c_v1_614415a841e66cc2db6517aa7d3c406b6b9ecf6eaa7604e60719b25eec435869": {
+    "book_id": 3,
+    "file": "la_nausea.json",
+    "knowledge_status": "recognized",
+    "name": "aventura",
+    "definition": "categoria narrativa y vivencial caracterizada por un principio y un fin claros que dotan de sentido a los acontecimientos.",
+    "domains": ["estetica"],
+    "relevance": "secondary",
+    "explanation": "el protagonista analiza la imposibilidad de vivir una autentica aventura en el presente debido a la fragmentacion del tiempo y la falta de necesidad."
+  },
+  "b18_c_v1_1998db3493b4d69aae73493c7e7ef2a91fe05a6ca70e8065fa5e98dfaaef59bb": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "lucha de clases",
+    "definition": "motor del cambio historico derivado del antagonismo entre sectores sociales con intereses economicos opuestos.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "es el eje central mediante el cual la obra explica toda la dinamica historica y social de la humanidad."
+  },
+  "b18_c_v1_10bc1cb7627f9962bd217b2c753981a8ee83743ebf5f9b294de5126d6a128c44": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "materialismo historico",
+    "definition": "enfoque metodologico que atribuye el desarrollo de las sociedades humanas a factores materiales y economicos.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "proporciona el marco teorico subyacente para interpretar la evolucion de las instituciones y las ideas a partir de la economia."
+  },
+  "b18_c_v1_daf3b9369cbe99c71ef6c23f65520a9d8b6d7b507d8bcd696635d538c36415ad": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "proletariado",
+    "definition": "clase social de trabajadores asalariados que no poseen medios de produccion propios y venden su fuerza de trabajo.",
+    "domains": ["economia"],
+    "relevance": "central",
+    "explanation": "es identificado como el sujeto revolucionario destinado a derrocar el orden burgues."
+  },
+  "b18_c_v1_172dc4b220efa55ab3242a4fb427efcef36c8973c1a2af1bf2ab20ebc8e59158": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "burguesia",
+    "definition": "clase social propietaria de los medios de produccion y empleadora del trabajo asalariado en el sistema capitalista.",
+    "domains": ["economia"],
+    "relevance": "central",
+    "explanation": "se analiza su origen, su revolucionario papel economico y su dominio politico sobre la sociedad moderna."
+  },
+  "b18_c_v1_3ad91aeb23e1f4a7602598703e1ef9fd88bdb70d507573a2efd0158d9803b872": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "plusvalia",
+    "definition": "valor generado por el trabajador por encima de su salario que es apropiado por el capitalista.",
+    "domains": ["economia"],
+    "relevance": "secondary",
+    "explanation": "fundamenta la explotacion economica sobre la cual se construye la acumulacion de capital."
+  },
+  "b18_c_v1_a3de27988ade073a27c475e4465a7c194ee0b694b8347a5efd31695bb6f9b76e": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "alienacion",
+    "definition": "proceso mediante el cual el individuo se siente extraño respecto al producto de su trabajo y a su propia naturaleza.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "describe la deshumanizacion del trabajador bajo las condiciones del sistema de produccion industrial."
+  },
+  "b18_c_v1_ccf0d76cab5f3dfbbce5236ce91b8a879b52e380eb7f92df3490a80fca29b058": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "modo de produccion",
+    "definition": "forma en que se organiza la actividad economica en una sociedad, incluyendo fuerzas productivas y relaciones de produccion.",
+    "domains": ["economia"],
+    "relevance": "central",
+    "explanation": "sirve de base para definir las distintas epocas historicas y su superestructura juridica y politica."
+  },
+  "b18_c_v1_9f13b6a2d3d0e70b5af21bd62e17653f87497faa4cea3b11fa42fe7322b4e5d6": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "revolucion social",
+    "definition": "cambio radical y profundo en las estructuras politicas, economicas y sociales de una sociedad.",
+    "domains": ["politica"],
+    "relevance": "central",
+    "explanation": "se plantea como el mecanismo inevitable para la transicion del capitalismo al comunismo."
+  },
+  "b18_c_v1_be3dca98cee6ea3a347e6fb37e94f5c9ecc7e6f8b68428980a13d6863aef057a": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "propiedad privada",
+    "definition": "derecho juridico de exclusion sobre los medios de produccion y bienes de capital.",
+    "domains": ["derecho"],
+    "relevance": "central",
+    "explanation": "el texto aboga especificamente por la abolicion de la propiedad burguesa de los medios de produccion."
+  },
+  "b18_c_v1_6d239b95c54ac00848db2a6a064635162a9b900f1c0c6908b8146f608b1a7498": {
+    "book_id": 18,
+    "file": "manifiesto_comunista.json",
+    "knowledge_status": "recognized",
+    "name": "ideologia",
+    "definition": "sistema de ideas, creencias y valores que legitiman las relaciones de poder de la clase dominante.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "explica como las ideas dominantes en cada epoca son las ideas de su clase dominante."
+  },
+  "b16_c_v1_46f3b9db200a6bd4471b69674813c6c579695a688e83ba7271138251d6eb238c": {
+    "book_id": 16,
+    "file": "maus.json",
+    "knowledge_status": "recognized",
+    "name": "memoria colectiva",
+    "definition": "conjunto de recuerdos y representaciones del pasado que un grupo social comparte, transmite y construye conjuntamente.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "la obra funciona como un acto de preservacion de la memoria historica y familiar sobre el holocausto."
+  },
+  "b16_c_v1_e30573cf0ed71538b664195f0d92e8f240a25fbabaae2438521b52ad68431aba": {
+    "book_id": 16,
+    "file": "maus.json",
+    "knowledge_status": "recognized",
+    "name": "trauma intergeneracional",
+    "definition": "transmision del impacto emocional y psicologico de un evento traumatico desde la primera generacion afectada hacia sus descendientes.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "se refleja en la tensa relacion entre el autor y su padre, marcados por la experiencia concentracionaria."
+  },
+  "b16_c_v1_0815fc857d44ae3a94dbb89cd3f22f74bf95c198a8b0286125ef34d69cd53b49": {
+    "book_id": 16,
+    "file": "maus.json",
+    "knowledge_status": "recognized",
+    "name": "deshumanizacion",
+    "definition": "proceso mediante el cual se priva a un grupo o individuo de sus atributos humanos basicos.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "es el mecanismo ideologico central representado a traves del sistema nazi y la metafora animal de la obra."
+  },
+  "b16_c_v1_3f5907df8ebeeef7e6bfb15797fe7d20440a3cb52c8649c98f80215f7618be22": {
+    "book_id": 16,
+    "file": "maus.json",
+    "knowledge_status": "recognized",
+    "name": "supervivencia",
+    "definition": "accion y efecto de conservar la vida ante situaciones extremas de peligro mortal.",
+    "domains": ["antropologia"],
+    "relevance": "central",
+    "explanation": "el relato detalla las estrategias practicas, morales y psicologicas empleadas por vladek para mantenerse con vida."
+  },
+  "b19_c_v1_6a9ffb4db6d2c9250660172904892c23479714ed63606844240dac60edaf4ef8": {
+    "book_id": 19,
+    "file": "mas_alla_del_bien_y_del_mal.json",
+    "knowledge_status": "recognized",
+    "name": "voluntad de poder",
+    "definition": "principio ontologico y psicologico segun el cual todo impulso vital busca la autoexpasion, el dominio y la creacion de sentido.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "se utiliza para explicar la dinamica fundamental detras de la creacion de valores y la accion humana."
+  },
+  "b19_c_v1_3c0bfbc3e1cfe599a49e984d2a369171eb70fb99250b2ccf7f5521d1f4d99636": {
+    "book_id": 19,
+    "file": "mas_alla_del_bien_y_del_mal.json",
+    "knowledge_status": "recognized",
+    "name": "nihilismo",
+    "definition": "proceso historico y filosofico en el cual los valores supremos pierden su validez y se desvalorizan.",
+    "domains": ["filosofia"],
+    "relevance": "central",
+    "explanation": "es el diagnostico central que nietzsche hace sobre la cultura europea y la crisis de la modernidad."
+  },
+  "b19_c_v1_87e860386d8142e3b917bfdd8401f4c89a45adacf67ca333c6f2add5f7e15745": {
+    "book_id": 19,
+    "file": "mas_alla_del_bien_y_del_mal.json",
+    "knowledge_status": "recognized",
+    "name": "perspectivismo",
+    "definition": "tesis epistemologica que sostiene que todo conocimiento e interpretacion depende de una perspectiva particular.",
+    "domains": ["epistemologia"],
+    "relevance": "central",
+    "explanation": "funda la critica a la pretension de objetividad y verdad absoluta en la filosofia dogmatica."
+  },
+  "b19_c_v1_39f08b0c7ecdd2ac2b204af4924b3ee2db1a8fadc925e749669e65c3c97cae38": {
+    "book_id": 19,
+    "file": "mas_alla_del_bien_y_del_mal.json",
+    "knowledge_status": "recognized",
+    "name": "moral de amos y moral de esclavos",
+    "definition": "tipologia historica de la moral que distingue entre aquella basada en la nobleza y la autoafirmacion y aquella basada en el resentimiento.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "permite analizar la genealogia de los conceptos morales predominantes en occidente."
+  },
+  "b19_c_v1_89f32252abf39fac673dc4e95fedcd07241a0a95473fe89ae801b7cd0d60e215": {
+    "book_id": 19,
+    "file": "mas_alla_del_bien_y_del_mal.json",
+    "knowledge_status": "recognized",
+    "name": "eterno retorno",
+    "definition": "hipotesis cosmologica y prueba etica que postula la repeticion infinita de todos los eventos del universo.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "aparece como el criterio maximo para medir la afirmacion de la vida frente al nihilismo."
+  },
+  "b19_c_v1_3e38c0dc0dbaec836a5a4c49e2491070c220a4ab9f96c905a84788979dd58d56": {
+    "book_id": 19,
+    "file": "mas_alla_del_bien_y_del_mal.json",
+    "knowledge_status": "recognized",
+    "name": "dogmatismo",
+    "definition": "actitud filosofica que acepta premisas sin examen critico y afirma verdades absolutas.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "es el principal blanco de critica en la historia de la metafisica que realiza la obra."
+  },
+  "b2_c_v1_bb22316a8202cb5f6c1d2ac3d7eb1027bd1e17f097a77ab139d10b80191301e8": {
+    "book_id": 2,
+    "file": "oyasumi_punpun.json",
+    "knowledge_status": "recognized",
+    "name": "alienacion social",
+    "definition": "estado de aislamiento y estranamiento del individuo respecto a la sociedad, su comunidad o su propio trabajo.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "punpun y los personajes secundarios experimentan una profunda desconexion con su entorno social, lo que exacerba sus crisis existenciales."
+  },
+  "b2_c_v1_c7a92d32a3f1b1464ea4ddd5247323cda9b8ca7d2c08c7c1226dbc7aadab1aac": {
+    "book_id": 2,
+    "file": "oyasumi_punpun.json",
+    "knowledge_status": "recognized",
+    "name": "trauma infantil",
+    "definition": "daño psicologico duradero resultante de experiencias emocionalmente dolorosas o amenazantes durante la infancia.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "las experiencias tempranas de punpun, especialmente la violencia familiar y el abandono, determinan su desarrollo psicologico y sus patrones de conducta adulta."
+  },
+  "b2_c_v1_936114c062515e7da3a0b97cdc9a0d2b752559a1d33cce733b9b71fcdf5b9714": {
+    "book_id": 2,
+    "file": "oyasumi_punpun.json",
+    "knowledge_status": "recognized",
+    "name": "absurdo existencial",
+    "definition": "conflicto entre la tendencia humana a buscar el significado inherente y la fria indiferencia del universo.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "la obra refleja la falta de sentido trascendente en las vivencias de los personajes, enfrentados a una cotidianidad vacia."
+  },
+  "b2_c_v1_1b3a2e72dada90e8b10f2024e64ed01c1cfd09fbac7753c87ab4002b9eb872e8": {
+    "book_id": 2,
+    "file": "oyasumi_punpun.json",
+    "knowledge_status": "recognized",
+    "name": "disociacion",
+    "definition": "mecanismo de defensa psicologico que implica la desconexion entre los pensamientos, la identidad, la conciencia y la memoria.",
+    "domains": ["psicologia"],
+    "relevance": "secondary",
+    "explanation": "punpun recurre frecuentemente a alterar su percepcion de si mismo y de su entorno (representandose de distintas formas) para lidiar con el dolor insoportable."
+  },
+  "b2_c_v1_5fcf256d22b33e1aa0cab8d87f5b07780560a131a57d5e19de2aacd56ffb1a9e": {
+    "book_id": 2,
+    "file": "oyasumi_punpun.json",
+    "knowledge_status": "recognized",
+    "name": "determinismo psicologico",
+    "definition": "teoria que sostiene que todas las acciones y elecciones humanas estan completamente determinadas por eventos y estados mentales previos.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "el manga examina si los personajes estan condenados a repetir los errores de sus padres debido a su condicionamiento temprano."
+  },
+  "b17_c_v1_356473d906362242d8d4ad4b1a6fc77e167b62babcc3e40bff334b06891d3982": {
+    "book_id": 17,
+    "file": "persepolis.json",
+    "knowledge_status": "recognized",
+    "name": "fundamentalismo religioso",
+    "definition": "corriente ideologica que propugna la aplicacion estricta y literal de los dogmas religiosos a la vida publica y politica.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "la obra examina la transformacion de iran tras la revolucion y como el fundamentalismo impregna las leyes, la educacion y las costumbres."
+  },
+  "b17_c_v1_19203ae5bb930541af6b2c49a3881e9cb688cad6e8c1f35ea5f5d8a75d2c1127": {
+    "book_id": 17,
+    "file": "persepolis.json",
+    "knowledge_status": "recognized",
+    "name": "identidad cultural",
+    "definition": "conjunto de valores, tradiciones y simbolos que definen el sentido de pertenencia de un individuo o grupo a una comunidad.",
+    "domains": ["antropologia"],
+    "relevance": "central",
+    "explanation": "marjane experimenta una constante tension entre su herencia cultural persa y la cultura occidental durante su estancia en europa."
+  },
+  "b17_c_v1_6355c5814d1e3df51de7eed3bcf85cd0270c49fbd566d9ac33d92d37eb71762a": {
+    "book_id": 17,
+    "file": "persepolis.json",
+    "knowledge_status": "recognized",
+    "name": "exilio",
+    "definition": "separacion de una persona de su tierra natal, ya sea por motivos politicos o voluntarios.",
+    "domains": ["sociologia"],
+    "relevance": "secondary",
+    "explanation": "el desplazamiento a austria marca una ruptura crucial en la biografia de la protagonista y en su percepcion del hogar."
+  },
+  "b17_c_v1_31481b25b96214fd5d0dae9eead2e8117998714c5cc7a28c8aabfab5ce499284": {
+    "book_id": 17,
+    "file": "persepolis.json",
+    "knowledge_status": "recognized",
+    "name": "autoritarismo",
+    "definition": "sistema politico que basa su poder en la falta de pluralismo politico y en el control centralizado de las instituciones.",
+    "domains": ["ciencia politica"],
+    "relevance": "central",
+    "explanation": "la censura, la persecucion de opositores y el control de la moral publica son elementos constantes del regimen que retrata la obra."
+  },
+  "b17_c_v1_698ee5093f9e7d0e59bf5953c3d78c612cd0782ef12e31b5aec31c9b2a1d80b9": {
+    "book_id": 17,
+    "file": "persepolis.json",
+    "knowledge_status": "recognized",
+    "name": "memoria colectiva",
+    "definition": "recuerdo compartido del pasado que construye un grupo social y que da cohesion a su identidad.",
+    "domains": ["historia"],
+    "relevance": "secondary",
+    "explanation": "la autora utiliza su testimonio personal para documentar y transmitir un periodo traumatico de la historia contemporanea de iran."
+  },
+  "b15_c_v1_f849e206b3d8a541d9dc86eb60f9d1dafeb6be81f8bde0240d09afd341c21e27": {
+    "book_id": 15,
+    "file": "tokio_blues.json",
+    "knowledge_status": "recognized",
+    "name": "duelo",
+    "definition": "proceso psicologico y emocional que se manifiesta tras una perdida significativa.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "el duelo por el suicidio del mejor amigo de naoko y de toru estructura las relaciones y el estado animico de los protagonistas."
+  },
+  "b15_c_v1_8c58498f19a4b379f1379abdf0cf5b9bd3b46f677c57c847f6fdc32cef07bf84": {
+    "book_id": 15,
+    "file": "tokio_blues.json",
+    "knowledge_status": "recognized",
+    "name": "alienacion",
+    "definition": "estado de aislamiento o estranamiento de un individuo respecto a su sociedad o a si mismo.",
+    "domains": ["sociologia"],
+    "relevance": "central",
+    "explanation": "refleja la desconexion de los personajes frente a las expectativas sociales de la japon de los anos sesenta."
+  },
+  "b15_c_v1_baf61d7a15a5b0a14581cf4bee1427049f6449804c3996a61731d516b1126f4a": {
+    "book_id": 15,
+    "file": "tokio_blues.json",
+    "knowledge_status": "recognized",
+    "name": "nostalgia",
+    "definition": "sentimiento de pena o melancolia por el pasado o por tiempos lejanos.",
+    "domains": ["psicologia"],
+    "relevance": "secondary",
+    "explanation": "es el tono dominante a traves del cual el narrador adulto recuerda su juventud universitaria."
+  },
+  "b15_c_v1_868e40fe39d0353491ab0512c58740b4a201b20e169ac858f32dce70ba7e4392": {
+    "book_id": 15,
+    "file": "tokio_blues.json",
+    "knowledge_status": "recognized",
+    "name": "suicidio",
+    "definition": "acto de quitarse la propia vida de forma voluntaria.",
+    "domains": ["psicologia"],
+    "relevance": "central",
+    "explanation": "funciona como el evento traumatico central que condiciona la psicologia de los personajes y sus lazos afectivos."
+  },
+  "b15_c_v1_b6f01fe497ae6890e98c3b95c665afc99c3681a22145f0c2fc0c637e807c8833": {
+    "book_id": 15,
+    "file": "tokio_blues.json",
+    "knowledge_status": "recognized",
+    "name": "memoria",
+    "definition": "capacidad mental para registrar, almacenar y recuperar informacion y experiencias pasadas.",
+    "domains": ["filosofia"],
+    "relevance": "secondary",
+    "explanation": "la novela misma es un ejercicio de evocacion y reconstruccion del pasado a traves del recuerdo."
+  },
+  "b15_c_v1_feb762c2fcda3e42b73fae276442afc17f4618670de390123dadbda6b2a512e7": {
+    "book_id": 15,
+    "file": "tokio_blues.json",
+    "knowledge_status": "recognized",
+    "name": "sexualidad",
+    "definition": "conjunto de condiciones anatomicas, fisiologicas y psicologicas que caracterizan el sexo de cada individuo.",
+    "domains": ["psicologia"],
+    "relevance": "secondary",
+    "explanation": "es utilizada por los personajes como un intento fallido o parcial de superar el vacio emocional y conectar con otros."
+  }
+}

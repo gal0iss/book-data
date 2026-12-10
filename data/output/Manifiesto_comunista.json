@@ -1,0 +1,91 @@
+{
+  "book_id": 18,
+  "knowledge_status": "recognized",
+  "summary": "el manifiesto comunista expone la concepcion materialista de la historia, argumentando que la sociedad humana ha avanzado a traves de la lucha de clases. analiza el ascenso de la burguesia, el desarrollo del proletariado y la inevitabilidad de una revolucion que abolira la propiedad privada burguesa para establecer una sociedad sin clases.",
+  "central_questions": [
+    "como ha evolucionado la estructura de clases en la historia de las sociedades humanas?",
+    "cual es el papel historico de la burguesia en el desarrollo economico y social?",
+    "de que manera el sistema capitalista transforma las relaciones sociales y laborales?",
+    "cual es la mision revolucionaria del proletariado en la sociedad moderna?",
+    "que transformaciones politicas y economicas son necesarias para superar el capitalismo?"
+  ],
+  "central_theses": [
+    "la historia de todas las sociedades hasta nuestros dias es la historia de las luchas de clases.",
+    "la burguesia ha desempeñado un papel altamente revolucionario en la historia al centralizar los medios de produccion.",
+    "el desarrollo del capitalismo produce inevitablemente a su propio gravedor: el proletariado.",
+    "el poder politico del estado moderno es una junta que administra los negocios comunes de toda la burguesia.",
+    "la abolicion de la propiedad burguesa es la condicion fundamental para la emancipacion del proletariado."
+  ],
+  "concepts": [
+    {
+      "name": "lucha de clases",
+      "definition": "motor del cambio historico derivado del antagonismo entre sectores sociales con intereses economicos opuestos.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "es el eje central mediante el cual la obra explica toda la dinamica historica y social de la humanidad."
+    },
+    {
+      "name": "materialismo historico",
+      "definition": "enfoque metodologico que atribuye el desarrollo de las sociedades humanas a factores materiales y economicos.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "proporciona el marco teorico subyacente para interpretar la evolucion de las instituciones y las ideas a partir de la economia."
+    },
+    {
+      "name": "proletariado",
+      "definition": "clase social de trabajadores asalariados que no poseen medios de produccion propios y venden su fuerza de trabajo.",
+      "domains": ["economia"],
+      "relevance": "central",
+      "explanation": "es identificado como el sujeto revolucionario destinado a derrocar el orden burgues."
+    },
+    {
+      "name": "burguesia",
+      "definition": "clase social propietaria de los medios de produccion y empleadora del trabajo asalariado en el sistema capitalista.",
+      "domains": ["economia"],
+      "relevance": "central",
+      "explanation": "se analiza su origen, su revolucionario papel economico y su dominio politico sobre la sociedad moderna."
+    },
+    {
+      "name": "plusvalia",
+      "definition": "valor generado por el trabajador por encima de su salario que es apropiado por el capitalista.",
+      "domains": ["economia"],
+      "relevance": "secondary",
+      "explanation": "fundamenta la explotacion economica sobre la cual se construye la acumulacion de capital."
+    },
+    {
+      "name": "alienacion",
+      "definition": "proceso mediante el cual el individuo se siente extraño respecto al producto de su trabajo y a su propia naturaleza.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "describe la deshumanizacion del trabajador bajo las condiciones del sistema de produccion industrial."
+    },
+    {
+      "name": "modo de produccion",
+      "definition": "forma en que se organiza la actividad economica en una sociedad, incluyendo fuerzas productivas y relaciones de produccion.",
+      "domains": ["economia"],
+      "relevance": "central",
+      "explanation": "sirve de base para definir las distintas epocas historicas y su superestructura juridica y politica."
+    },
+    {
+      "name": "revolucion social",
+      "definition": "cambio radical y profundo en las estructuras politicas, economicas y sociales de una sociedad.",
+      "domains": ["politica"],
+      "relevance": "central",
+      "explanation": "se plantea como el mecanismo inevitable para la transicion del capitalismo al comunismo."
+    },
+    {
+      "name": "propiedad privada",
+      "definition": "derecho juridico de exclusion sobre los medios de produccion y bienes de capital.",
+      "domains": ["derecho"],
+      "relevance": "central",
+      "explanation": "el texto aboga especificamente por la abolicion de la propiedad burguesa de los medios de produccion."
+    },
+    {
+      "name": "ideologia",
+      "definition": "sistema de ideas, creencias y valores que legitiman las relaciones de poder de la clase dominante.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "explica como las ideas dominantes en cada epoca son las ideas de su clase dominante."
+    }
+  ]
+}

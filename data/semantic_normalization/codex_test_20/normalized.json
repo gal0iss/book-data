@@ -1,0 +1,1928 @@
+{
+  "normalized_concepts": [
+    {
+      "id": "nc_v1_a9d71c9373908f6266fa6231f10c69d2ff72ce4784c47b684db115ecc30f35ad",
+      "name": "totalitarismo",
+      "definition": "sistema politico en el que el estado ejerce la autoridad total y sin restricciones sobre la vida publica y privada.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b10_c_v1_299d3ef46120d97f4de4a5cec951ad0a55a40b647bc37c7b7bdb58214db7c169"
+      ]
+    },
+    {
+      "id": "nc_v1_6089a8baa11ee403232f7ce130bd916a741969bcf28f7a96375e1714930fa6da",
+      "name": "vigilancia masiva",
+      "definition": "monitoreo sistematico de la conducta, las actividades o la informacion de una poblacion para control social.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b10_c_v1_a2f40a14fa9da027f7d0c53dfc71c46e9e1137715e1583a3dda84672a7a48a3f"
+      ]
+    },
+    {
+      "id": "nc_v1_4616ebf2dfba844b39a2a37f428eefb5186dd72ea6b4f65f37a2e2799efb70d2",
+      "name": "neolengua",
+      "definition": "lenguaje artificial simplificado diseñado para reducir el espectro del pensamiento humano y hacer imposibles los crimenes del pensamiento.",
+      "domains": ["linguistica"],
+      "source_ids": [
+        "b10_c_v1_d625efffb1817b05a77502c657c7642450b9ec3e775162dcde36680c64697d1e"
+      ]
+    },
+    {
+      "id": "nc_v1_b2efdf883e66df0de24295c13234dd020b2263d9c022938e2d1020b7cd180194",
+      "name": "doble pensamiento",
+      "definition": "capacidad de sostener dos creencias contradictorias simultaneamente en la mente y aceptar ambas como verdaderas.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b10_c_v1_16710773e5a72d7e79b79a523de4070e001c6b7a567cca16a8d0db865d3cd34e"
+      ]
+    },
+    {
+      "id": "nc_v1_81746d4d8aeec67c10f9795dd96b58e62c29659f8c7011ac78d4ca809d8aa9c8",
+      "name": "memoria colectiva",
+      "definition": "recuerdos y representaciones del pasado que un grupo comparte, reconstruye y transmite, expuestos tanto a preservacion testimonial como a manipulacion politica.",
+      "domains": ["historia y sociologia"],
+      "source_ids": [
+        "b10_c_v1_c779878dcc16d20a8e27750987c0a55104611b3e716aaf62be30d6ea28e5731a",
+        "b16_c_v1_46f3b9db200a6bd4471b69674813c6c579695a688e83ba7271138251d6eb238c",
+        "b17_c_v1_698ee5093f9e7d0e59bf5953c3d78c612cd0782ef12e31b5aec31c9b2a1d80b9"
+      ]
+    },
+    {
+      "id": "nc_v1_5c827675546b33b9ad13e84c53b04ca9f7b017ffa43df3e42e4e58e8e7065198",
+      "name": "verdad objetiva",
+      "definition": "realidad que existe independientemente de las creencias, opiniones o deseos individuales.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b10_c_v1_a637f2fd1bc21bffc1a611370f607e49ceead74fabbb2f93b43682ed639682ef"
+      ]
+    },
+    {
+      "id": "nc_v1_7d113b3238b03aae5791be331bd3136ce1193d096e7a1989f9b6f70fcec7ace3",
+      "name": "individuacion",
+      "definition": "proceso junguiano de integracion de conciencia e inconsciente que conduce a una personalidad diferenciada de las expectativas colectivas.",
+      "domains": ["psicologia analitica"],
+      "source_ids": [
+        "b20_c_v1_738d7982b94853f63a4747cdff78d0d47d11b8cf15d72ea7ea5b4e68bab78a17"
+      ]
+    },
+    {
+      "id": "nc_v1_a63742acc33d07012e3ecd163d54071d4ccaeef5472454fbc418b9e43303ca31",
+      "name": "inconsciente colectivo",
+      "definition": "dimension psiquica compartida postulada por la psicologia junguiana como matriz de arquetipos y patrones universales.",
+      "domains": ["psicologia analitica"],
+      "source_ids": [
+        "b20_c_v1_11e0cd88875b8d1c5ee47e351cfc507c49f570164848e7dc22d64f303aa19490"
+      ]
+    },
+    {
+      "id": "nc_v1_a2b46b59349acab0d666dc1f265e7943bc0853247c0a17cc9cc3659a31571c20",
+      "name": "dualidad moral",
+      "definition": "organizacion de la experiencia en polos de bien y mal que pueden entenderse como opuestos o integrarse como aspectos complementarios.",
+      "domains": ["filosofia moral"],
+      "source_ids": [
+        "b20_c_v1_f1bdb4893e503d7440c5371505b96844046469df7f183b28b1dceee381b50f8e"
+      ]
+    },
+    {
+      "id": "nc_v1_230d5317500612736b280afa30770e5c3186dee996701cfe58719a9b499d454d",
+      "name": "arquetipo",
+      "definition": "patron primordial postulado por la psicologia analitica para explicar imagenes y conductas recurrentes en la experiencia humana.",
+      "domains": ["psicologia analitica"],
+      "source_ids": [
+        "b20_c_v1_188bad3480bd3ac94cc86bcddf500bab6733baebe6fbaceb7348377a85bc10b5"
+      ]
+    },
+    {
+      "id": "nc_v1_d87e9306e8e839473a09a7d360ea65fc37ee56477c261df955d6bad7bcd09ffa",
+      "name": "simbolo",
+      "definition": "figura u objeto que expresa una realidad compleja o espiritual sin reducirse a su descripcion literal.",
+      "domains": ["estetica"],
+      "source_ids": [
+        "b20_c_v1_f8648fa77d550dfd1cc1c5a01fa1979b3ab24c09470cf6ad5f9d348e19ba4565"
+      ]
+    },
+    {
+      "id": "nc_v1_0cfa557d013963ce12d9ae57e72c0ea11ec00fc6b50148b1605aac3c20259db6",
+      "name": "camino de oro",
+      "definition": "estrategia de intervencion historica de muy largo plazo que busca asegurar la supervivencia y adaptabilidad humanas frente a amenazas existenciales, mediante el regimen de leto ii.",
+      "domains": ["filosofia de la historia y ficcion especulativa"],
+      "source_ids": [
+        "b14_c_v1_59dc333ffe033894eb3f766cb068883979b53a43f2db3cbfcb3cf3b3b2c1ff70"
+      ]
+    },
+    {
+      "id": "nc_v1_da8f19603d321550fc0a7b510d61e4ee850527f770b2c1781f1dcf4565c344aa",
+      "name": "memoria ancestral",
+      "definition": "facultad ficticia de acceder a recuerdos y experiencias de antepasados mediante la herencia biologica.",
+      "domains": ["psicologia y ficcion especulativa"],
+      "source_ids": [
+        "b14_c_v1_d64d44f8b3e3be0e5d9ff39bcedd20fac0d11060816956a7f85c850c86fce2be"
+      ]
+    },
+    {
+      "id": "nc_v1_5738e71e8c2e4d8fd0cb5720693fdd3598cf38259882fb8e227f671a6dd3befa",
+      "name": "determinismo ecologico",
+      "definition": "tesis segun la cual las condiciones del entorno fisico determinan rasgos culturales, sociales y conductuales de las poblaciones.",
+      "domains": ["ecologia y teoria social"],
+      "source_ids": [
+        "b14_c_v1_db4394fe88aa529ddb6b7c2bfa69903babfd564a37970daeb98772cb070e838e"
+      ]
+    },
+    {
+      "id": "nc_v1_3f8a39f31cbeb43251a5d396f2435b39694ace0b6b3130e641b173a3e1628a9e",
+      "name": "estancamiento social",
+      "definition": "ausencia de dinamismo y transformacion de una sociedad, vinculada en este contexto a la supresion de desafios y cambios.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b14_c_v1_ffe183c92257a9958a659e6833645d17b8f4e6bf2e5d18a754dead5c3f378b3c"
+      ]
+    },
+    {
+      "id": "nc_v1_d1e4acf2869bfe6ff1858fa0ccf08d5fb20315e2e8b9d2558064b7e4104650c3",
+      "name": "ecologia",
+      "definition": "estudio de las relaciones entre organismos y entorno, incluidos los recursos, los flujos de energia y las condiciones de adaptacion.",
+      "domains": ["biologia"],
+      "source_ids": [
+        "b12_c_v1_59f984e66d94b33d7b2d0bf8f8584c06470bb03401e677095bf3095f14780689",
+        "b13_c_v1_534a4ed7c14c2cc2872708b1911954a7c09b0a0dab1d83a44d9c48b932c8012d"
+      ]
+    },
+    {
+      "id": "nc_v1_e4e227ad1d3b58d0cebde4037723abb56ca7d5f4a87efecbb93509a33a674743",
+      "name": "determinismo genetico",
+      "definition": "postura que atribuye un papel determinante a la herencia genetica en las capacidades y el comportamiento de los organismos.",
+      "domains": ["genetica y filosofia"],
+      "source_ids": [
+        "b12_c_v1_80c18d5818a8ed69639d71fc261737c4d96dca7605e404c179e808d30944f793"
+      ]
+    },
+    {
+      "id": "nc_v1_2b88b6d89be2e8167d7b05940158082df086613b85ee3fd5889412a6993d02cb",
+      "name": "ingenieria social",
+      "definition": "intervencion deliberada en practicas, instituciones y creencias para orientar la conducta de poblaciones a gran escala.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b12_c_v1_012732a2835e6fd1adeb04b64ed6deb8b0d2bfc5a2401bfba40cdec6e8a4b1b7"
+      ]
+    },
+    {
+      "id": "nc_v1_4cc233d706ad39a2eec7ac55a9cf896e1101b8b6234d715c9c658ea07c9ab00e",
+      "name": "recurso estrategico",
+      "definition": "bien indispensable para la economia, la tecnologia o la capacidad militar cuyo control puede conferir poder hegemonico.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b12_c_v1_e7be4968dd8d5a28690cfcbb6984c101be7b06aac2c8f1b745d6d52c4873d5e6"
+      ]
+    },
+    {
+      "id": "nc_v1_05d278089861b859a75bd6448aa674328b52d681c42187198392182250d7c077",
+      "name": "deseo",
+      "definition": "fuerza productiva inmanente que constituye la realidad social y psiquica, mas alla de la mera falta o carencia.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b5_c_v1_f42a4136dfc1f978378123cd532ac16df7b651dccde7106b80f742581db5be75"
+      ]
+    },
+    {
+      "id": "nc_v1_312ee81ff80fe282ed5ccfc58eb49a137760e05a362c40e2fbcced971d48180c",
+      "name": "maquina deseante",
+      "definition": "dispositivos heterogeneos que conectan flujos, cortes y rupturas para producir realidad y subjetividad.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b5_c_v1_1ed137f00f15c633eaeb6a7906c3ed6baab2d40dc09ef45c4f82f79534ecd4a1"
+      ]
+    },
+    {
+      "id": "nc_v1_cf7eb8cc5ab10d3a6f6a6b88eb8438416b089ff479926fed83e3bc60fabe06c2",
+      "name": "inconsciente productivo",
+      "definition": "dimension psiquica concebida como produccion inmanente de deseo en continuidad con el campo social, y no como representacion teatral de conflictos familiares.",
+      "domains": ["psicoanalisis y filosofia"],
+      "source_ids": [
+        "b5_c_v1_3ddab202ee7e545b948c393ddee184f9984c653b6f4362137fbe22f4af7156e3"
+      ]
+    },
+    {
+      "id": "nc_v1_086d042a1a9773be23e5941354bbb6bdbb9509232f9ac62bbd44d7a3fe02639c",
+      "name": "capitalismo",
+      "definition": "modo de produccion basado en la descodificacion generalizada de flujos y su control mediante axiomas economicos y estatales.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b5_c_v1_cfcc491aff455a39cabbc069836c66fc11f5265946552497fb799e6496a72533"
+      ]
+    },
+    {
+      "id": "nc_v1_f994cd39b8fc14aaaac53c389912da73f789eb9bdd4925d3799f7ed08fba58b2",
+      "name": "esquizanalisis",
+      "definition": "practica analitica orientada a descifrar las inversiones del deseo en el campo social y politico, disolviendo las formaciones paranoicas.",
+      "domains": ["psiquiatria"],
+      "source_ids": [
+        "b5_c_v1_d982a15d17aed2038c0bd5a0d90b855425b766a8d8333eef8133de7c865ab6a0"
+      ]
+    },
+    {
+      "id": "nc_v1_dd9a6b10db00e60914f82b55679f37f901d704b15b3e2b4906b2347d9162e96e",
+      "name": "desterritorializacion",
+      "definition": "proceso mediante el cual un sistema pierde sus ataduras geograficas, culturales o institucionales originales.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b5_c_v1_1fb0ac4f2911c831d66b2df0f113af847972295e975be8cf5b3d3e9ca0d4a1de"
+      ]
+    },
+    {
+      "id": "nc_v1_006a3566d4291f81637f077f0c45effb5588e96b311bd4f179dc1c2916d60e5d",
+      "name": "reterritorializacion",
+      "definition": "proceso compensatorio de reconstruccion de codigos, identidades o limites tras una desterritorializacion.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b5_c_v1_e72f552253c4b101011d87f2678e55d6c258c9d7b8b1284479086eeb37f1bf90"
+      ]
+    },
+    {
+      "id": "nc_v1_c2158404283300647fe722edd8d7dc49bf201140d01d572eb1fbedc9185e6f56",
+      "name": "indiferencia",
+      "definition": "ausencia de afecto, interes o empatia hacia situaciones o normas que otros consideran fundamentales.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b4_c_v1_533894249d7d18a086ced9bfa1e3b46cedf0c1694f3e1e51da92ca4d44de9a25"
+      ]
+    },
+    {
+      "id": "nc_v1_813863624dd190abf1b4a340706e15e268befded6c3d923157361a6a1ce5f6a6",
+      "name": "condena social",
+      "definition": "proceso mediante el cual un grupo juzga y excluye a un individuo por violar normas implicitas de conducta mas que por leyes objetivas.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b4_c_v1_77b30c94e57e52839da5348f17529c2da1fba8df29a9a80697ef35afd3092cc2"
+      ]
+    },
+    {
+      "id": "nc_v1_9a9c6fa6f44ec2a5e0abb679abac4c408f14a1d4c7f24204482f00e2f512e868",
+      "name": "determinismo fisico",
+      "definition": "condicionamiento del comportamiento y la conciencia humana por factores ambientales y corporales.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b4_c_v1_66b5f8b305259fe061d62d8f4cfc01f79ac51a42eb37e101be25b813c8281ca7"
+      ]
+    },
+    {
+      "id": "nc_v1_2251c59369debec6089925c79395c0baff66cb1b58456337122691b266e389ff",
+      "name": "presciencia",
+      "definition": "facultad de percibir acontecimientos futuros antes de que ocurran, cuyo conocimiento puede restringir las posibilidades de accion de quien los anticipa.",
+      "domains": ["filosofia y ficcion especulativa"],
+      "source_ids": [
+        "b11_c_v1_9ec2443b2a257d6d0297c92f3356b2eaa1b0672a4c0be6a55ec3e2130b1f5579",
+        "b13_c_v1_d9979d5235ebdec46435c5cd290932514a478aac4fd930d2375e626e13dced74"
+      ]
+    },
+    {
+      "id": "nc_v1_3ae8e90dd860618abc8815f7e636b5579c107a789eb5be20567d855363e3c899",
+      "name": "mesianismo",
+      "definition": "creencia y expectativa colectiva en un lider salvador que redimira a una comunidad y transformara su orden social, susceptible de institucionalizacion religiosa y politica.",
+      "domains": ["sociologia de la religion"],
+      "source_ids": [
+        "b11_c_v1_e3e2972894539f27d815fa74d6d14739eed12ec7cbf489de966fd7494a3c0ec5",
+        "b12_c_v1_0671386216bb57850642d4b8055ac8399d129ff7dd4124a36f278595bdd15a72",
+        "b13_c_v1_9859212af068572d3546ba24a74355d2d00dd67d81b41ecc6e6003d603b51192"
+      ]
+    },
+    {
+      "id": "nc_v1_f429ea026c33be61dea13653efcf7ab22f8bad5e7e7ac133ff9c5542e0a766f3",
+      "name": "poder politico",
+      "definition": "capacidad de imponer decisiones y orientar la conducta de otros mediante estructuras de gobierno y relaciones de dominacion.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b11_c_v1_5dc16bd5c4c6d212aed0d10fde3d25453ca99d04a4f61b9643f7ba5f4129844e"
+      ]
+    },
+    {
+      "id": "nc_v1_065a10cb5b8490ed9bbc36b1d3fe9d142822fb747ef35370e3270b189081bac2",
+      "name": "mito",
+      "definition": "relato o creencia colectiva que organiza la identidad de una comunidad y puede legitimar el papel de sus dirigentes.",
+      "domains": ["antropologia"],
+      "source_ids": [
+        "b11_c_v1_e3b189e42ad2ad1b7e362711b5c9b33cfc219120d692c08733e6e059c9d1d6c6"
+      ]
+    },
+    {
+      "id": "nc_v1_84006ef8e5a463de0c1aae8cf8b0b2f7eba1ba033436f6921c02602cf5fefd2f",
+      "name": "determinismo",
+      "definition": "doctrina segun la cual los acontecimientos estan determinados por condiciones y causas antecedentes.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b11_c_v1_0db11552c86fbd110646ae7c14b782d9443bd8ca7564b718d4ab3f918f846c6a"
+      ]
+    },
+    {
+      "id": "nc_v1_ba2544602b2bc35672888167da2c7ecb11e865f5a913e6eac64e21a17dc5c969",
+      "name": "metodo cientifico",
+      "definition": "proceso sistematico de indagacion que implica la formulacion de hipotesis, la experimentacion rigurosa y la contrastacion empirica para adquirir conocimientos sobre el mundo natural.",
+      "domains": ["filosofia de la ciencia"],
+      "source_ids": [
+        "b8_c_v1_b37869f1e499906ab488942ed053a464c6cd1361894c93b882cd05824a92a8ab"
+      ]
+    },
+    {
+      "id": "nc_v1_a68a12c3735fb02ae8c987934d0ff7402089ca03350ea115f511636ca8a5f081",
+      "name": "escepticismo",
+      "definition": "actitud critica que cuestiona la veracidad de las afirmaciones que carecen de evidencia empirica suficiente.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b8_c_v1_396b1f9458e20d123441e0129608e16fa399c97cd5412f61d03d814fa7eaca7c"
+      ]
+    },
+    {
+      "id": "nc_v1_ee70bf0c9e086f16a9914318d12f58aa458f090d5977581621a5577b80af84db",
+      "name": "pseudociencia",
+      "definition": "conjunto de creencias, practicas o afirmaciones que se presentan como cientificas pero que no siguen el metodo cientifico ni admiten refutacion empirica.",
+      "domains": ["sociologia de la ciencia"],
+      "source_ids": [
+        "b8_c_v1_49be63409b46291286ecf489f99b0e18fe6a3b873aec94d8c7b3e0fddc004fe8"
+      ]
+    },
+    {
+      "id": "nc_v1_76192196d7de781b3790b4285c38b920e5d3f5e51c80d529742078a58a0119a2",
+      "name": "analfabetismo cientifico",
+      "definition": "desconocimiento generalizado de los principios basicos de la ciencia y del funcionamiento del pensamiento empirico en la poblacion.",
+      "domains": ["educacion"],
+      "source_ids": [
+        "b8_c_v1_cc75150c9f158d28cf98e37fccc5eacb9f3c245b47859594aef4484f553eb090"
+      ]
+    },
+    {
+      "id": "nc_v1_1d792a579bc6d758905ce0b0f9b0c6eab8008c6a495621c0448fe7bb2f015b03",
+      "name": "sesgo de confirmacion",
+      "definition": "tendencia cognitiva a favorecer, buscar y recordar la informacion que confirma las propias creencias previas, ignorando la evidencia contradictoria.",
+      "domains": ["psicologia cognitiva"],
+      "source_ids": [
+        "b8_c_v1_1efcc5f2442c94f0719db88ed3ce1c6f375219bafd046734edd7b6d06fe9c8a5"
+      ]
+    },
+    {
+      "id": "nc_v1_516de986bbed737603fbb6db21ec891b6625c48595c0e1bd51f078a3fcdcaba5",
+      "name": "burocracia",
+      "definition": "sistema de organizacion administrativa caracterizado por jerarquias rigurosas, normas impersonales y procesos complejos.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b9_c_v1_8f2756079d5689e9fabf2d20b106766859ce297d19a5fab9b2d53b222e23726c"
+      ]
+    },
+    {
+      "id": "nc_v1_40ad205cb613eb3c65ae13232a5f5884bbfa3b14c9313c7918627e043eb5c834",
+      "name": "absurdo burocratico",
+      "definition": "experiencia de irracionalidad e imposibilidad de justificacion ante procedimientos institucionales opacos que organizan la existencia.",
+      "domains": ["filosofia social"],
+      "source_ids": [
+        "b9_c_v1_b4df7c09dad1fba2a79be38978e10bf87166508f5514028dafb1604f69f667b4"
+      ]
+    },
+    {
+      "id": "nc_v1_89ca49f2948007c0c447ac496f58c60c98bd7da07ea8deb6efe65956fd0a97eb",
+      "name": "culpa imputada y existencial",
+      "definition": "responsabilidad atribuida por una autoridad que aparece como condicion del acusado antes de que se determine o revele una transgresion.",
+      "domains": ["derecho y filosofia"],
+      "source_ids": [
+        "b9_c_v1_3a3af0883da95f1842cafa960f3039d9e716b771f984f1ec93d67d67746b9cdb"
+      ]
+    },
+    {
+      "id": "nc_v1_be8b8b74ca534fe86abb524089c594381ed978bf2a0410f2d2d1f4b75965f223",
+      "name": "alienacion institucional",
+      "definition": "extrañamiento de si mismo y de las instituciones cuando sus procedimientos opacos convierten al individuo en objeto de gestion.",
+      "domains": ["filosofia social"],
+      "source_ids": [
+        "b9_c_v1_fc95c1b3bef8000de15ff8b47b1c1c9ed809d83136d2e9ce2929a806e9343811"
+      ]
+    },
+    {
+      "id": "nc_v1_6b49174acf60154fbaa023d3887ed62b5cc2cf5fb20c128777afd86bf67182da",
+      "name": "autoridad",
+      "definition": "poder legitimado que se ejerce sobre otros, reconocido o impuesto dentro de una estructura social.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b9_c_v1_8d9e39e59e8ca96f7b4f4220f1e4507a77535a02dc5ae72bc91107c4c6744bbb"
+      ]
+    },
+    {
+      "id": "nc_v1_89c6f8f7d55359d7c37781bb5801e9fe35456e12360de714d68e771847ea00e9",
+      "name": "aislamiento existencial",
+      "definition": "experiencia de separacion radical entre la propia conciencia, las demas personas y el mundo, que dificulta la comprension reciproca.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b21_c_v1_83d344e5b40dc2bebcaa0b76a49899e81611e281acf4f2525654ffda0edc21f2"
+      ]
+    },
+    {
+      "id": "nc_v1_cbb24fae909c9434510437f100e54bbf738951786314e0e770fb11681f26f4da",
+      "name": "obsesion",
+      "definition": "preocupacion persistente y recurrente por una idea o persona que domina el pensamiento y la interpretacion de la experiencia.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b21_c_v1_26366abbcb1bb68f50683b6f2309c1d6dbf05a5efdbba712c0934f8ff56e5689"
+      ]
+    },
+    {
+      "id": "nc_v1_a10a5f3fbe8e1c13b2c835a70b8ea5151edf5b0a6a854fca70bde620af0b317b",
+      "name": "comunicacion interpersonal",
+      "definition": "intercambio de informacion y significado entre personas cuya comprension reciproca puede resultar parcial o fracasar.",
+      "domains": ["comunicacion"],
+      "source_ids": [
+        "b21_c_v1_3f422597503cda8be49b5a23312fe8ec2c83dcbc5c209e066194f9e06344c0c5"
+      ]
+    },
+    {
+      "id": "nc_v1_c7d52a7ebab4bd60be04f35d7543f9a1508e3048241d5e6ccd9aef2b0dab518b",
+      "name": "tirania",
+      "definition": "forma de gobierno en la que un gobernante concentra poder sin restricciones legales efectivas.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b13_c_v1_bc56e0773b7783ac6b4b1b3b46f203f00f09c5c46a8fbde5f97c132b970dc3b7",
+        "b14_c_v1_f7027f791ad2c155b38467e67ccbf75a2e8236393c05c19709dad4604c9ec3e5"
+      ]
+    },
+    {
+      "id": "nc_v1_a03a1f98b96bac54d5543c802ffdf08ac3a9f504718cf873574db56284d64d10",
+      "name": "simbiosis",
+      "definition": "asociacion intima entre organismos de especies diferentes que, en el sentido utilizado en estos perfiles, beneficia a sus participantes.",
+      "domains": ["biologia"],
+      "source_ids": [
+        "b13_c_v1_727e5239291cc6fd212075f82a76e09745552bf75ace1dac611268d0f7ff5e38"
+      ]
+    },
+    {
+      "id": "nc_v1_f8f0d1e2019ff19b71656f427257e965a1a553b6dfddb5855d66a0154c5df244",
+      "name": "juego de lenguaje",
+      "definition": "conjunto formado por el lenguaje y las acciones con las que esta intrinsecamente entrelazado, constituyendo una practica social regulada.",
+      "domains": ["filosofia del lenguaje"],
+      "source_ids": [
+        "b6_c_v1_2570e77da77519ebd8aae9bb03224a4ac70ed4cde5bdb5bfde87fc35fc58a2f8"
+      ]
+    },
+    {
+      "id": "nc_v1_0054adc369ccb84cacee74727e2934ebec4c4d245bb251a5f3960a4d591da24f",
+      "name": "significado como uso",
+      "definition": "tesis semantica segun la cual el significado de una expresion linguistica se determina por como es utilizada en la practica efectiva.",
+      "domains": ["filosofia del lenguaje"],
+      "source_ids": [
+        "b6_c_v1_53856d96248f395397f2a7822c3948c516bfb00146f815b4940dcfd62a0f1739"
+      ]
+    },
+    {
+      "id": "nc_v1_c44a8d16c11d1dda03a4dd61a8f2bbdc6dea103a5fdafc114043f63216e0bc96",
+      "name": "semejanzas de familia",
+      "definition": "red de semejanzas superpuestas y entrecruzadas que comparten los miembros de una categoria, sin que exista un conjunto unico de rasgos comunes.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b6_c_v1_2a93ac7f9ec47a450d1c3ad8051f899c4dc5169981692536657bf88da8d94823"
+      ]
+    },
+    {
+      "id": "nc_v1_a397372da5035dab204901dab9f9fc6549f0b52438573bfebe89b25378a93a4a",
+      "name": "forma de vida",
+      "definition": "conjunto de practicas culturales, biologicas y sociales compartidas que sirven de trasfondo ultimo para la inteligibilidad del lenguaje.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b6_c_v1_0a87d79b805790bf86d66b75c9880573332b015a9fd4ab6bcb0ff804741a1e46"
+      ]
+    },
+    {
+      "id": "nc_v1_2118ab11031b833f0dfa3e8815788a44a1a08f3c180269011bd085ad71725944",
+      "name": "argumento del lenguaje privado",
+      "definition": "demostracion filosofica que niega la posibilidad de un lenguaje cuyos terminos se refieran exclusivamente a experiencias privadas e incomunicables.",
+      "domains": ["filosofia de la mente"],
+      "source_ids": [
+        "b6_c_v1_30e4c70dd3dfcc28e94bb652c5ac90996ab642e891786710da5224f69b34b6ea"
+      ]
+    },
+    {
+      "id": "nc_v1_f9f17451c117cbaac684ddc6f2e3a8219a95eaa217d321b1a72f469695b178f1",
+      "name": "gramatica filosofica",
+      "definition": "estudio de las reglas que determinan lo que tiene sentido decir en un lenguaje, mas alla de la mera correccion sintactica superficial.",
+      "domains": ["filosofia del lenguaje"],
+      "source_ids": [
+        "b6_c_v1_5444c036a609d83903c1ccbf5d1392cbad276b4eb5200011d898cf48bdd89806"
+      ]
+    },
+    {
+      "id": "nc_v1_6d6e17bda9d8d1dea96aa5c4c3d2461425f7ca265648c292f030d1925284628f",
+      "name": "seguir una regla",
+      "definition": "practica normativa que no puede explicarse exhaustivamente mediante la interpretacion, sino que se manifiesta en la actuacion ciega pero regular.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b6_c_v1_df545e5576a7fde4fcd4607a24b7819f2ab4841b55c8d6adcc0ea4e638743a74"
+      ]
+    },
+    {
+      "id": "nc_v1_fca2da7addab007d2f396eb5125c40d50624db2951315ee7c90f597618f33b58",
+      "name": "terapia filosofica",
+      "definition": "concepcion de la filosofia como una actividad curativa destinada a disolver los enredos conceptuales en los que se enreda el entendimiento.",
+      "domains": ["metafilosofia"],
+      "source_ids": [
+        "b6_c_v1_baa245d9b0fc7c4656f611510f8f47e42d20636d3d27819fdf2d62e906a9e179"
+      ]
+    },
+    {
+      "id": "nc_v1_4e343343ade0b6a060811cc0b5b0830fb956c088c52110cec9ec4340f9f47b92",
+      "name": "falsabilidad",
+      "definition": "propiedad de una hipotesis, teoria o enunciado de poder ser refutada o contrastada por la experiencia.",
+      "domains": ["filosofia de la ciencia"],
+      "source_ids": [
+        "b7_c_v1_f1f33f26093fdc136cc31c0062ec46d08cad25dd6bfb17b82660665c4041f76e"
+      ]
+    },
+    {
+      "id": "nc_v1_3a21a5ab5bd5177a028578184ab821cc9dad326b66dac19ce506f6d6b9f6fa1d",
+      "name": "induccion",
+      "definition": "proceso logico mediante el cual se obtienen conclusiones generales a partir de premisas particulares.",
+      "domains": ["logica"],
+      "source_ids": [
+        "b7_c_v1_1ba5ff5a115e91e76b6d7be523ddea290d63afcc8910b029290bbfe7a30bcc84"
+      ]
+    },
+    {
+      "id": "nc_v1_f116b16940d768f9377d42802fc8c24e957c11c0151113d01285c8b9239fe7b1",
+      "name": "demarcacion",
+      "definition": "problema de encontrar un criterio que permita distinguir entre las ciencias empiricas por un lado, y los sistemas metafisicos y pseudocientificos por el otro.",
+      "domains": ["filosofia de la ciencia"],
+      "source_ids": [
+        "b7_c_v1_4a3a74bffb99c8bbd2170fa5f9be1317b92a02dfb2f204c0b4eaacac4821b433"
+      ]
+    },
+    {
+      "id": "nc_v1_fb6b6451a4d006d0d95a1329766901e372d5057df06b7679ecce99da01acf66e",
+      "name": "conjetura",
+      "definition": "hipotesis provisional propuesta para explicar un fenomeno que aun no ha sido refutada.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b7_c_v1_10bfd1dff0a5f5a9fa0efec7d7fbb7c982214486c1927f6770a73a45c8d487ff"
+      ]
+    },
+    {
+      "id": "nc_v1_eddd55d8705c964b240111c82c41a53fefdda76ea48f2699052bfb9b71888c00",
+      "name": "refutacion",
+      "definition": "demostracion de la falsedad de una proposicion o teoria mediante la evidencia empirica.",
+      "domains": ["metodologia cientifica"],
+      "source_ids": [
+        "b7_c_v1_6b3ab2581e77719c9e76a071b5814cde83adbaa53bb9181fc3f8cf4a5711dbc0"
+      ]
+    },
+    {
+      "id": "nc_v1_278b52e30099c6fffca597a183eabac24b18a808af2d7136a87ca9272d4903a9",
+      "name": "enunciado basico",
+      "definition": "enunciado singular que sirve como premisa en una contrastacion empirica y describe un acontecimiento observable.",
+      "domains": ["logica de la ciencia"],
+      "source_ids": [
+        "b7_c_v1_dbca8ef820793ab56dc5fdbf972396782547f30ef6d74ebc4460fb8d1fea88bb"
+      ]
+    },
+    {
+      "id": "nc_v1_8408f2890a724836615c5626da7572ed90816fde38ebcb79baafcfd8670218d3",
+      "name": "alienacion laboral vivida",
+      "definition": "extrañamiento respecto del trabajo, de su producto y de si mismo, vivido como perdida de autonomia y reconocimiento en la condicion de trabajador.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b1_c_v1_98d784aae5b62a36e91cecfa97644c8c5d77ba156cad6d1ecf368623af868037"
+      ]
+    },
+    {
+      "id": "nc_v1_8d0a69c83b58ef86f3dad0c9b3f4e2dfa22fbea7e24d17023fd736c94000557f",
+      "name": "absurdo narrativo",
+      "definition": "irrupcion de un acontecimiento inexplicable que rompe la logica cotidiana y vuelve problematica la inteligibilidad de la existencia.",
+      "domains": ["estetica y filosofia"],
+      "source_ids": [
+        "b1_c_v1_2c864bc02df445436fb477a68e2b25717ebfcdc5d7d23dbc7ba7c581e4e17b33"
+      ]
+    },
+    {
+      "id": "nc_v1_a53eb06c8d135f25158abfdca2f4312a049a09fd7cdace3d9430d535e1331f38",
+      "name": "deshumanizacion",
+      "definition": "proceso por el que se niega a una persona o grupo reconocimiento como humano, dignidad o derechos, legitimando su trato como objeto o ser inferior.",
+      "domains": ["sociologia y filosofia"],
+      "source_ids": [
+        "b1_c_v1_9bc5c745e3247c77ecd54b35790ffaf813908a4e7f0344b401c3f5f97ba2e465",
+        "b16_c_v1_0815fc857d44ae3a94dbb89cd3f22f74bf95c198a8b0286125ef34d69cd53b49"
+      ]
+    },
+    {
+      "id": "nc_v1_0b3ac7e47c7361be42b498dade7357e0d0f8520b467e29b87260a7827ef90f0a",
+      "name": "culpa sentida",
+      "definition": "sentimiento de responsabilidad o remordimiento por una accion, omision o carga que se cree imponer a otros.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b1_c_v1_814da66da18934e48e1412c3c1948901113ac1d644e65f7e0fcc07d09f6885ce"
+      ]
+    },
+    {
+      "id": "nc_v1_84d657ccb3c6c065ebbe107ec9ac1f80facb15769e887ec2f6803ff162a1be68",
+      "name": "identidad",
+      "definition": "conjunto de rasgos propios de un individuo que lo caracterizan frente a los demas.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b1_c_v1_00af2f599c03df9dc16e725353485c890edfdcbadc6ad558bba1e2fa7403f587"
+      ]
+    },
+    {
+      "id": "nc_v1_95d5089be4378b8b790e97ee231813817f0a40a26f32fed1b34ed482998b5b56",
+      "name": "nausea",
+      "definition": "sensacion de malestar fisico y visceral provocada por la revelacion de la contingencia radical del ser.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b3_c_v1_8f1a9d68efeff22c7223fd8f591b65f2c2c8ef62cc384cb66e216d1c261e7e0c"
+      ]
+    },
+    {
+      "id": "nc_v1_bdd4252577e337abfaedca6afc9c86de9c3a41b7697c49d99a03956c58208aa5",
+      "name": "contingencia",
+      "definition": "cualidad de aquello que no es necesario ni imposible, sino que simplemente es, sin razon de ser.",
+      "domains": ["ontologia"],
+      "source_ids": [
+        "b3_c_v1_589df468b6fa347cae37776b3492d9c60a655cd1a2ea00b49041ef5f9bf3655f"
+      ]
+    },
+    {
+      "id": "nc_v1_3027629ab2ea31e93713c09dbd17ab8eae784f9dacb407599d98682b5d58566c",
+      "name": "existencia precede a la esencia",
+      "definition": "principio ontologico segun el cual el ser humano aparece primero en el mundo y solo despues se define a si mismo mediante sus actos.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b3_c_v1_2e27272cd259f7677645632e366b39cd6f88a1976b04ae26284c972e75104c32"
+      ]
+    },
+    {
+      "id": "nc_v1_21df603e2363a461d6a8ca9ce1e3e4fca85b56f402f22d960b76de7f753eb272",
+      "name": "mala fe",
+      "definition": "actitud de autoengaño en la cual una persona adopta valores ajenos o roles fijos para huir de su libertad y responsabilidad.",
+      "domains": ["psicologia filosofica"],
+      "source_ids": [
+        "b3_c_v1_87c2574ad2cd82a2c8dfabeec08a7a1bbb3dc0239c13d1e0b3f10403726efc62"
+      ]
+    },
+    {
+      "id": "nc_v1_42a2987efafabe8b20a290036af1c80109711e4493b2f16dc2f8807373766da0",
+      "name": "aventura",
+      "definition": "categoria narrativa y vivencial caracterizada por un principio y un fin claros que dotan de sentido a los acontecimientos.",
+      "domains": ["estetica"],
+      "source_ids": [
+        "b3_c_v1_614415a841e66cc2db6517aa7d3c406b6b9ecf6eaa7604e60719b25eec435869"
+      ]
+    },
+    {
+      "id": "nc_v1_96ec75d8a9f52856df0ed61405d7280d2577c7cae812e25cc6f43d964b013930",
+      "name": "lucha de clases",
+      "definition": "antagonismo entre clases con intereses materiales contrapuestos, concebido por el marxismo como motor del cambio historico.",
+      "domains": ["sociologia y economia politica"],
+      "source_ids": [
+        "b18_c_v1_1998db3493b4d69aae73493c7e7ef2a91fe05a6ca70e8065fa5e98dfaaef59bb"
+      ]
+    },
+    {
+      "id": "nc_v1_82c561975357c4841047d64678ce62d206b0cdf30510b59de6255f04eb950529",
+      "name": "materialismo historico",
+      "definition": "enfoque que explica las transformaciones de las sociedades a partir de sus condiciones materiales, fuerzas productivas y relaciones de produccion.",
+      "domains": ["filosofia de la historia"],
+      "source_ids": [
+        "b18_c_v1_10bc1cb7627f9962bd217b2c753981a8ee83743ebf5f9b294de5126d6a128c44"
+      ]
+    },
+    {
+      "id": "nc_v1_4b3edd35c6fac15d6b068214422c30ca494c010fec5732309e8e5f06e7b80e24",
+      "name": "proletariado",
+      "definition": "clase de trabajadores asalariados que carecen de medios de produccion propios y venden su fuerza de trabajo.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b18_c_v1_daf3b9369cbe99c71ef6c23f65520a9d8b6d7b507d8bcd696635d538c36415ad"
+      ]
+    },
+    {
+      "id": "nc_v1_16cb30d55b60f642776ee7c3bc971bc87ea7bba18e1b6f2c897225f6f8b4a4a6",
+      "name": "burguesia",
+      "definition": "clase propietaria de los medios de produccion que emplea trabajo asalariado y ejerce poder economico y politico en el capitalismo.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b18_c_v1_172dc4b220efa55ab3242a4fb427efcef36c8973c1a2af1bf2ab20ebc8e59158"
+      ]
+    },
+    {
+      "id": "nc_v1_bf5c16b5f9608321f915544113ce7d090ec707d68b7ab06556e0702c52fd0a1b",
+      "name": "plusvalia",
+      "definition": "valor producido por el trabajador por encima del valor de su fuerza de trabajo y apropiado por el capitalista, segun la teoria marxiana.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b18_c_v1_3ad91aeb23e1f4a7602598703e1ef9fd88bdb70d507573a2efd0158d9803b872"
+      ]
+    },
+    {
+      "id": "nc_v1_076c74c2eaf58cdba1c9039ae7ad74d529f019002a976b86967fb8c61e468171",
+      "name": "alienacion del trabajo en la teoria marxiana",
+      "definition": "extrañamiento del trabajador respecto del producto, la actividad de trabajo y su propia naturaleza bajo relaciones capitalistas de produccion.",
+      "domains": ["filosofia social"],
+      "source_ids": [
+        "b18_c_v1_a3de27988ade073a27c475e4465a7c194ee0b694b8347a5efd31695bb6f9b76e"
+      ]
+    },
+    {
+      "id": "nc_v1_9ac382ab43bf387c6fdc56a6487563fa50f5bb3085f6ddc53bd5831f341f47f2",
+      "name": "modo de produccion",
+      "definition": "organizacion historica de la actividad economica definida por la articulacion entre fuerzas productivas y relaciones de produccion.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b18_c_v1_ccf0d76cab5f3dfbbce5236ce91b8a879b52e380eb7f92df3490a80fca29b058"
+      ]
+    },
+    {
+      "id": "nc_v1_e2b990242fc6e6cf717065bff9e0066932253d910726a11109021b00fd856b1e",
+      "name": "revolucion social",
+      "definition": "transformacion radical de estructuras politicas, economicas y sociales, propuesta aqui como via de superacion de las relaciones de clase capitalistas.",
+      "domains": ["teoria politica"],
+      "source_ids": [
+        "b18_c_v1_9f13b6a2d3d0e70b5af21bd62e17653f87497faa4cea3b11fa42fe7322b4e5d6"
+      ]
+    },
+    {
+      "id": "nc_v1_4e45eff8bfa908042b4908abff603424ef85c60241d4883bcb10d528065e403e",
+      "name": "propiedad privada de los medios de produccion",
+      "definition": "derecho de control y exclusion sobre medios de produccion y bienes de capital que sustenta la propiedad burguesa.",
+      "domains": ["derecho y economia politica"],
+      "source_ids": [
+        "b18_c_v1_be3dca98cee6ea3a347e6fb37e94f5c9ecc7e6f8b68428980a13d6863aef057a"
+      ]
+    },
+    {
+      "id": "nc_v1_a7b38113acad2315f57edd6b9121d142d18a3071a1cab38f90b939e16c84b654",
+      "name": "ideologia legitimadora",
+      "definition": "sistema de ideas, creencias y valores que legitima relaciones de dominacion, particularmente las de la clase dominante.",
+      "domains": ["filosofia social"],
+      "source_ids": [
+        "b18_c_v1_6d239b95c54ac00848db2a6a064635162a9b900f1c0c6908b8146f608b1a7498"
+      ]
+    },
+    {
+      "id": "nc_v1_62457cbbb4542e5066a09aaf6a79b5c748ffe2ab8b50c5071bd138aa7e5ac378",
+      "name": "trauma intergeneracional",
+      "definition": "transmision de los efectos emocionales y psicologicos de experiencias traumaticas hacia descendientes, mediante vinculos y practicas familiares y sociales.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b16_c_v1_e30573cf0ed71538b664195f0d92e8f240a25fbabaae2438521b52ad68431aba"
+      ]
+    },
+    {
+      "id": "nc_v1_997feeb8bc4cf8c5b84abb7c9664159cb32f104a0e1551ef9eb7fd4f8e367c06",
+      "name": "supervivencia",
+      "definition": "conservacion de la vida mediante respuestas practicas, psicologicas y sociales ante amenazas extremas.",
+      "domains": ["antropologia"],
+      "source_ids": [
+        "b16_c_v1_3f5907df8ebeeef7e6bfb15797fe7d20440a3cb52c8649c98f80215f7618be22"
+      ]
+    },
+    {
+      "id": "nc_v1_e8a56ca749e071c14f7a8383fc6cefa5256fe45bc2a36fd4fd975531f0c1e8ae",
+      "name": "voluntad de poder",
+      "definition": "principio nietzscheano que interpreta los impulsos vitales como fuerzas de autoexpansion, dominio y creacion de valores y sentido.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b19_c_v1_6a9ffb4db6d2c9250660172904892c23479714ed63606844240dac60edaf4ef8"
+      ]
+    },
+    {
+      "id": "nc_v1_7803c12b9f79170b74f81cf36ad01e237262c9793d8225ac175d00ac146f35f5",
+      "name": "nihilismo",
+      "definition": "proceso historico y filosofico de desvalorizacion de los valores considerados supremos y perdida de su capacidad de orientar la existencia.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b19_c_v1_3c0bfbc3e1cfe599a49e984d2a369171eb70fb99250b2ccf7f5521d1f4d99636"
+      ]
+    },
+    {
+      "id": "nc_v1_21f611d2ccc28a1c9ea04e112e636e18d04dfe80301e27b37701da89f9ebc3ba",
+      "name": "perspectivismo",
+      "definition": "tesis segun la cual el conocimiento y la interpretacion estan situados en perspectivas, sin acceso a una mirada absoluta ajena a toda posicion.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b19_c_v1_87e860386d8142e3b917bfdd8401f4c89a45adacf67ca333c6f2add5f7e15745"
+      ]
+    },
+    {
+      "id": "nc_v1_3ce853a999a0560134de49230cffc5fbf54072e31f22e0c1cec5410d45227a83",
+      "name": "moral de amos y moral de esclavos",
+      "definition": "distincion genealogica entre formas de valoracion ligadas a la nobleza y autoafirmacion y formas reactivas ligadas al resentimiento.",
+      "domains": ["filosofia moral"],
+      "source_ids": [
+        "b19_c_v1_39f08b0c7ecdd2ac2b204af4924b3ee2db1a8fadc925e749669e65c3c97cae38"
+      ]
+    },
+    {
+      "id": "nc_v1_1a7ca5374667de332c65fcb90fed434441efc05d0e4825742861c0dff17c6176",
+      "name": "eterno retorno",
+      "definition": "hipotesis de repeticion de los acontecimientos y prueba de afirmacion vital mediante la disposicion a querer nuevamente la propia existencia.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b19_c_v1_89f32252abf39fac673dc4e95fedcd07241a0a95473fe89ae801b7cd0d60e215"
+      ]
+    },
+    {
+      "id": "nc_v1_7a42bd66bc1fb8c1b5d4260a1dedcea1eb66eafdc4bbceabec1912dab9cfedd8",
+      "name": "dogmatismo",
+      "definition": "aceptacion de premisas y pretensiones de verdad absoluta sin someterlas a examen critico.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b19_c_v1_3e38c0dc0dbaec836a5a4c49e2491070c220a4ab9f96c905a84788979dd58d56"
+      ]
+    },
+    {
+      "id": "nc_v1_3e8dd396b4b2ad305b3b620cbb2d2490f3d4f07033c8c4cd1a0162552501da5c",
+      "name": "alienacion social",
+      "definition": "estado de aislamiento y extrañamiento respecto de la sociedad, la comunidad y los vinculos con otros.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b2_c_v1_bb22316a8202cb5f6c1d2ac3d7eb1027bd1e17f097a77ab139d10b80191301e8",
+        "b15_c_v1_8c58498f19a4b379f1379abdf0cf5b9bd3b46f677c57c847f6fdc32cef07bf84"
+      ]
+    },
+    {
+      "id": "nc_v1_60d2c34b763481273a475b97d4bb243c55cad0e233b1283796efaf2926a0ef82",
+      "name": "trauma infantil",
+      "definition": "daño psicologico duradero resultante de experiencias emocionalmente dolorosas o amenazantes durante la infancia.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b2_c_v1_c7a92d32a3f1b1464ea4ddd5247323cda9b8ca7d2c08c7c1226dbc7aadab1aac"
+      ]
+    },
+    {
+      "id": "nc_v1_f1332e81e70e7629262561b51ae926a1502d02e1359a684acd6743c6ba1a7788",
+      "name": "absurdo existencial",
+      "definition": "conflicto entre la busqueda humana de sentido y la ausencia de una respuesta o justificacion trascendente en un universo indiferente.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b2_c_v1_936114c062515e7da3a0b97cdc9a0d2b752559a1d33cce733b9b71fcdf5b9714",
+        "b4_c_v1_e4575d31b7689b0e82ab69e40c4764ed341ccb0f1cb547beda647603001889fb",
+        "b21_c_v1_be9e13e6ddf13070889865f19e9bd6c99ed95321245930120e5f9510470bbfb6"
+      ]
+    },
+    {
+      "id": "nc_v1_be0e5d8ed31a21bc0405a1bb413720f3d889b7a7ddf862b5c0b5e9f6631b4654",
+      "name": "disociacion",
+      "definition": "desconexion entre pensamientos, identidad, conciencia o memoria que puede operar como defensa ante experiencias dolorosas.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b2_c_v1_1b3a2e72dada90e8b10f2024e64ed01c1cfd09fbac7753c87ab4002b9eb872e8"
+      ]
+    },
+    {
+      "id": "nc_v1_897764aae83a8d210319a8d51d3edfa74cedb53c82fd7084151304f60c881798",
+      "name": "determinismo psicologico",
+      "definition": "tesis segun la cual las acciones y elecciones estan determinadas por acontecimientos y estados mentales previos.",
+      "domains": ["filosofia de la accion"],
+      "source_ids": [
+        "b2_c_v1_5fcf256d22b33e1aa0cab8d87f5b07780560a131a57d5e19de2aacd56ffb1a9e"
+      ]
+    },
+    {
+      "id": "nc_v1_1d7fee447ec3b7acbf0eecd7550facb9f12759e1a3065241f909f4ae5b1dd641",
+      "name": "fundamentalismo religioso",
+      "definition": "orientacion ideologica que exige la aplicacion estricta de dogmas religiosos a la vida publica y politica.",
+      "domains": ["sociologia de la religion"],
+      "source_ids": [
+        "b17_c_v1_356473d906362242d8d4ad4b1a6fc77e167b62babcc3e40bff334b06891d3982"
+      ]
+    },
+    {
+      "id": "nc_v1_39e36f10ebb4061c605f3164b7f7d8808288375b6a666ac7ac61f2d59a748ee8",
+      "name": "identidad cultural",
+      "definition": "valores, tradiciones y simbolos con los que una persona o grupo construye pertenencia a una comunidad cultural.",
+      "domains": ["antropologia"],
+      "source_ids": [
+        "b17_c_v1_19203ae5bb930541af6b2c49a3881e9cb688cad6e8c1f35ea5f5d8a75d2c1127"
+      ]
+    },
+    {
+      "id": "nc_v1_3a74533bc67c51ba2f51a98db6fdcff649ae0eef49c2ac34b042c5b57f1a050f",
+      "name": "exilio",
+      "definition": "separacion de la tierra natal, especialmente por motivos politicos, que altera la pertenencia y la experiencia del hogar.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b17_c_v1_6355c5814d1e3df51de7eed3bcf85cd0270c49fbd566d9ac33d92d37eb71762a"
+      ]
+    },
+    {
+      "id": "nc_v1_eebf245adeedf37814972676b625d82a66d82d12c6e81da2f07a7a835b381b9a",
+      "name": "autoritarismo",
+      "definition": "sistema politico caracterizado por un pluralismo restringido y la concentracion del control institucional, que limita la oposicion y la autonomia personal.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b17_c_v1_31481b25b96214fd5d0dae9eead2e8117998714c5cc7a28c8aabfab5ce499284"
+      ]
+    },
+    {
+      "id": "nc_v1_e9d011a4c5a63523f748868aba737674f8c08b9cf90b3f09298fc16e8809e564",
+      "name": "duelo",
+      "definition": "proceso psicologico y emocional desencadenado por una perdida significativa que transforma la relacion con el pasado y con los vinculos presentes.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b15_c_v1_f849e206b3d8a541d9dc86eb60f9d1dafeb6be81f8bde0240d09afd341c21e27"
+      ]
+    },
+    {
+      "id": "nc_v1_112c65b96b630306ea659909cc5e99709e67b10e915291f58049894a0a01d2c5",
+      "name": "nostalgia",
+      "definition": "sentimiento de pena, añoranza o melancolia por un pasado evocado desde el presente.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b15_c_v1_baf61d7a15a5b0a14581cf4bee1427049f6449804c3996a61731d516b1126f4a"
+      ]
+    },
+    {
+      "id": "nc_v1_ae9f594b58d8e18152414c8317b5500979e1a6767a1ffbb770b81f703e6b7945",
+      "name": "suicidio",
+      "definition": "acto de quitarse la propia vida de forma voluntaria.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b15_c_v1_868e40fe39d0353491ab0512c58740b4a201b20e169ac858f32dce70ba7e4392"
+      ]
+    },
+    {
+      "id": "nc_v1_c501d58a45cb25e8effe4c5ed08201dcc0c04b93346ae4a0e5de271bfd204586",
+      "name": "memoria autobiografica",
+      "definition": "capacidad de evocar y reconstruir experiencias del propio pasado, dando continuidad narrativa a la vida personal.",
+      "domains": ["psicologia y filosofia"],
+      "source_ids": [
+        "b15_c_v1_b6f01fe497ae6890e98c3b95c665afc99c3681a22145f0c2fc0c637e807c8833"
+      ]
+    },
+    {
+      "id": "nc_v1_17272c5c5337bcf957c7e17bb5fcb644a2acd3dcc9744784db30c2993186ec9a",
+      "name": "sexualidad",
+      "definition": "dimension corporal, afectiva y psicologica de la experiencia sexual, vivida tambien como busqueda de intimidad y vinculo con otros.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b15_c_v1_feb762c2fcda3e42b73fae276442afc17f4618670de390123dadbda6b2a512e7"
+      ]
+    },
+    {
+      "id": "nc_v1_6fbf5f0a6f93ae8c74a50c6857123b498a9d0ad80267f77f1be6693141080511",
+      "name": "alienacion",
+      "definition": "extrañamiento respecto de si mismo, del trabajo, de la comunidad o de las instituciones que estructuran la vida.",
+      "domains": ["filosofia social"],
+      "source_ids": []
+    },
+    {
+      "id": "nc_v1_e46ad9ac540e60a8ce16c273d0c005374123712f20a8cfabfdcfb1571da79501",
+      "name": "absurdo",
+      "definition": "ruptura de las expectativas de sentido e inteligibilidad que orientan la experiencia humana.",
+      "domains": ["filosofia"],
+      "source_ids": []
+    },
+    {
+      "id": "nc_v1_9b69e9182d4079d450b9b09f552b3e0b177291da32b18f46ef0df78cb140110b",
+      "name": "culpa",
+      "definition": "responsabilidad por una falta que puede ser atribuida desde fuera o experimentada subjetivamente.",
+      "domains": ["filosofia moral y derecho"],
+      "source_ids": []
+    },
+    {
+      "id": "nc_v1_1d531739645d9ee40587457547b61711271ff796daa49043fda922c4ebe6b41e",
+      "name": "trauma psicologico",
+      "definition": "impacto psicologico persistente de experiencias que desbordan los recursos de elaboracion de una persona, con posibles efectos familiares y sociales.",
+      "domains": ["psicologia"],
+      "source_ids": []
+    },
+    {
+      "id": "nc_v1_5ed46c60c127b02ff7fe1a3a1a74f6528f331368fb9d72d6948228431bc59a41",
+      "name": "inconsciente",
+      "definition": "dimension de procesos psiquicos no accesibles de forma inmediata a la conciencia, conceptualizada de distintas maneras por las teorias psicologicas.",
+      "domains": ["psicologia y filosofia"],
+      "source_ids": []
+    }
+  ],
+  "concept_relations": [
+    {
+      "source_id": "nc_v1_8408f2890a724836615c5626da7572ed90816fde38ebcb79baafcfd8670218d3",
+      "target_id": "nc_v1_6fbf5f0a6f93ae8c74a50c6857123b498a9d0ad80267f77f1be6693141080511",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el extrañamiento vivido en la relacion laboral especifica la alienacion por su ambito de experiencia, sin convertirlo por ello en una teoria marxiana."
+    },
+    {
+      "source_id": "nc_v1_076c74c2eaf58cdba1c9039ae7ad74d529f019002a976b86967fb8c61e468171",
+      "target_id": "nc_v1_6fbf5f0a6f93ae8c74a50c6857123b498a9d0ad80267f77f1be6693141080511",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la teoria marxiana identifica una forma de alienacion estructurada por el trabajo y la propiedad capitalistas."
+    },
+    {
+      "source_id": "nc_v1_3e8dd396b4b2ad305b3b620cbb2d2490f3d4f07033c8c4cd1a0162552501da5c",
+      "target_id": "nc_v1_6fbf5f0a6f93ae8c74a50c6857123b498a9d0ad80267f77f1be6693141080511",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la perdida de vinculo con la comunidad constituye la dimension social del extrañamiento."
+    },
+    {
+      "source_id": "nc_v1_be8b8b74ca534fe86abb524089c594381ed978bf2a0410f2d2d1f4b75965f223",
+      "target_id": "nc_v1_6fbf5f0a6f93ae8c74a50c6857123b498a9d0ad80267f77f1be6693141080511",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la opacidad de las instituciones delimita una modalidad especifica del extrañamiento."
+    },
+    {
+      "source_id": "nc_v1_8d0a69c83b58ef86f3dad0c9b3f4e2dfa22fbea7e24d17023fd736c94000557f",
+      "target_id": "nc_v1_e46ad9ac540e60a8ce16c273d0c005374123712f20a8cfabfdcfb1571da79501",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el acontecimiento inexplicable da al absurdo una realizacion narrativa particular."
+    },
+    {
+      "source_id": "nc_v1_f1332e81e70e7629262561b51ae926a1502d02e1359a684acd6743c6ba1a7788",
+      "target_id": "nc_v1_e46ad9ac540e60a8ce16c273d0c005374123712f20a8cfabfdcfb1571da79501",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la confrontacion entre demanda de sentido e indiferencia del mundo especifica la dimension existencial del absurdo."
+    },
+    {
+      "source_id": "nc_v1_40ad205cb613eb3c65ae13232a5f5884bbfa3b14c9313c7918627e043eb5c834",
+      "target_id": "nc_v1_e46ad9ac540e60a8ce16c273d0c005374123712f20a8cfabfdcfb1571da79501",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la falta de inteligibilidad de los procedimientos institucionales delimita el absurdo burocratico."
+    },
+    {
+      "source_id": "nc_v1_0b3ac7e47c7361be42b498dade7357e0d0f8520b467e29b87260a7827ef90f0a",
+      "target_id": "nc_v1_9b69e9182d4079d450b9b09f552b3e0b177291da32b18f46ef0df78cb140110b",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la culpa sentida es la modalidad subjetivamente experimentada de la responsabilidad por una falta."
+    },
+    {
+      "source_id": "nc_v1_89ca49f2948007c0c447ac496f58c60c98bd7da07ea8deb6efe65956fd0a97eb",
+      "target_id": "nc_v1_9b69e9182d4079d450b9b09f552b3e0b177291da32b18f46ef0df78cb140110b",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la imputacion anterior a toda falta conocida constituye una modalidad externa y existencial de atribucion de culpa."
+    },
+    {
+      "source_id": "nc_v1_60d2c34b763481273a475b97d4bb243c55cad0e233b1283796efaf2926a0ef82",
+      "target_id": "nc_v1_1d531739645d9ee40587457547b61711271ff796daa49043fda922c4ebe6b41e",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el trauma infantil especifica el impacto traumatico por el momento vital en que se produce."
+    },
+    {
+      "source_id": "nc_v1_62457cbbb4542e5066a09aaf6a79b5c748ffe2ab8b50c5071bd138aa7e5ac378",
+      "target_id": "nc_v1_1d531739645d9ee40587457547b61711271ff796daa49043fda922c4ebe6b41e",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el trauma intergeneracional especifica la persistencia del impacto traumatico mediante su transmision a descendientes."
+    },
+    {
+      "source_id": "nc_v1_cf7eb8cc5ab10d3a6f6a6b88eb8438416b089ff479926fed83e3bc60fabe06c2",
+      "target_id": "nc_v1_5ed46c60c127b02ff7fe1a3a1a74f6528f331368fb9d72d6948228431bc59a41",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el inconsciente productivo es una concepcion especifica de la actividad psiquica no consciente como produccion de deseo."
+    },
+    {
+      "source_id": "nc_v1_a63742acc33d07012e3ecd163d54071d4ccaeef5472454fbc418b9e43303ca31",
+      "target_id": "nc_v1_5ed46c60c127b02ff7fe1a3a1a74f6528f331368fb9d72d6948228431bc59a41",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el inconsciente colectivo es una concepcion particular de la dimension no consciente como matriz compartida de arquetipos."
+    },
+    {
+      "source_id": "nc_v1_897764aae83a8d210319a8d51d3edfa74cedb53c82fd7084151304f60c881798",
+      "target_id": "nc_v1_84006ef8e5a463de0c1aae8cf8b0b2f7eba1ba033436f6921c02602cf5fefd2f",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el determinismo psicologico restringe la explicacion determinista a estados y acontecimientos mentales."
+    },
+    {
+      "source_id": "nc_v1_9a9c6fa6f44ec2a5e0abb679abac4c408f14a1d4c7f24204482f00e2f512e868",
+      "target_id": "nc_v1_84006ef8e5a463de0c1aae8cf8b0b2f7eba1ba033436f6921c02602cf5fefd2f",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el determinismo fisico del perfil atribuye la conducta a condiciones corporales y ambientales."
+    },
+    {
+      "source_id": "nc_v1_e4e227ad1d3b58d0cebde4037723abb56ca7d5f4a87efecbb93509a33a674743",
+      "target_id": "nc_v1_84006ef8e5a463de0c1aae8cf8b0b2f7eba1ba033436f6921c02602cf5fefd2f",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el determinismo genetico especifica la herencia biologica como condicion determinante."
+    },
+    {
+      "source_id": "nc_v1_5738e71e8c2e4d8fd0cb5720693fdd3598cf38259882fb8e227f671a6dd3befa",
+      "target_id": "nc_v1_84006ef8e5a463de0c1aae8cf8b0b2f7eba1ba033436f6921c02602cf5fefd2f",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el determinismo ecologico atribuye capacidad determinante al medio fisico sobre la vida social."
+    },
+    {
+      "source_id": "nc_v1_a9d71c9373908f6266fa6231f10c69d2ff72ce4784c47b684db115ecc30f35ad",
+      "target_id": "nc_v1_eebf245adeedf37814972676b625d82a66d82d12c6e81da2f07a7a835b381b9a",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el totalitarismo radicaliza el autoritarismo al pretender un control integral de la vida publica y privada."
+    },
+    {
+      "source_id": "nc_v1_39e36f10ebb4061c605f3164b7f7d8808288375b6a666ac7ac61f2d59a748ee8",
+      "target_id": "nc_v1_84d657ccb3c6c065ebbe107ec9ac1f80facb15769e887ec2f6803ff162a1be68",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la identidad cultural delimita la dimension de la identidad vinculada a pertenencias, valores y tradiciones comunitarias."
+    },
+    {
+      "source_id": "nc_v1_086d042a1a9773be23e5941354bbb6bdbb9509232f9ac62bbd44d7a3fe02639c",
+      "target_id": "nc_v1_9ac382ab43bf387c6fdc56a6487563fa50f5bb3085f6ddc53bd5831f341f47f2",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el capitalismo es un modo de produccion particular; la formulacion de el anti-edipo conserva su especificidad sobre flujos y axiomas."
+    },
+    {
+      "source_id": "nc_v1_8408f2890a724836615c5626da7572ed90816fde38ebcb79baafcfd8670218d3",
+      "target_id": "nc_v1_076c74c2eaf58cdba1c9039ae7ad74d529f019002a976b86967fb8c61e468171",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "ambas describen extrañamiento respecto del trabajo y de si, pero la experiencia literaria no equivale a la explicacion estructural marxiana."
+    },
+    {
+      "source_id": "nc_v1_3e8dd396b4b2ad305b3b620cbb2d2490f3d4f07033c8c4cd1a0162552501da5c",
+      "target_id": "nc_v1_89c6f8f7d55359d7c37781bb5801e9fe35456e12360de714d68e771847ea00e9",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el alejamiento de los vinculos sociales y la separacion entre conciencias pueden reforzarse, sin que aislamiento social y condicion existencial sean equivalentes."
+    },
+    {
+      "source_id": "nc_v1_60d2c34b763481273a475b97d4bb243c55cad0e233b1283796efaf2926a0ef82",
+      "target_id": "nc_v1_62457cbbb4542e5066a09aaf6a79b5c748ffe2ab8b50c5071bd138aa7e5ac378",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la transmision familiar de efectos traumaticos puede producir experiencias infantiles adversas; las categorias se distinguen por edad de afectacion y mecanismo de transmision."
+    },
+    {
+      "source_id": "nc_v1_60d2c34b763481273a475b97d4bb243c55cad0e233b1283796efaf2926a0ef82",
+      "target_id": "nc_v1_be0e5d8ed31a21bc0405a1bb413720f3d889b7a7ddf862b5c0b5e9f6631b4654",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la disociacion puede operar como respuesta defensiva a experiencias infantiles traumaticas, sin ser consecuencia necesaria ni diagnostico de todo trauma."
+    },
+    {
+      "source_id": "nc_v1_62457cbbb4542e5066a09aaf6a79b5c748ffe2ab8b50c5071bd138aa7e5ac378",
+      "target_id": "nc_v1_e9d011a4c5a63523f748868aba737674f8c08b9cf90b3f09298fc16e8809e564",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el duelo por perdidas violentas puede quedar incorporado a relaciones familiares y transmitirse como carga traumatica."
+    },
+    {
+      "source_id": "nc_v1_e9d011a4c5a63523f748868aba737674f8c08b9cf90b3f09298fc16e8809e564",
+      "target_id": "nc_v1_112c65b96b630306ea659909cc5e99709e67b10e915291f58049894a0a01d2c5",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "duelo y nostalgia reorganizan el vinculo con un pasado perdido, aunque la añoranza no implica por si sola elaboracion de una muerte."
+    },
+    {
+      "source_id": "nc_v1_e9d011a4c5a63523f748868aba737674f8c08b9cf90b3f09298fc16e8809e564",
+      "target_id": "nc_v1_ae9f594b58d8e18152414c8317b5500979e1a6767a1ffbb770b81f703e6b7945",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "una muerte por suicidio puede desencadenar duelos atravesados por preguntas de responsabilidad y sentido, sin que el duelo implique suicidio."
+    },
+    {
+      "source_id": "nc_v1_e9d011a4c5a63523f748868aba737674f8c08b9cf90b3f09298fc16e8809e564",
+      "target_id": "nc_v1_0b3ac7e47c7361be42b498dade7357e0d0f8520b467e29b87260a7827ef90f0a",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el duelo puede acompañarse de sentimientos de responsabilidad hacia quien falta, conectando perdida y culpa sin identificarlas."
+    },
+    {
+      "source_id": "nc_v1_112c65b96b630306ea659909cc5e99709e67b10e915291f58049894a0a01d2c5",
+      "target_id": "nc_v1_c501d58a45cb25e8effe4c5ed08201dcc0c04b93346ae4a0e5de271bfd204586",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la nostalgia es una tonalidad afectiva de la evocacion autobiografica, no la capacidad de recordar en si misma."
+    },
+    {
+      "source_id": "nc_v1_c501d58a45cb25e8effe4c5ed08201dcc0c04b93346ae4a0e5de271bfd204586",
+      "target_id": "nc_v1_81746d4d8aeec67c10f9795dd96b58e62c29659f8c7011ac78d4ca809d8aa9c8",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "los recuerdos personales alimentan testimonios colectivos y se reconstruyen dentro de marcos historicos compartidos."
+    },
+    {
+      "source_id": "nc_v1_62457cbbb4542e5066a09aaf6a79b5c748ffe2ab8b50c5071bd138aa7e5ac378",
+      "target_id": "nc_v1_81746d4d8aeec67c10f9795dd96b58e62c29659f8c7011ac78d4ca809d8aa9c8",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la transmision del trauma se articula con relatos familiares e historicos, mientras la memoria colectiva tambien puede preservar experiencias no traumaticas."
+    },
+    {
+      "source_id": "nc_v1_da8f19603d321550fc0a7b510d61e4ee850527f770b2c1781f1dcf4565c344aa",
+      "target_id": "nc_v1_62457cbbb4542e5066a09aaf6a79b5c748ffe2ab8b50c5071bd138aa7e5ac378",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "ambas problematizan un pasado anterior al individuo que condiciona su presente; la memoria genetica ficticia no equivale a transmision psicologica y social del trauma."
+    },
+    {
+      "source_id": "nc_v1_da8f19603d321550fc0a7b510d61e4ee850527f770b2c1781f1dcf4565c344aa",
+      "target_id": "nc_v1_a63742acc33d07012e3ecd163d54071d4ccaeef5472454fbc418b9e43303ca31",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la memoria ancestral y el inconsciente colectivo situan parte de la vida psiquica mas alla de la biografia individual, pero recuerdos heredados ficticios y arquetipos teoricos son mecanismos distintos."
+    },
+    {
+      "source_id": "nc_v1_cf7eb8cc5ab10d3a6f6a6b88eb8438416b089ff479926fed83e3bc60fabe06c2",
+      "target_id": "nc_v1_a63742acc33d07012e3ecd163d54071d4ccaeef5472454fbc418b9e43303ca31",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la produccion deseante no representacional y la matriz junguiana de imagenes arquetipicas ofrecen modelos incompatibles de como conceptualizar el inconsciente."
+    },
+    {
+      "source_id": "nc_v1_f994cd39b8fc14aaaac53c389912da73f789eb9bdd4925d3799f7ed08fba58b2",
+      "target_id": "nc_v1_7d113b3238b03aae5791be331bd3136ce1193d096e7a1989f9b6f70fcec7ace3",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "el esquizanalisis privilegia inversiones deseantes del campo social; la individuacion junguiana integra la personalidad, por lo que no son terapias intercambiables."
+    },
+    {
+      "source_id": "nc_v1_230d5317500612736b280afa30770e5c3186dee996701cfe58719a9b499d454d",
+      "target_id": "nc_v1_a63742acc33d07012e3ecd163d54071d4ccaeef5472454fbc418b9e43303ca31",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "los arquetipos constituyen los patrones mediante los que la teoria junguiana caracteriza el inconsciente colectivo."
+    },
+    {
+      "source_id": "nc_v1_d87e9306e8e839473a09a7d360ea65fc37ee56477c261df955d6bad7bcd09ffa",
+      "target_id": "nc_v1_230d5317500612736b280afa30770e5c3186dee996701cfe58719a9b499d454d",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "los simbolos pueden expresar imagenes arquetipicas, sin que todo simbolo sea un arquetipo universal."
+    },
+    {
+      "source_id": "nc_v1_7d113b3238b03aae5791be331bd3136ce1193d096e7a1989f9b6f70fcec7ace3",
+      "target_id": "nc_v1_a63742acc33d07012e3ecd163d54071d4ccaeef5472454fbc418b9e43303ca31",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la individuacion integra contenidos inconscientes dentro de un proceso de diferenciacion de la personalidad."
+    },
+    {
+      "source_id": "nc_v1_a2b46b59349acab0d666dc1f265e7943bc0853247c0a17cc9cc3659a31571c20",
+      "target_id": "nc_v1_3ce853a999a0560134de49230cffc5fbf54072e31f22e0c1cec5410d45227a83",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la integracion de los polos de bien y mal y la genealogia de formas de valoracion cuestionan oposiciones morales heredadas desde marcos teoricos distintos."
+    },
+    {
+      "source_id": "nc_v1_7d113b3238b03aae5791be331bd3136ce1193d096e7a1989f9b6f70fcec7ace3",
+      "target_id": "nc_v1_e8a56ca749e071c14f7a8383fc6cefa5256fe45bc2a36fd4fd975531f0c1e8ae",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "individuacion y creacion de valores mediante autoafirmacion permiten comparar formas de diferenciacion personal, sin identificar la integracion junguiana con la voluntad de poder."
+    },
+    {
+      "source_id": "nc_v1_7803c12b9f79170b74f81cf36ad01e237262c9793d8225ac175d00ac146f35f5",
+      "target_id": "nc_v1_f1332e81e70e7629262561b51ae926a1502d02e1359a684acd6743c6ba1a7788",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la desvalorizacion de valores y el conflicto de sentido pueden converger en experiencias de crisis, pero el nihilismo es un diagnostico historico y no sinonimo de absurdo."
+    },
+    {
+      "source_id": "nc_v1_1a7ca5374667de332c65fcb90fed434441efc05d0e4825742861c0dff17c6176",
+      "target_id": "nc_v1_7803c12b9f79170b74f81cf36ad01e237262c9793d8225ac175d00ac146f35f5",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la disposicion afirmativa a querer la repeticion de la vida se contrapone a su desvalorizacion nihilista."
+    },
+    {
+      "source_id": "nc_v1_e8a56ca749e071c14f7a8383fc6cefa5256fe45bc2a36fd4fd975531f0c1e8ae",
+      "target_id": "nc_v1_05d278089861b859a75bd6448aa674328b52d681c42187198392182250d7c077",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "ambas nociones interpretan fuerzas productivas de realidad y sentido, pero la voluntad de poder no se reduce a produccion deseante."
+    },
+    {
+      "source_id": "nc_v1_3ce853a999a0560134de49230cffc5fbf54072e31f22e0c1cec5410d45227a83",
+      "target_id": "nc_v1_96ec75d8a9f52856df0ed61405d7280d2577c7cae812e25cc6f43d964b013930",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "ambas relacionan valoraciones y antagonismos con posiciones sociales, pero las tipologias morales nietzscheanas no equivalen a clases definidas por propiedad."
+    },
+    {
+      "source_id": "nc_v1_21f611d2ccc28a1c9ea04e112e636e18d04dfe80301e27b37701da89f9ebc3ba",
+      "target_id": "nc_v1_5c827675546b33b9ad13e84c53b04ca9f7b017ffa43df3e42e4e58e8e7065198",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el caracter situado de la interpretacion plantea como conocer una realidad independiente de las creencias, sin implicar que el poder pueda inventar los hechos."
+    },
+    {
+      "source_id": "nc_v1_7a42bd66bc1fb8c1b5d4260a1dedcea1eb66eafdc4bbceabec1912dab9cfedd8",
+      "target_id": "nc_v1_a68a12c3735fb02ae8c987934d0ff7402089ca03350ea115f511636ca8a5f081",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la aceptacion de premisas sin examen se opone a exigir razones y evidencia antes de aceptar afirmaciones."
+    },
+    {
+      "source_id": "nc_v1_7a42bd66bc1fb8c1b5d4260a1dedcea1eb66eafdc4bbceabec1912dab9cfedd8",
+      "target_id": "nc_v1_4e343343ade0b6a060811cc0b5b0830fb956c088c52110cec9ec4340f9f47b92",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la inmunizacion de una tesis frente a critica contradice la exigencia metodologica de exponerla a posibles refutaciones."
+    },
+    {
+      "source_id": "nc_v1_7a42bd66bc1fb8c1b5d4260a1dedcea1eb66eafdc4bbceabec1912dab9cfedd8",
+      "target_id": "nc_v1_1d7fee447ec3b7acbf0eecd7550facb9f12759e1a3065241f909f4ae5b1dd641",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la imposicion literal de dogmas a la vida publica puede cerrar el examen critico, aunque no todo dogmatismo es religioso."
+    },
+    {
+      "source_id": "nc_v1_c44a8d16c11d1dda03a4dd61a8f2bbdc6dea103a5fdafc114043f63216e0bc96",
+      "target_id": "nc_v1_230d5317500612736b280afa30770e5c3186dee996701cfe58719a9b499d454d",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "las semejanzas superpuestas sin esencia comun contrastan con la busqueda junguiana de patrones primordiales universales; son estrategias conceptuales diferentes, no una refutacion clinica."
+    },
+    {
+      "source_id": "nc_v1_2118ab11031b833f0dfa3e8815788a44a1a08f3c180269011bd085ad71725944",
+      "target_id": "nc_v1_a10a5f3fbe8e1c13b2c835a70b8ea5151edf5b0a6a854fca70bde620af0b317b",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el caracter publico de los criterios de significado ilumina el problema de compartir experiencias, pero la imposibilidad de un lenguaje privado no garantiza comprension interpersonal."
+    },
+    {
+      "source_id": "nc_v1_0054adc369ccb84cacee74727e2934ebec4c4d245bb251a5f3960a4d591da24f",
+      "target_id": "nc_v1_4616ebf2dfba844b39a2a37f428eefb5186dd72ea6b4f65f37a2e2799efb70d2",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la neolengua interviene deliberadamente en usos y vocabulario para limitar lo expresable; el significado como uso permite analizar esa operacion sin equiparar descripcion linguistica y programa represivo."
+    },
+    {
+      "source_id": "nc_v1_a397372da5035dab204901dab9f9fc6549f0b52438573bfebe89b25378a93a4a",
+      "target_id": "nc_v1_39e36f10ebb4061c605f3164b7f7d8808288375b6a666ac7ac61f2d59a748ee8",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "las practicas compartidas sostienen inteligibilidad y pertenencia cultural, aunque una forma de vida no se reduce a identidad nacional o comunitaria."
+    },
+    {
+      "source_id": "nc_v1_f8f0d1e2019ff19b71656f427257e965a1a553b6dfddb5855d66a0154c5df244",
+      "target_id": "nc_v1_0054adc369ccb84cacee74727e2934ebec4c4d245bb251a5f3960a4d591da24f",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "los juegos de lenguaje describen practicas concretas en las que el uso determina el significado."
+    },
+    {
+      "source_id": "nc_v1_f8f0d1e2019ff19b71656f427257e965a1a553b6dfddb5855d66a0154c5df244",
+      "target_id": "nc_v1_a397372da5035dab204901dab9f9fc6549f0b52438573bfebe89b25378a93a4a",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "las practicas de una forma de vida proporcionan el trasfondo que permite comprender los juegos de lenguaje."
+    },
+    {
+      "source_id": "nc_v1_6d6e17bda9d8d1dea96aa5c4c3d2461425f7ca265648c292f030d1925284628f",
+      "target_id": "nc_v1_2118ab11031b833f0dfa3e8815788a44a1a08f3c180269011bd085ad71725944",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la necesidad de criterios publicos para seguir reglas sustenta el argumento contra un lenguaje exclusivamente privado."
+    },
+    {
+      "source_id": "nc_v1_f9f17451c117cbaac684ddc6f2e3a8219a95eaa217d321b1a72f469695b178f1",
+      "target_id": "nc_v1_fca2da7addab007d2f396eb5125c40d50624db2951315ee7c90f597618f33b58",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "el esclarecimiento de reglas de sentido es un instrumento de la terapia filosofica que disuelve enredos conceptuales."
+    },
+    {
+      "source_id": "nc_v1_c44a8d16c11d1dda03a4dd61a8f2bbdc6dea103a5fdafc114043f63216e0bc96",
+      "target_id": "nc_v1_f9f17451c117cbaac684ddc6f2e3a8219a95eaa217d321b1a72f469695b178f1",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "atender a semejanzas entre usos ayuda a evitar que la gramatica filosofica imponga esencias uniformes a todos los conceptos."
+    },
+    {
+      "source_id": "nc_v1_4e343343ade0b6a060811cc0b5b0830fb956c088c52110cec9ec4340f9f47b92",
+      "target_id": "nc_v1_ba2544602b2bc35672888167da2c7ecb11e865f5a913e6eac64e21a17dc5c969",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la contrastacion cientifica requiere formular hipotesis que puedan entrar en conflicto con resultados empiricos."
+    },
+    {
+      "source_id": "nc_v1_4e343343ade0b6a060811cc0b5b0830fb956c088c52110cec9ec4340f9f47b92",
+      "target_id": "nc_v1_f116b16940d768f9377d42802fc8c24e957c11c0151113d01285c8b9239fe7b1",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la falsabilidad se propone como criterio para resolver el problema de demarcacion."
+    },
+    {
+      "source_id": "nc_v1_4e343343ade0b6a060811cc0b5b0830fb956c088c52110cec9ec4340f9f47b92",
+      "target_id": "nc_v1_eddd55d8705c964b240111c82c41a53fefdda76ea48f2699052bfb9b71888c00",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la posibilidad de falsacion se realiza metodologicamente en intentos concretos de refutacion."
+    },
+    {
+      "source_id": "nc_v1_fb6b6451a4d006d0d95a1329766901e372d5057df06b7679ecce99da01acf66e",
+      "target_id": "nc_v1_eddd55d8705c964b240111c82c41a53fefdda76ea48f2699052bfb9b71888c00",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "las conjeturas ofrecen explicaciones provisionales y la critica empirica intenta refutarlas en lugar de certificarlas definitivamente."
+    },
+    {
+      "source_id": "nc_v1_278b52e30099c6fffca597a183eabac24b18a808af2d7136a87ca9272d4903a9",
+      "target_id": "nc_v1_eddd55d8705c964b240111c82c41a53fefdda76ea48f2699052bfb9b71888c00",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "los enunciados basicos aceptados en una contrastacion proporcionan premisas empiricas para intentar refutar una teoria."
+    },
+    {
+      "source_id": "nc_v1_3a21a5ab5bd5177a028578184ab821cc9dad326b66dac19ce506f6d6b9f6fa1d",
+      "target_id": "nc_v1_4e343343ade0b6a060811cc0b5b0830fb956c088c52110cec9ec4340f9f47b92",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "popper contrapone la justificacion de leyes mediante induccion a la contrastacion deductiva de teorias falsables; una inferencia y una propiedad no son opuestos logicos."
+    },
+    {
+      "source_id": "nc_v1_ee70bf0c9e086f16a9914318d12f58aa458f090d5977581621a5577b80af84db",
+      "target_id": "nc_v1_f116b16940d768f9377d42802fc8c24e957c11c0151113d01285c8b9239fe7b1",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el problema de demarcacion establece criterios para examinar pretensiones cientificas como las de la pseudociencia."
+    },
+    {
+      "source_id": "nc_v1_1d792a579bc6d758905ce0b0f9b0c6eab8008c6a495621c0448fe7bb2f015b03",
+      "target_id": "nc_v1_eddd55d8705c964b240111c82c41a53fefdda76ea48f2699052bfb9b71888c00",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "seleccionar solo evidencia favorable obstaculiza la busqueda de resultados capaces de refutar una hipotesis."
+    },
+    {
+      "source_id": "nc_v1_a68a12c3735fb02ae8c987934d0ff7402089ca03350ea115f511636ca8a5f081",
+      "target_id": "nc_v1_fb6b6451a4d006d0d95a1329766901e372d5057df06b7679ecce99da01acf66e",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "el examen esceptico mantiene las conjeturas abiertas a critica en vez de tratarlas como certezas."
+    },
+    {
+      "source_id": "nc_v1_ee70bf0c9e086f16a9914318d12f58aa458f090d5977581621a5577b80af84db",
+      "target_id": "nc_v1_ba2544602b2bc35672888167da2c7ecb11e865f5a913e6eac64e21a17dc5c969",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "las pretensiones cientificas inmunizadas frente a contrastacion se oponen a la practica de someter afirmaciones a examen empirico."
+    },
+    {
+      "source_id": "nc_v1_76192196d7de781b3790b4285c38b920e5d3f5e51c80d529742078a58a0119a2",
+      "target_id": "nc_v1_2b88b6d89be2e8167d7b05940158082df086613b85ee3fd5889412a6993d02cb",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la falta de herramientas para evaluar afirmaciones facilita intervenciones que moldean creencias sin examen publico de sus fundamentos."
+    },
+    {
+      "source_id": "nc_v1_1d792a579bc6d758905ce0b0f9b0c6eab8008c6a495621c0448fe7bb2f015b03",
+      "target_id": "nc_v1_cbb24fae909c9434510437f100e54bbf738951786314e0e770fb11681f26f4da",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la obsesion puede organizar una lectura selectiva de indicios que confirma sospechas previas; la conexion es interpretativa, no una equivalencia diagnostica."
+    },
+    {
+      "source_id": "nc_v1_b2efdf883e66df0de24295c13234dd020b2263d9c022938e2d1020b7cd180194",
+      "target_id": "nc_v1_a68a12c3735fb02ae8c987934d0ff7402089ca03350ea115f511636ca8a5f081",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "aceptar creencias contradictorias por exigencia del poder se opone al examen critico de afirmaciones y pruebas."
+    },
+    {
+      "source_id": "nc_v1_b2efdf883e66df0de24295c13234dd020b2263d9c022938e2d1020b7cd180194",
+      "target_id": "nc_v1_21df603e2363a461d6a8ca9ce1e3e4fca85b56f402f22d960b76de7f753eb272",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el doble pensamiento y la mala fe mantienen tensiones mediante formas de autoengaño, pero difieren en su organizacion politica y existencial."
+    },
+    {
+      "source_id": "nc_v1_5c827675546b33b9ad13e84c53b04ca9f7b017ffa43df3e42e4e58e8e7065198",
+      "target_id": "nc_v1_278b52e30099c6fffca597a183eabac24b18a808af2d7136a87ca9272d4903a9",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la posibilidad de confrontar afirmaciones con acontecimientos observables se opone a hacer depender los hechos de una autoridad, aunque un enunciado basico sea revisable."
+    },
+    {
+      "source_id": "nc_v1_6089a8baa11ee403232f7ce130bd916a741969bcf28f7a96375e1714930fa6da",
+      "target_id": "nc_v1_a9d71c9373908f6266fa6231f10c69d2ff72ce4784c47b684db115ecc30f35ad",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la vigilancia sistematica hace operativa la penetracion totalitaria de la vida privada."
+    },
+    {
+      "source_id": "nc_v1_81746d4d8aeec67c10f9795dd96b58e62c29659f8c7011ac78d4ca809d8aa9c8",
+      "target_id": "nc_v1_2b88b6d89be2e8167d7b05940158082df086613b85ee3fd5889412a6993d02cb",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "intervenir en relatos compartidos del pasado permite orientar identidades y conductas colectivas, tanto por reescritura como por seleccion de recuerdos."
+    },
+    {
+      "source_id": "nc_v1_4616ebf2dfba844b39a2a37f428eefb5186dd72ea6b4f65f37a2e2799efb70d2",
+      "target_id": "nc_v1_a7b38113acad2315f57edd6b9121d142d18a3071a1cab38f90b939e16c84b654",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "restringir el vocabulario puede reducir los marcos con que se cuestionan relaciones de dominacion y reforzar su legitimacion ideologica."
+    },
+    {
+      "source_id": "nc_v1_a9d71c9373908f6266fa6231f10c69d2ff72ce4784c47b684db115ecc30f35ad",
+      "target_id": "nc_v1_c7d52a7ebab4bd60be04f35d7543f9a1508e3048241d5e6ccd9aef2b0dab518b",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el control integral del partido y el poder ilimitado del tirano comparten concentracion coercitiva, pero difieren en estructura y finalidad declarada."
+    },
+    {
+      "source_id": "nc_v1_c7d52a7ebab4bd60be04f35d7543f9a1508e3048241d5e6ccd9aef2b0dab518b",
+      "target_id": "nc_v1_eebf245adeedf37814972676b625d82a66d82d12c6e81da2f07a7a835b381b9a",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la concentracion personal de poder sin limites legales puede adoptar formas autoritarias; los conceptos no tienen identica extension."
+    },
+    {
+      "source_id": "nc_v1_516de986bbed737603fbb6db21ec891b6625c48595c0e1bd51f078a3fcdcaba5",
+      "target_id": "nc_v1_6089a8baa11ee403232f7ce130bd916a741969bcf28f7a96375e1714930fa6da",
+      "relation_type": "complements",
+      "strength": "moderate",
+      "explanation": "la organizacion administrativa puede registrar y procesar informacion de vigilancia para convertirla en control institucional."
+    },
+    {
+      "source_id": "nc_v1_6b49174acf60154fbaa023d3887ed62b5cc2cf5fb20c128777afd86bf67182da",
+      "target_id": "nc_v1_f429ea026c33be61dea13653efcf7ab22f8bad5e7e7ac133ff9c5542e0a766f3",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la autoridad es una forma de poder politico que reclama o presupone legitimidad para exigir obediencia."
+    },
+    {
+      "source_id": "nc_v1_be8b8b74ca534fe86abb524089c594381ed978bf2a0410f2d2d1f4b75965f223",
+      "target_id": "nc_v1_516de986bbed737603fbb6db21ec891b6625c48595c0e1bd51f078a3fcdcaba5",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la burocracia produce alienacion institucional cuando sus procedimientos se vuelven opacos e inaccesibles, sin que toda administracion sea alienante."
+    },
+    {
+      "source_id": "nc_v1_89ca49f2948007c0c447ac496f58c60c98bd7da07ea8deb6efe65956fd0a97eb",
+      "target_id": "nc_v1_813863624dd190abf1b4a340706e15e268befded6c3d923157361a6a1ce5f6a6",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la atribucion de culpa y la condena por incumplir normas sociales permiten juzgar a alguien mas alla de una transgresion juridicamente demostrada."
+    },
+    {
+      "source_id": "nc_v1_0b3ac7e47c7361be42b498dade7357e0d0f8520b467e29b87260a7827ef90f0a",
+      "target_id": "nc_v1_89ca49f2948007c0c447ac496f58c60c98bd7da07ea8deb6efe65956fd0a97eb",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la responsabilidad sentida subjetivamente se distingue de una culpa impuesta desde una instancia externa sin falta conocida."
+    },
+    {
+      "source_id": "nc_v1_a53eb06c8d135f25158abfdca2f4312a049a09fd7cdace3d9430d535e1331f38",
+      "target_id": "nc_v1_813863624dd190abf1b4a340706e15e268befded6c3d923157361a6a1ce5f6a6",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la exclusion por desviarse de normas compartidas puede erosionar el reconocimiento humano, aunque condena social y deshumanizacion no sean identicas."
+    },
+    {
+      "source_id": "nc_v1_a53eb06c8d135f25158abfdca2f4312a049a09fd7cdace3d9430d535e1331f38",
+      "target_id": "nc_v1_076c74c2eaf58cdba1c9039ae7ad74d529f019002a976b86967fb8c61e468171",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la reduccion del trabajador a utilidad productiva conecta alienacion laboral y perdida de reconocimiento humano sin agotar los sentidos de deshumanizacion."
+    },
+    {
+      "source_id": "nc_v1_84d657ccb3c6c065ebbe107ec9ac1f80facb15769e887ec2f6803ff162a1be68",
+      "target_id": "nc_v1_be0e5d8ed31a21bc0405a1bb413720f3d889b7a7ddf862b5c0b5e9f6631b4654",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la discontinuidad de conciencia o autoimagen plantea problemas para la experiencia de una identidad personal integrada."
+    },
+    {
+      "source_id": "nc_v1_89c6f8f7d55359d7c37781bb5801e9fe35456e12360de714d68e771847ea00e9",
+      "target_id": "nc_v1_a10a5f3fbe8e1c13b2c835a70b8ea5151edf5b0a6a854fca70bde620af0b317b",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la experiencia de separacion entre conciencias se profundiza cuando fracasa la comprension reciproca."
+    },
+    {
+      "source_id": "nc_v1_cbb24fae909c9434510437f100e54bbf738951786314e0e770fb11681f26f4da",
+      "target_id": "nc_v1_a10a5f3fbe8e1c13b2c835a70b8ea5151edf5b0a6a854fca70bde620af0b317b",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la interpretacion obsesiva de cada gesto puede clausurar la escucha y convertir la comunicacion en confirmacion de sospechas."
+    },
+    {
+      "source_id": "nc_v1_89c6f8f7d55359d7c37781bb5801e9fe35456e12360de714d68e771847ea00e9",
+      "target_id": "nc_v1_c2158404283300647fe722edd8d7dc49bf201140d01d572eb1fbedc9185e6f56",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la distancia afectiva puede acompañar experiencias de separacion respecto de otros, pero aislamiento e indiferencia no se implican mutuamente."
+    },
+    {
+      "source_id": "nc_v1_95d5089be4378b8b790e97ee231813817f0a40a26f32fed1b34ed482998b5b56",
+      "target_id": "nc_v1_bdd4252577e337abfaedca6afc9c86de9c3a41b7697c49d99a03956c58208aa5",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la nausea es una experiencia afectiva de la revelacion de contingencia, no una especie logica de contingencia."
+    },
+    {
+      "source_id": "nc_v1_bdd4252577e337abfaedca6afc9c86de9c3a41b7697c49d99a03956c58208aa5",
+      "target_id": "nc_v1_f1332e81e70e7629262561b51ae926a1502d02e1359a684acd6743c6ba1a7788",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la ausencia de necesidad de lo existente puede intensificar el conflicto con la busqueda humana de justificacion y sentido."
+    },
+    {
+      "source_id": "nc_v1_8d0a69c83b58ef86f3dad0c9b3f4e2dfa22fbea7e24d17023fd736c94000557f",
+      "target_id": "nc_v1_bdd4252577e337abfaedca6afc9c86de9c3a41b7697c49d99a03956c58208aa5",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el acontecimiento narrativo sin explicacion pone en escena la fragilidad de las expectativas de necesidad que la contingencia cuestiona ontologicamente."
+    },
+    {
+      "source_id": "nc_v1_3027629ab2ea31e93713c09dbd17ab8eae784f9dacb407599d98682b5d58566c",
+      "target_id": "nc_v1_897764aae83a8d210319a8d51d3edfa74cedb53c82fd7084151304f60c881798",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la autodefinicion por actos libres entra en tension con una determinacion completa de las elecciones por estados mentales anteriores."
+    },
+    {
+      "source_id": "nc_v1_3027629ab2ea31e93713c09dbd17ab8eae784f9dacb407599d98682b5d58566c",
+      "target_id": "nc_v1_e4e227ad1d3b58d0cebde4037723abb56ca7d5f4a87efecbb93509a33a674743",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "la prioridad de una autodefinicion no prefijada tensiona las explicaciones que fijan capacidades y destinos por la herencia biologica."
+    },
+    {
+      "source_id": "nc_v1_42a2987efafabe8b20a290036af1c80109711e4493b2f16dc2f8807373766da0",
+      "target_id": "nc_v1_c501d58a45cb25e8effe4c5ed08201dcc0c04b93346ae4a0e5de271bfd204586",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la reconstruccion autobiografica puede dar comienzos, fines y unidad a episodios que, mientras se vivian, carecian de estructura de aventura."
+    },
+    {
+      "source_id": "nc_v1_17272c5c5337bcf957c7e17bb5fcb644a2acd3dcc9744784db30c2993186ec9a",
+      "target_id": "nc_v1_3e8dd396b4b2ad305b3b620cbb2d2490f3d4f07033c8c4cd1a0162552501da5c",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la busqueda de intimidad corporal puede responder al extrañamiento social, sin garantizar por ello reconocimiento ni vinculos duraderos."
+    },
+    {
+      "source_id": "nc_v1_2251c59369debec6089925c79395c0baff66cb1b58456337122691b266e389ff",
+      "target_id": "nc_v1_84006ef8e5a463de0c1aae8cf8b0b2f7eba1ba033436f6921c02602cf5fefd2f",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "conocer anticipadamente un futuro abre el problema de si esta determinado; prever no demuestra por si solo necesidad causal."
+    },
+    {
+      "source_id": "nc_v1_2251c59369debec6089925c79395c0baff66cb1b58456337122691b266e389ff",
+      "target_id": "nc_v1_fb6b6451a4d006d0d95a1329766901e372d5057df06b7679ecce99da01acf66e",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "la certeza ficticia de un futuro percibido contrasta con la provisionalidad y revisabilidad de una conjetura empirica."
+    },
+    {
+      "source_id": "nc_v1_d1e4acf2869bfe6ff1858fa0ccf08d5fb20315e2e8b9d2558064b7e4104650c3",
+      "target_id": "nc_v1_5738e71e8c2e4d8fd0cb5720693fdd3598cf38259882fb8e227f671a6dd3befa",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "estudiar relaciones entre organismos y entorno no obliga a aceptar que el medio determine exhaustivamente la cultura."
+    },
+    {
+      "source_id": "nc_v1_d1e4acf2869bfe6ff1858fa0ccf08d5fb20315e2e8b9d2558064b7e4104650c3",
+      "target_id": "nc_v1_a03a1f98b96bac54d5543c802ffdf08ac3a9f504718cf873574db56284d64d10",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "las asociaciones simbioticas son relaciones entre organismos que pueden modificar su adaptacion y su entorno."
+    },
+    {
+      "source_id": "nc_v1_e4e227ad1d3b58d0cebde4037723abb56ca7d5f4a87efecbb93509a33a674743",
+      "target_id": "nc_v1_2b88b6d89be2e8167d7b05940158082df086613b85ee3fd5889412a6993d02cb",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "los programas de seleccion biologica pueden integrarse en proyectos deliberados de conduccion social, pero herencia y manipulacion cultural son mecanismos distintos."
+    },
+    {
+      "source_id": "nc_v1_3ae8e90dd860618abc8815f7e636b5579c107a789eb5be20567d855363e3c899",
+      "target_id": "nc_v1_2b88b6d89be2e8167d7b05940158082df086613b85ee3fd5889412a6993d02cb",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la implantacion deliberada de profecias y expectativas de salvacion permite movilizar creencias mesianicas como tecnologia de control social."
+    },
+    {
+      "source_id": "nc_v1_3ae8e90dd860618abc8815f7e636b5579c107a789eb5be20567d855363e3c899",
+      "target_id": "nc_v1_1d7fee447ec3b7acbf0eecd7550facb9f12759e1a3065241f909f4ae5b1dd641",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la promesa de salvacion puede institucionalizarse en imposicion de dogmas a la vida politica, aunque mesianismo y fundamentalismo no se impliquen necesariamente."
+    },
+    {
+      "source_id": "nc_v1_065a10cb5b8490ed9bbc36b1d3fe9d142822fb747ef35370e3270b189081bac2",
+      "target_id": "nc_v1_3ae8e90dd860618abc8815f7e636b5579c107a789eb5be20567d855363e3c899",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "los relatos compartidos de salvacion proporcionan figuras y expectativas que sostienen el reconocimiento mesianico."
+    },
+    {
+      "source_id": "nc_v1_3ae8e90dd860618abc8815f7e636b5579c107a789eb5be20567d855363e3c899",
+      "target_id": "nc_v1_6b49174acf60154fbaa023d3887ed62b5cc2cf5fb20c128777afd86bf67182da",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el reconocimiento de un salvador puede legitimar autoridad carismatica y facilitar su conversion en obediencia politica."
+    },
+    {
+      "source_id": "nc_v1_065a10cb5b8490ed9bbc36b1d3fe9d142822fb747ef35370e3270b189081bac2",
+      "target_id": "nc_v1_d87e9306e8e839473a09a7d360ea65fc37ee56477c261df955d6bad7bcd09ffa",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "los mitos articulan relatos mediante simbolos, mientras un simbolo aislado no constituye por si mismo una narracion comunitaria."
+    },
+    {
+      "source_id": "nc_v1_065a10cb5b8490ed9bbc36b1d3fe9d142822fb747ef35370e3270b189081bac2",
+      "target_id": "nc_v1_a7b38113acad2315f57edd6b9121d142d18a3071a1cab38f90b939e16c84b654",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "un relato de origen o destino compartido puede legitimar relaciones de poder, pero no todo mito funciona como ideologia de clase."
+    },
+    {
+      "source_id": "nc_v1_0cfa557d013963ce12d9ae57e72c0ea11ec00fc6b50148b1605aac3c20259db6",
+      "target_id": "nc_v1_c7d52a7ebab4bd60be04f35d7543f9a1508e3048241d5e6ccd9aef2b0dab518b",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el camino de oro emplea poder tiranico como instrumento de una supervivencia futura pretendida; el fin declarado no legitima por si solo el medio."
+    },
+    {
+      "source_id": "nc_v1_0cfa557d013963ce12d9ae57e72c0ea11ec00fc6b50148b1605aac3c20259db6",
+      "target_id": "nc_v1_997feeb8bc4cf8c5b84abb7c9664159cb32f104a0e1551ef9eb7fd4f8e367c06",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la preservacion planificada de la especie y la supervivencia individual bajo violencia comparten el problema de conservar la vida, pero difieren en escala y responsabilidad moral."
+    },
+    {
+      "source_id": "nc_v1_0cfa557d013963ce12d9ae57e72c0ea11ec00fc6b50148b1605aac3c20259db6",
+      "target_id": "nc_v1_3f8a39f31cbeb43251a5d396f2435b39694ace0b6b3130e641b173a3e1628a9e",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el programa de leto utiliza una prolongada inmovilidad impuesta para provocar, tras su ruptura, dispersion y adaptabilidad; no se identifica el objetivo con el instrumento."
+    },
+    {
+      "source_id": "nc_v1_0cfa557d013963ce12d9ae57e72c0ea11ec00fc6b50148b1605aac3c20259db6",
+      "target_id": "nc_v1_2251c59369debec6089925c79395c0baff66cb1b58456337122691b266e389ff",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la anticipacion de amenazas y futuros orienta la intervencion historica de largo plazo, a la vez que plantea la trampa de fijar un unico futuro."
+    },
+    {
+      "source_id": "nc_v1_5738e71e8c2e4d8fd0cb5720693fdd3598cf38259882fb8e227f671a6dd3befa",
+      "target_id": "nc_v1_82c561975357c4841047d64678ce62d206b0cdf30510b59de6255f04eb950529",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "ambas explicaciones asignan peso causal a condiciones materiales, pero una privilegia el entorno fisico y la otra relaciones historicas de produccion."
+    },
+    {
+      "source_id": "nc_v1_4cc233d706ad39a2eec7ac55a9cf896e1101b8b6234d715c9c658ea07c9ab00e",
+      "target_id": "nc_v1_4e45eff8bfa908042b4908abff603424ef85c60241d4883bcb10d528065e403e",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el monopolio de un recurso indispensable obtiene eficacia politica mediante derechos y mecanismos de exclusion sobre su produccion y acceso."
+    },
+    {
+      "source_id": "nc_v1_4cc233d706ad39a2eec7ac55a9cf896e1101b8b6234d715c9c658ea07c9ab00e",
+      "target_id": "nc_v1_f429ea026c33be61dea13653efcf7ab22f8bad5e7e7ac133ff9c5542e0a766f3",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "controlar un bien del que dependen economia y tecnologia puede conferir capacidad de imponer decisiones a otros."
+    },
+    {
+      "source_id": "nc_v1_d1e4acf2869bfe6ff1858fa0ccf08d5fb20315e2e8b9d2558064b7e4104650c3",
+      "target_id": "nc_v1_ba2544602b2bc35672888167da2c7ecb11e865f5a913e6eac64e21a17dc5c969",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el conocimiento ecologico formula y contrasta explicaciones sobre organismos, recursos y entorno; no equivale a una profecia sobre el destino social."
+    },
+    {
+      "source_id": "nc_v1_9ac382ab43bf387c6fdc56a6487563fa50f5bb3085f6ddc53bd5831f341f47f2",
+      "target_id": "nc_v1_82c561975357c4841047d64678ce62d206b0cdf30510b59de6255f04eb950529",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la articulacion entre fuerzas y relaciones de produccion proporciona categorias centrales para explicar el cambio historico materialista."
+    },
+    {
+      "source_id": "nc_v1_4b3edd35c6fac15d6b068214422c30ca494c010fec5732309e8e5f06e7b80e24",
+      "target_id": "nc_v1_16cb30d55b60f642776ee7c3bc971bc87ea7bba18e1b6f2c897225f6f8b4a4a6",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "proletariado y burguesia se definen por posiciones diferentes y antagonicas respecto de medios de produccion y trabajo asalariado."
+    },
+    {
+      "source_id": "nc_v1_96ec75d8a9f52856df0ed61405d7280d2577c7cae812e25cc6f43d964b013930",
+      "target_id": "nc_v1_e2b990242fc6e6cf717065bff9e0066932253d910726a11109021b00fd856b1e",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la revolucion se plantea como una transformacion de las relaciones de clase impulsada por su antagonismo."
+    },
+    {
+      "source_id": "nc_v1_bf5c16b5f9608321f915544113ce7d090ec707d68b7ab06556e0702c52fd0a1b",
+      "target_id": "nc_v1_076c74c2eaf58cdba1c9039ae7ad74d529f019002a976b86967fb8c61e468171",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la apropiacion del excedente y el extrañamiento del trabajo describen dimensiones economicas y humanas vinculadas de la relacion capitalista, sin ser equivalentes."
+    },
+    {
+      "source_id": "nc_v1_4e45eff8bfa908042b4908abff603424ef85c60241d4883bcb10d528065e403e",
+      "target_id": "nc_v1_16cb30d55b60f642776ee7c3bc971bc87ea7bba18e1b6f2c897225f6f8b4a4a6",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la propiedad de los medios de produccion caracteriza la posicion de la burguesia y permite emplear trabajo asalariado."
+    },
+    {
+      "source_id": "nc_v1_a7b38113acad2315f57edd6b9121d142d18a3071a1cab38f90b939e16c84b654",
+      "target_id": "nc_v1_2b88b6d89be2e8167d7b05940158082df086613b85ee3fd5889412a6993d02cb",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la intervencion deliberada en creencias puede producir y reproducir ideas que legitiman una dominacion, sin que toda ideologia sea fabricada intencionalmente."
+    },
+    {
+      "source_id": "nc_v1_96ec75d8a9f52856df0ed61405d7280d2577c7cae812e25cc6f43d964b013930",
+      "target_id": "nc_v1_f994cd39b8fc14aaaac53c389912da73f789eb9bdd4925d3799f7ed08fba58b2",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el esquizanalisis incorpora el conflicto social pero pregunta ademas como el deseo inviste y puede sostener relaciones de dominacion de clase."
+    },
+    {
+      "source_id": "nc_v1_e2b990242fc6e6cf717065bff9e0066932253d910726a11109021b00fd856b1e",
+      "target_id": "nc_v1_dd9a6b10db00e60914f82b55679f37f901d704b15b3e2b4906b2347d9162e96e",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la disolucion de codigos y vinculos puede abrir transformaciones sociales, pero la desterritorializacion capitalista no equivale a revolucion emancipadora."
+    },
+    {
+      "source_id": "nc_v1_086d042a1a9773be23e5941354bbb6bdbb9509232f9ac62bbd44d7a3fe02639c",
+      "target_id": "nc_v1_82c561975357c4841047d64678ce62d206b0cdf30510b59de6255f04eb950529",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el analisis del capitalismo como organizacion de flujos dialoga con su explicacion material e historica sin reducirse al mismo aparato conceptual."
+    },
+    {
+      "source_id": "nc_v1_05d278089861b859a75bd6448aa674328b52d681c42187198392182250d7c077",
+      "target_id": "nc_v1_312ee81ff80fe282ed5ccfc58eb49a137760e05a362c40e2fbcced971d48180c",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "las maquinas deseantes describen conexiones y cortes mediante los que opera la produccion de deseo."
+    },
+    {
+      "source_id": "nc_v1_cf7eb8cc5ab10d3a6f6a6b88eb8438416b089ff479926fed83e3bc60fabe06c2",
+      "target_id": "nc_v1_f994cd39b8fc14aaaac53c389912da73f789eb9bdd4925d3799f7ed08fba58b2",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la concepcion productiva del inconsciente sustenta un analisis de inversiones deseantes que excede la representacion familiar."
+    },
+    {
+      "source_id": "nc_v1_dd9a6b10db00e60914f82b55679f37f901d704b15b3e2b4906b2347d9162e96e",
+      "target_id": "nc_v1_006a3566d4291f81637f077f0c45effb5588e96b311bd4f179dc1c2916d60e5d",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la perdida de codigos y anclajes puede acompañarse de reconstrucciones de limites y sujeciones, formando movimientos articulados pero distintos."
+    },
+    {
+      "source_id": "nc_v1_006a3566d4291f81637f077f0c45effb5588e96b311bd4f179dc1c2916d60e5d",
+      "target_id": "nc_v1_39e36f10ebb4061c605f3164b7f7d8808288375b6a666ac7ac61f2d59a748ee8",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la reconstruccion de codigos y pertenencias permite interrogar la fijacion de identidades culturales tras desplazamientos, sin reducir culturas a mecanismos de captura."
+    },
+    {
+      "source_id": "nc_v1_3a74533bc67c51ba2f51a98db6fdcff649ae0eef49c2ac34b042c5b57f1a050f",
+      "target_id": "nc_v1_dd9a6b10db00e60914f82b55679f37f901d704b15b3e2b4906b2347d9162e96e",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el exilio desancla vinculos territoriales y culturales; la desterritorializacion ofrece una comparacion conceptual, no un sinonimo biografico."
+    },
+    {
+      "source_id": "nc_v1_3a74533bc67c51ba2f51a98db6fdcff649ae0eef49c2ac34b042c5b57f1a050f",
+      "target_id": "nc_v1_3e8dd396b4b2ad305b3b620cbb2d2490f3d4f07033c8c4cd1a0162552501da5c",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la perdida de pertenencia al lugar de origen y las dificultades de integracion pueden producir extrañamiento social."
+    },
+    {
+      "source_id": "nc_v1_1d7fee447ec3b7acbf0eecd7550facb9f12759e1a3065241f909f4ae5b1dd641",
+      "target_id": "nc_v1_eebf245adeedf37814972676b625d82a66d82d12c6e81da2f07a7a835b381b9a",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la imposicion publica de dogmas puede proporcionar contenidos normativos y mecanismos de legitimacion al control autoritario."
+    },
+    {
+      "source_id": "nc_v1_1d7fee447ec3b7acbf0eecd7550facb9f12759e1a3065241f909f4ae5b1dd641",
+      "target_id": "nc_v1_a2b46b59349acab0d666dc1f265e7943bc0853247c0a17cc9cc3659a31571c20",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "la imposicion de un codigo moral religioso rigido contrasta con explorar la integracion de los polos de bien y mal, sin equiparar toda religion con fundamentalismo."
+    },
+    {
+      "source_id": "nc_v1_81746d4d8aeec67c10f9795dd96b58e62c29659f8c7011ac78d4ca809d8aa9c8",
+      "target_id": "nc_v1_5c827675546b33b9ad13e84c53b04ca9f7b017ffa43df3e42e4e58e8e7065198",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la preservacion y critica de testimonios permite disputar la manipulacion del pasado, aunque una memoria compartida tambien puede ser falsa."
+    },
+    {
+      "source_id": "nc_v1_997feeb8bc4cf8c5b84abb7c9664159cb32f104a0e1551ef9eb7fd4f8e367c06",
+      "target_id": "nc_v1_a53eb06c8d135f25158abfdca2f4312a049a09fd7cdace3d9430d535e1331f38",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "negar el reconocimiento humano facilita practicas que amenazan la vida y obliga a desplegar estrategias de supervivencia bajo violencia."
+    }
+  ]
+}

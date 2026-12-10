@@ -1,0 +1,53 @@
+{
+  "book_id": 17,
+  "knowledge_status": "recognized",
+  "summary": "persepolis es una novela grafica autobiografica que narra la infancia y juventud de marjane satrapi en iran durante la revolucion islamica y la posterior guerra con irak. a traves de un formato visual intimo, la obra explora el impacto del autoritarismo politico y el fundamentalismo religioso en la vida cotidiana, la identidad individual y la libertad de expresion, mostrando el contraste entre la esfera privada y la esfera publica.",
+  "central_questions": [
+    "como afecta una revolucion politica y religiosa a la identidad individual y familiar?",
+    "de que manera se puede preservar la libertad de pensamiento bajo un regimen autoritario?",
+    "cual es el papel del exilio en la construccion de la propia identidad?",
+    "como se articulan la memoria historica y la memoria autobiografica en la novela grafica?"
+  ],
+  "central_theses": [
+    "el fundamentalismo religioso impone restricciones sistematicas a la autonomia personal y a los derechos de las mujeres.",
+    "el exilio genera una doble alienacion, ya que el individuo deja de pertenecer plenamente a su lugar de origen y no termina de integrarse en la cultura de acogida.",
+    "la educacion critica y el pensamiento laico funcionan como mecanismos de resistencia frente al dogmatismo."
+  ],
+  "concepts": [
+    {
+      "name": "fundamentalismo religioso",
+      "definition": "corriente ideologica que propugna la aplicacion estricta y literal de los dogmas religiosos a la vida publica y politica.",
+      "domains": ["sociologia"],
+      "relevance": "central",
+      "explanation": "la obra examina la transformacion de iran tras la revolucion y como el fundamentalismo impregna las leyes, la educacion y las costumbres."
+    },
+    {
+      "name": "identidad cultural",
+      "definition": "conjunto de valores, tradiciones y simbolos que definen el sentido de pertenencia de un individuo o grupo a una comunidad.",
+      "domains": ["antropologia"],
+      "relevance": "central",
+      "explanation": "marjane experimenta una constante tension entre su herencia cultural persa y la cultura occidental durante su estancia en europa."
+    },
+    {
+      "name": "exilio",
+      "definition": "separacion de una persona de su tierra natal, ya sea por motivos politicos o voluntarios.",
+      "domains": ["sociologia"],
+      "relevance": "secondary",
+      "explanation": "el desplazamiento a austria marca una ruptura crucial en la biografia de la protagonista y en su percepcion del hogar."
+    },
+    {
+      "name": "autoritarismo",
+      "definition": "sistema politico que basa su poder en la falta de pluralismo politico y en el control centralizado de las instituciones.",
+      "domains": ["ciencia politica"],
+      "relevance": "central",
+      "explanation": "la censura, la persecucion de opositores y el control de la moral publica son elementos constantes del regimen que retrata la obra."
+    },
+    {
+      "name": "memoria colectiva",
+      "definition": "recuerdo compartido del pasado que construye un grupo social y que da cohesion a su identidad.",
+      "domains": ["historia"],
+      "relevance": "secondary",
+      "explanation": "la autora utiliza su testimonio personal para documentar y transmitir un periodo traumatico de la historia contemporanea de iran."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "book_id": 1,
+  "knowledge_status": "recognized",
+  "summary": "Explora la deshumanización de un individuo a través de su transformación física y el rechazo familiar.",
+  "central_questions": [
+    "¿Depende el valor humano de la utilidad económica?",
+    "¿Cómo se construye la identidad frente al rechazo?"
+  ],
+  "central_theses": [],
+  "concepts": [
+    {
+      "name": "Alienación",
+      "definition": "Extrañamiento del individuo respecto de su entorno social.",
+      "domains": ["Filosofía"],
+      "relevance": "central",
+      "explanation": "Gregor pierde progresivamente su conexión con la sociedad y su familia."
+    },
+    {
+      "name": "Deshumanización",
+      "definition": "Negación de la condición humana de un individuo.",
+      "domains": ["Psicología social"],
+      "relevance": "central",
+      "explanation": "El protagonista deja de ser tratado como una persona."
+    }
+  ]
+}

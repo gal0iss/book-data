@@ -1,0 +1,45 @@
+{
+  "book_id": 4,
+  "knowledge_status": "recognized",
+  "summary": "el extranjero narra la historia de meursault, un hombre indiferente ante las convenciones sociales, quien comete un asesinato en argelia tras un episodio bajo el sol. la novela explora la confrontacion entre el individuo y un universo carente de significado intrinseco, culminando en el juicio donde meursault es condenado a muerte no tanto por su crimen, sino por negarse a fingir emociones que no siente, ilustrando la tesis central de lo absurdo.",
+  "central_questions": [
+    "¿como reacciona el ser humano ante la ausencia de un sentido trascendental en la existencia?",
+    "¿hasta que punto la sociedad juzga al individuo por su desapego a las convenciones emocionales y morales?",
+    "¿que valor tiene la verdad subjetiva frente a la necesidad de cohesion social en los juicios morales?"
+  ],
+  "central_theses": [
+    "la existencia humana carece de un significado o proposito trascendente inherente, constituyendo la condicion de lo absurdo.",
+    "la sociedad impone normas de conducta y simulaciones emocionales que el individuo autentico rechaza, convirtiendose en un extranjero para sus semejantes.",
+    "la aceptacion consciente de la mortalidad y de la indiferencia del universo permite al ser humano alcanzar una forma de libertad radical."
+  ],
+  "concepts": [
+    {
+      "name": "lo absurdo",
+      "definition": "condicion resultante de la confrontacion entre la busqueda humana de significado y el silencio indiferente del universo.",
+      "domains": ["filosofia"],
+      "relevance": "central",
+      "explanation": "es el eje conceptual que atraviesa toda la novela, manifestado en la conducta y las reflexiones finales de meursault."
+    },
+    {
+      "name": "indiferencia",
+      "definition": "ausencia de afecto, interes o empatia hacia situaciones o normas que otros consideran fundamentales.",
+      "domains": ["psicologia"],
+      "relevance": "central",
+      "explanation": "representa el rasgo psicologico y existencial principal del protagonista ante la muerte de su madre y su propio juicio."
+    },
+    {
+      "name": "condena social",
+      "definition": "proceso mediante el cual un grupo juzga y excluye a un individuo por violar normas implicitas de conducta mas que por leyes objetivas.",
+      "domains": ["sociologia"],
+      "relevance": "secondary",
+      "explanation": "se observa en el juicio contra meursault, donde se le juzga mas por no llorar en el funeral de su madre que por el homicidio."
+    },
+    {
+      "name": "determinismo fisico",
+      "definition": "condicionamiento del comportamiento y la conciencia humana por factores ambientales y corporales.",
+      "domains": ["filosofia"],
+      "relevance": "secondary",
+      "explanation": "se manifiesta en la influencia directa del calor y la luz solar sobre los actos de meursault en la playa."
+    }
+  ]
+}

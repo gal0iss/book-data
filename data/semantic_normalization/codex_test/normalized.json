@@ -1,0 +1,810 @@
+{
+  "normalized_concepts": [
+    {
+      "id": "b10_c1",
+      "name": "totalitarismo",
+      "definition": "sistema politico en el que el estado ejerce la autoridad total y sin restricciones sobre la vida publica y privada.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b10_c1"
+      ]
+    },
+    {
+      "id": "b10_c2",
+      "name": "vigilancia masiva",
+      "definition": "monitoreo sistematico de la conducta, las actividades o la informacion de una poblacion para control social.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b10_c2"
+      ]
+    },
+    {
+      "id": "b10_c3",
+      "name": "neolengua",
+      "definition": "lenguaje artificial simplificado diseñado para reducir el espectro del pensamiento humano y hacer imposibles los crimenes del pensamiento.",
+      "domains": ["linguistica"],
+      "source_ids": [
+        "b10_c3"
+      ]
+    },
+    {
+      "id": "b10_c4",
+      "name": "doble pensamiento",
+      "definition": "capacidad de sostener dos creencias contradictorias simultaneamente en la mente y aceptar ambas como verdaderas.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b10_c4"
+      ]
+    },
+    {
+      "id": "b10_c5",
+      "name": "memoria colectiva",
+      "definition": "conjunto de recuerdos y representaciones del pasado compartidas por un grupo social.",
+      "domains": ["historia"],
+      "source_ids": [
+        "b10_c5"
+      ]
+    },
+    {
+      "id": "b10_c6",
+      "name": "verdad objetiva",
+      "definition": "realidad que existe independientemente de las creencias, opiniones o deseos individuales.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b10_c6"
+      ]
+    },
+    {
+      "id": "b5_c1",
+      "name": "deseo",
+      "definition": "fuerza productiva inmanente que constituye la realidad social y psiquica, mas alla de la mera falta o carencia.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b5_c1"
+      ]
+    },
+    {
+      "id": "b5_c2",
+      "name": "maquina deseante",
+      "definition": "dispositivos heterogeneos que conectan flujos, cortes y rupturas para producir realidad y subjetividad.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b5_c2"
+      ]
+    },
+    {
+      "id": "b5_c3",
+      "name": "inconsciente",
+      "definition": "dimension de la psique concebida como fabrica o campo inmanente de produccion, opuesta a la concepcion teatral de edipo.",
+      "domains": ["psicoanalisis"],
+      "source_ids": [
+        "b5_c3"
+      ]
+    },
+    {
+      "id": "b5_c4",
+      "name": "capitalismo",
+      "definition": "modo de produccion basado en la descodificacion generalizada de flujos y su control mediante axiomas economicos y estatales.",
+      "domains": ["economia politica"],
+      "source_ids": [
+        "b5_c4"
+      ]
+    },
+    {
+      "id": "b5_c5",
+      "name": "esquizanalisis",
+      "definition": "practica analitica orientada a descifrar las inversiones del deseo en el campo social y politico, disolviendo las formaciones paranoicas.",
+      "domains": ["psiquiatria"],
+      "source_ids": [
+        "b5_c5"
+      ]
+    },
+    {
+      "id": "b5_c6",
+      "name": "desterritorializacion",
+      "definition": "proceso mediante el cual un sistema pierde sus ataduras geograficas, culturales o institucionales originales.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b5_c6"
+      ]
+    },
+    {
+      "id": "b5_c7",
+      "name": "reterritorializacion",
+      "definition": "proceso compensatorio de reconstruccion de codigos, identidades o limites tras una desterritorializacion.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b5_c7"
+      ]
+    },
+    {
+      "id": "b4_c1",
+      "name": "absurdo existencial",
+      "definition": "conflicto entre la busqueda humana de sentido y la indiferencia del universo.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b4_c1",
+        "b2_c3"
+      ]
+    },
+    {
+      "id": "b4_c2",
+      "name": "indiferencia",
+      "definition": "ausencia de afecto, interes o empatia hacia situaciones o normas que otros consideran fundamentales.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b4_c2"
+      ]
+    },
+    {
+      "id": "b4_c3",
+      "name": "condena social",
+      "definition": "proceso mediante el cual un grupo juzga y excluye a un individuo por violar normas implicitas de conducta mas que por leyes objetivas.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b4_c3"
+      ]
+    },
+    {
+      "id": "b4_c4",
+      "name": "determinismo fisico",
+      "definition": "condicionamiento del comportamiento y la conciencia humana por factores ambientales y corporales.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b4_c4"
+      ]
+    },
+    {
+      "id": "b8_c1",
+      "name": "metodo cientifico",
+      "definition": "proceso sistematico de indagacion que implica la formulacion de hipotesis, la experimentacion rigurosa y la contrastacion empirica para adquirir conocimientos sobre el mundo natural.",
+      "domains": ["filosofia de la ciencia"],
+      "source_ids": [
+        "b8_c1"
+      ]
+    },
+    {
+      "id": "b8_c2",
+      "name": "escepticismo",
+      "definition": "actitud critica que cuestiona la veracidad de las afirmaciones que carecen de evidencia empirica suficiente.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b8_c2"
+      ]
+    },
+    {
+      "id": "b8_c3",
+      "name": "pseudociencia",
+      "definition": "conjunto de creencias, practicas o afirmaciones que se presentan como cientificas pero que no siguen el metodo cientifico ni admiten refutacion empirica.",
+      "domains": ["sociologia de la ciencia"],
+      "source_ids": [
+        "b8_c3"
+      ]
+    },
+    {
+      "id": "b8_c4",
+      "name": "analfabetismo cientifico",
+      "definition": "desconocimiento generalizado de los principios basicos de la ciencia y del funcionamiento del pensamiento empirico en la poblacion.",
+      "domains": ["educacion"],
+      "source_ids": [
+        "b8_c4"
+      ]
+    },
+    {
+      "id": "b8_c5",
+      "name": "sesgo de confirmacion",
+      "definition": "tendencia cognitiva a favorecer, buscar y recordar la informacion que confirma las propias creencias previas, ignorando la evidencia contradictoria.",
+      "domains": ["psicologia cognitiva"],
+      "source_ids": [
+        "b8_c5"
+      ]
+    },
+    {
+      "id": "b9_c1",
+      "name": "burocracia",
+      "definition": "sistema de organizacion administrativa caracterizado por jerarquias rigurosas, normas impersonales y procesos complejos.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b9_c1"
+      ]
+    },
+    {
+      "id": "b9_c2",
+      "name": "absurdo burocratico",
+      "definition": "experiencia de irracionalidad y falta de sentido ante un sistema institucional opaco e inescrutable.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b9_c2"
+      ]
+    },
+    {
+      "id": "b9_c3",
+      "name": "culpa imputada",
+      "definition": "atribucion de responsabilidad por una autoridad aun cuando la falta concreta no se revela al acusado.",
+      "domains": ["derecho"],
+      "source_ids": [
+        "b9_c3"
+      ]
+    },
+    {
+      "id": "b9_c4",
+      "name": "alienacion institucional",
+      "definition": "extrañamiento del individuo ante instituciones opacas que condicionan su vida y lo vuelven ajeno a si mismo.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b9_c4"
+      ]
+    },
+    {
+      "id": "b9_c5",
+      "name": "autoridad",
+      "definition": "poder legitimado que se ejerce sobre otros, reconocido o impuesto dentro de una estructura social.",
+      "domains": ["ciencia politica"],
+      "source_ids": [
+        "b9_c5"
+      ]
+    },
+    {
+      "id": "b6_c1",
+      "name": "juego de lenguaje",
+      "definition": "conjunto formado por el lenguaje y las acciones con las que esta intrinsecamente entrelazado, constituyendo una practica social regulada.",
+      "domains": ["filosofia del lenguaje"],
+      "source_ids": [
+        "b6_c1"
+      ]
+    },
+    {
+      "id": "b6_c2",
+      "name": "significado como uso",
+      "definition": "tesis semantica segun la cual el significado de una expresion linguistica se determina por como es utilizada en la practica efectiva.",
+      "domains": ["filosofia del lenguaje"],
+      "source_ids": [
+        "b6_c2"
+      ]
+    },
+    {
+      "id": "b6_c3",
+      "name": "semejanzas de familia",
+      "definition": "red de semejanzas superpuestas y entrecruzadas que comparten los miembros de una categoria, sin que exista un conjunto unico de rasgos comunes.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b6_c3"
+      ]
+    },
+    {
+      "id": "b6_c4",
+      "name": "forma de vida",
+      "definition": "conjunto de practicas culturales, biologicas y sociales compartidas que sirven de trasfondo ultimo para la inteligibilidad del lenguaje.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b6_c4"
+      ]
+    },
+    {
+      "id": "b6_c5",
+      "name": "argumento del lenguaje privado",
+      "definition": "demostracion filosofica que niega la posibilidad de un lenguaje cuyos terminos se refieran exclusivamente a experiencias privadas e incomunicables.",
+      "domains": ["filosofia de la mente"],
+      "source_ids": [
+        "b6_c5"
+      ]
+    },
+    {
+      "id": "b6_c6",
+      "name": "gramatica filosofica",
+      "definition": "estudio de las reglas que determinan lo que tiene sentido decir en un lenguaje, mas alla de la mera correccion sintactica superficial.",
+      "domains": ["filosofia del lenguaje"],
+      "source_ids": [
+        "b6_c6"
+      ]
+    },
+    {
+      "id": "b6_c7",
+      "name": "seguir una regla",
+      "definition": "practica normativa que no puede explicarse exhaustivamente mediante la interpretacion, sino que se manifiesta en la actuacion ciega pero regular.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b6_c7"
+      ]
+    },
+    {
+      "id": "b6_c8",
+      "name": "terapia filosofica",
+      "definition": "concepcion de la filosofia como una actividad curativa destinada a disolver los enredos conceptuales en los que se enreda el entendimiento.",
+      "domains": ["metafilosofia"],
+      "source_ids": [
+        "b6_c8"
+      ]
+    },
+    {
+      "id": "b7_c1",
+      "name": "falsabilidad",
+      "definition": "propiedad de una hipotesis, teoria o enunciado de poder ser refutada o contrastada por la experiencia.",
+      "domains": ["filosofia de la ciencia"],
+      "source_ids": [
+        "b7_c1"
+      ]
+    },
+    {
+      "id": "b7_c2",
+      "name": "induccion",
+      "definition": "proceso logico mediante el cual se obtienen conclusiones generales a partir de premisas particulares.",
+      "domains": ["logica"],
+      "source_ids": [
+        "b7_c2"
+      ]
+    },
+    {
+      "id": "b7_c3",
+      "name": "demarcacion",
+      "definition": "problema de encontrar un criterio que permita distinguir entre las ciencias empiricas por un lado, y los sistemas metafisicos y pseudocientificos por el otro.",
+      "domains": ["filosofia de la ciencia"],
+      "source_ids": [
+        "b7_c3"
+      ]
+    },
+    {
+      "id": "b7_c4",
+      "name": "conjetura",
+      "definition": "hipotesis provisional propuesta para explicar un fenomeno que aun no ha sido refutada.",
+      "domains": ["epistemologia"],
+      "source_ids": [
+        "b7_c4"
+      ]
+    },
+    {
+      "id": "b7_c5",
+      "name": "refutacion",
+      "definition": "demostracion de la falsedad de una proposicion o teoria mediante la evidencia empirica.",
+      "domains": ["metodologia cientifica"],
+      "source_ids": [
+        "b7_c5"
+      ]
+    },
+    {
+      "id": "b7_c6",
+      "name": "enunciado basico",
+      "definition": "enunciado singular que sirve como premisa en una contrastacion empirica y describe un acontecimiento observable.",
+      "domains": ["logica de la ciencia"],
+      "source_ids": [
+        "b7_c6"
+      ]
+    },
+    {
+      "id": "b1_c1",
+      "name": "alienacion laboral",
+      "definition": "extrañamiento del individuo respecto de su trabajo, su producto y de si mismo en su condicion de trabajador.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b1_c1"
+      ]
+    },
+    {
+      "id": "b1_c2",
+      "name": "absurdo narrativo",
+      "definition": "irrupcion de un acontecimiento inexplicable que quiebra la logica cotidiana y pone en cuestion el sentido de la existencia.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b1_c2"
+      ]
+    },
+    {
+      "id": "b1_c3",
+      "name": "deshumanizacion",
+      "definition": "proceso mediante el cual se priva a una persona de sus cualidades humanas, dignidad o derechos.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b1_c3"
+      ]
+    },
+    {
+      "id": "b1_c4",
+      "name": "culpa sentida",
+      "definition": "sentimiento de responsabilidad o remordimiento por una accion u omision propia.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b1_c4"
+      ]
+    },
+    {
+      "id": "b1_c5",
+      "name": "identidad",
+      "definition": "conjunto de rasgos propios de un individuo que lo caracterizan frente a los demas.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b1_c5"
+      ]
+    },
+    {
+      "id": "b3_c1",
+      "name": "nausea",
+      "definition": "sensacion de malestar fisico y visceral provocada por la revelacion de la contingencia radical del ser.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b3_c1"
+      ]
+    },
+    {
+      "id": "b3_c2",
+      "name": "contingencia",
+      "definition": "cualidad de aquello que no es necesario ni imposible, sino que simplemente es, sin razon de ser.",
+      "domains": ["ontologia"],
+      "source_ids": [
+        "b3_c2"
+      ]
+    },
+    {
+      "id": "b3_c3",
+      "name": "existencia precede a la esencia",
+      "definition": "principio ontologico segun el cual el ser humano aparece primero en el mundo y solo despues se define a si mismo mediante sus actos.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b3_c3"
+      ]
+    },
+    {
+      "id": "b3_c4",
+      "name": "mala fe",
+      "definition": "actitud de autoengaño en la cual una persona adopta valores ajenos o roles fijos para huir de su libertad y responsabilidad.",
+      "domains": ["psicologia filosofica"],
+      "source_ids": [
+        "b3_c4"
+      ]
+    },
+    {
+      "id": "b3_c5",
+      "name": "aventura",
+      "definition": "categoria narrativa y vivencial caracterizada por un principio y un fin claros que dotan de sentido a los acontecimientos.",
+      "domains": ["estetica"],
+      "source_ids": [
+        "b3_c5"
+      ]
+    },
+    {
+      "id": "b2_c1",
+      "name": "alienacion social",
+      "definition": "estado de aislamiento y extrañamiento del individuo respecto de la sociedad y su comunidad.",
+      "domains": ["sociologia"],
+      "source_ids": [
+        "b2_c1"
+      ]
+    },
+    {
+      "id": "b2_c2",
+      "name": "trauma infantil",
+      "definition": "daño psicologico duradero resultante de experiencias emocionalmente dolorosas o amenazantes durante la infancia.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b2_c2"
+      ]
+    },
+    {
+      "id": "b2_c4",
+      "name": "disociacion",
+      "definition": "mecanismo de defensa psicologico que implica la desconexion entre los pensamientos, la identidad, la conciencia y la memoria.",
+      "domains": ["psicologia"],
+      "source_ids": [
+        "b2_c4"
+      ]
+    },
+    {
+      "id": "b2_c5",
+      "name": "determinismo psicologico",
+      "definition": "teoria que sostiene que todas las acciones y elecciones humanas estan completamente determinadas por eventos y estados mentales previos.",
+      "domains": ["filosofia"],
+      "source_ids": [
+        "b2_c5"
+      ]
+    },
+    {
+      "id": "H_alienacion",
+      "name": "alienacion",
+      "definition": "extrañamiento humano respecto del trabajo, la comunidad o las instituciones.",
+      "domains": ["filosofia y sociologia"],
+      "source_ids": []
+    },
+    {
+      "id": "H_absurdo",
+      "name": "absurdo",
+      "definition": "ruptura de la expectativa humana de sentido o inteligibilidad frente a la experiencia.",
+      "domains": ["filosofia"],
+      "source_ids": []
+    },
+    {
+      "id": "H_determinismo",
+      "name": "determinismo de la conducta",
+      "definition": "explicacion de la conducta humana por condiciones causales que limitan la eleccion.",
+      "domains": ["filosofia"],
+      "source_ids": []
+    },
+    {
+      "id": "H_culpa",
+      "name": "culpa",
+      "definition": "responsabilidad atribuida o experimentada por una persona respecto de una falta.",
+      "domains": ["filosofia moral y derecho"],
+      "source_ids": []
+    }
+  ],
+  "concept_relations": [
+    {
+      "source_id": "b1_c1",
+      "target_id": "h_alienacion",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el extrañamiento de gregor se articula alrededor de su trabajo."
+    },
+    {
+      "source_id": "b2_c1",
+      "target_id": "h_alienacion",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el aislamiento de punpun expresa la dimension social de la alienacion."
+    },
+    {
+      "source_id": "b9_c4",
+      "target_id": "h_alienacion",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la experiencia de josef k. expresa la alienacion ante instituciones opacas."
+    },
+    {
+      "source_id": "b1_c2",
+      "target_id": "h_absurdo",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "la transformacion inexplicable de gregor es una manifestacion narrativa del absurdo."
+    },
+    {
+      "source_id": "b4_c1",
+      "target_id": "h_absurdo",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "en camus y asano, la busqueda de sentido tropieza con la indiferencia del mundo."
+    },
+    {
+      "source_id": "b9_c2",
+      "target_id": "h_absurdo",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el proceso judicial incomprensible es una forma institucional del absurdo."
+    },
+    {
+      "source_id": "b4_c4",
+      "target_id": "h_determinismo",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "el calor y el cuerpo ejemplifican condicionamientos fisicos de la conducta."
+    },
+    {
+      "source_id": "b2_c5",
+      "target_id": "h_determinismo",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "las experiencias psiquicas previas ejemplifican condicionamientos psicologicos."
+    },
+    {
+      "source_id": "b1_c4",
+      "target_id": "h_culpa",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "gregor experimenta la culpa como sentimiento de responsabilidad."
+    },
+    {
+      "source_id": "b9_c3",
+      "target_id": "h_culpa",
+      "relation_type": "specialization_of",
+      "strength": "strong",
+      "explanation": "a josef k. se le atribuye una culpa desde una autoridad externa."
+    },
+    {
+      "source_id": "b10_c3",
+      "target_id": "b6_c2",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "la neolengua restringe deliberadamente los usos posibles; wittgenstein estudia como el uso social produce significado."
+    },
+    {
+      "source_id": "b10_c4",
+      "target_id": "b8_c2",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "el doble pensamiento acepta contradicciones impuestas; el escepticismo exige examen critico de las afirmaciones."
+    },
+    {
+      "source_id": "b10_c6",
+      "target_id": "b7_c6",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la defensa de una verdad independiente del poder puede apoyarse en enunciados contrastables sobre hechos."
+    },
+    {
+      "source_id": "b10_c1",
+      "target_id": "b9_c5",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el totalitarismo extrema el ejercicio de autoridad que kafka representa como poder opaco."
+    },
+    {
+      "source_id": "b10_c2",
+      "target_id": "b9_c1",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la vigilancia sistematica y la burocracia opaca son mecanismos institucionales de control, aunque distintos."
+    },
+    {
+      "source_id": "b10_c5",
+      "target_id": "b6_c4",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la memoria compartida y las practicas de una forma de vida sostienen marcos colectivos de interpretacion."
+    },
+    {
+      "source_id": "b5_c4",
+      "target_id": "b1_c1",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la organizacion economica del trabajo enmarca el extrañamiento laboral de gregor, sin agotar su sentido literario."
+    },
+    {
+      "source_id": "b5_c3",
+      "target_id": "b2_c5",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la produccion del inconsciente y el condicionamiento psiquico ofrecen explicaciones diferentes de la conducta."
+    },
+    {
+      "source_id": "b4_c3",
+      "target_id": "b1_c3",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "la condena por apartarse de las normas y la perdida de reconocimiento humano son formas de exclusion social."
+    },
+    {
+      "source_id": "b4_c3",
+      "target_id": "b9_c3",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el juicio social de meursault y la culpa imputada a josef k. muestran acusaciones que exceden un acto probado."
+    },
+    {
+      "source_id": "b4_c4",
+      "target_id": "b3_c3",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "el peso causal del cuerpo tensiona la idea sartreana de que la persona se define por sus actos libres."
+    },
+    {
+      "source_id": "b8_c1",
+      "target_id": "b7_c1",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la contrastacion de hipotesis del metodo cientifico requiere que estas puedan resultar refutadas."
+    },
+    {
+      "source_id": "b8_c3",
+      "target_id": "b7_c3",
+      "relation_type": "related_to",
+      "strength": "strong",
+      "explanation": "el problema de demarcacion ayuda a distinguir la investigacion empirica de la pseudociencia."
+    },
+    {
+      "source_id": "b8_c5",
+      "target_id": "b7_c5",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "el sesgo de confirmacion evita evidencia adversa; la refutacion atiende precisamente a ella."
+    },
+    {
+      "source_id": "b8_c2",
+      "target_id": "b7_c4",
+      "relation_type": "complements",
+      "strength": "moderate",
+      "explanation": "el examen esceptico mantiene las conjeturas abiertas a critica y revision."
+    },
+    {
+      "source_id": "b6_c3",
+      "target_id": "b7_c3",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "las semejanzas de familia y la demarcacion proponen maneras distintas de pensar los limites de una categoria."
+    },
+    {
+      "source_id": "b3_c3",
+      "target_id": "b2_c5",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "la autodefinicion por los actos entra en tension con la tesis de elecciones determinadas por estados mentales previos."
+    },
+    {
+      "source_id": "b3_c4",
+      "target_id": "b10_c4",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la mala fe y el doble pensamiento sostienen creencias que ocultan una contradiccion, aunque surgen de contextos distintos."
+    },
+    {
+      "source_id": "b1_c2",
+      "target_id": "b3_c2",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "el suceso inexplicable de gregor y la contingencia sartreana cuestionan la necesidad de lo que existe."
+    },
+    {
+      "source_id": "b1_c5",
+      "target_id": "b2_c4",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "la crisis de identidad de gregor y la disociacion de punpun afectan la continuidad de la imagen de si."
+    },
+    {
+      "source_id": "b1_c4",
+      "target_id": "b9_c3",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "gregor siente una deuda hacia su familia; josef k. recibe una imputacion sin falta conocida."
+    },
+    {
+      "source_id": "b5_c1",
+      "target_id": "b5_c2",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "las maquinas deseantes describen como se producen y conectan los flujos del deseo."
+    },
+    {
+      "source_id": "b5_c6",
+      "target_id": "b5_c7",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la reconstruccion de codigos responde a la perdida de ataduras previas."
+    },
+    {
+      "source_id": "b6_c1",
+      "target_id": "b6_c2",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "los juegos de lenguaje muestran los contextos practicos en que el uso da significado."
+    },
+    {
+      "source_id": "b6_c1",
+      "target_id": "b6_c4",
+      "relation_type": "related_to",
+      "strength": "moderate",
+      "explanation": "los juegos de lenguaje se comprenden sobre el trasfondo de practicas compartidas."
+    },
+    {
+      "source_id": "b7_c1",
+      "target_id": "b7_c3",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "popper propone la falsabilidad como criterio para resolver la demarcacion."
+    },
+    {
+      "source_id": "b7_c1",
+      "target_id": "b7_c5",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "una teoria falsable puede someterse a intentos de refutacion."
+    },
+    {
+      "source_id": "b7_c2",
+      "target_id": "b7_c1",
+      "relation_type": "contrasts_with",
+      "strength": "moderate",
+      "explanation": "la generalizacion inductiva no cumple la funcion critica que popper asigna a la falsabilidad."
+    },
+    {
+      "source_id": "b8_c3",
+      "target_id": "b8_c1",
+      "relation_type": "contrasts_with",
+      "strength": "strong",
+      "explanation": "la pseudociencia se presenta como ciencia sin someter sus afirmaciones a contrastacion rigurosa."
+    },
+    {
+      "source_id": "b10_c2",
+      "target_id": "b10_c1",
+      "relation_type": "complements",
+      "strength": "strong",
+      "explanation": "la vigilancia masiva facilita el control de la vida privada bajo un regimen totalitario."
+    }
+  ]
+}
